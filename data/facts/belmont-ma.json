@@ -1,0 +1,229 @@
+{
+ "slug": "belmont-ma",
+ "name": "Belmont",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "02478"
+ ],
+ "population2020": 27295,
+ "landSqMi": 4.6,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 19.3,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "watertown-ma",
+   "name": "Watertown",
+   "miles": 1.8
+  },
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 1.8
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 3.2
+  },
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 3.4
+  },
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 4.1
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 4.1
+  },
+  {
+   "slug": "lexington-ma",
+   "name": "Lexington",
+   "miles": 4.3
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 4.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "McLean Hospital",
+    "type": "freestanding psychiatric hospital"
+   },
+   {
+    "name": "Belmont Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Belmont Dental Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Belmont",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Belmont",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Belmont Manor Nursing & Rehabilitation Center",
+    "type": "skilled nursing and rehabilitation center"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "psychiatric hospital campus",
+  "medicalCorridors": [],
+  "note": "McLean treats over 9,000 inpatients annually and has been the top-ranked freestanding psychiatric hospital in the United States for twenty consecutive years. There is no general acute hospital in Belmont.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Belmont Health Department",
+  "boardOfHealthUrl": "https://www.belmont-ma.gov/246/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 58,
+  "milesFromCoast": 12,
+  "housing": {
+   "homes": 10881,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 57,
+   "pctBuiltBefore1960": 76,
+   "pctBuiltBefore1980": 87,
+   "pctOwnerOccupied": 65,
+   "pctSingleFamily": 45,
+   "pctIn2to4FamilyBuildings": 38,
+   "pctByDecade": {
+    "pre1940": 57,
+    "1940s": 9,
+    "1950s": 10,
+    "1960s": 7,
+    "1970s": 4,
+    "1980s": 2,
+    "1990s": 1,
+    "2000s": 2,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4936,
+   "attached": 650,
+   "two": 3228,
+   "threeFour": 942,
+   "fivePlus": 1125,
+   "mobile": 0,
+   "total": 10881
+  },
+  "heating": {
+   "occupiedHomes": 10412,
+   "homes": {
+    "gas": 7240,
+    "bottled": 159,
+    "electric": 1052,
+    "oil": 1921,
+    "solar": 5,
+    "other": 30,
+    "none": 5
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 2,
+    "electric": 10,
+    "oil": 18
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1159000,
+  "utilities": {
+   "electric": "Belmont Municipal Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 843,
+   "datedBefore1800": 8,
+   "dated1800s": 258,
+   "dated1900to1949": 315,
+   "oldestDatedYear": 1654,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     337
+    ],
+    [
+     "Craftsman",
+     124
+    ],
+    [
+     "English Revival",
+     91
+    ],
+    [
+     "Queen Anne",
+     84
+    ],
+    [
+     "Italianate",
+     43
+    ],
+    [
+     "Greek Revival",
+     39
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Common Street Historic District",
+    "Pleasant Street Historic District",
+    "Richardson Farm Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "McLean Hospital National Register District",
+    "Metropolitan State Hospital",
+    "Pleasant Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    97,
+    138
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,227 @@
+{
+ "slug": "stoneham-ma",
+ "name": "Stoneham",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "02180"
+ ],
+ "population2020": 23244,
+ "landSqMi": 6.0,
+ "waterSqMi": 0.6,
+ "fromMarlborough": {
+  "miles": 24.8,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 2.3
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 2.7
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 2.8
+  },
+  {
+   "slug": "woburn-ma",
+   "name": "Woburn",
+   "miles": 3.1
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 3.5
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 3.7
+  },
+  {
+   "slug": "reading-ma",
+   "name": "Reading",
+   "miles": 4.2
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 4.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Mass Eye and Ear — Stoneham",
+    "type": "outpatient specialty center, otolaryngology and ophthalmology"
+   },
+   {
+    "name": "Lahey Hospital & Medical Center — Stoneham",
+    "type": "outpatient practice site"
+   },
+   {
+    "name": "Fresenius Medical Care of Stoneham",
+    "type": "outpatient dialysis center"
+   },
+   {
+    "name": "Pizzarello & Silvestro Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Nandhavan Dental",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham",
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "outpatient specialty centers and medical office buildings",
+  "medicalCorridors": [
+   "Montvale Avenue"
+  ],
+  "note": "Do NOT reference Boston Regional Medical Center — closed February 1999. Montvale Avenue carries at least three distinct medical tenants.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Stoneham Board of Health/Health Department",
+  "boardOfHealthUrl": "https://www.stoneham-ma.gov/154/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 153,
+  "milesFromCoast": 10,
+  "housing": {
+   "homes": 10196,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 25,
+   "pctBuiltBefore1960": 46,
+   "pctBuiltBefore1980": 70,
+   "pctOwnerOccupied": 71,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 25,
+    "1940s": 5,
+    "1950s": 16,
+    "1960s": 12,
+    "1970s": 12,
+    "1980s": 12,
+    "1990s": 6,
+    "2000s": 4,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5531,
+   "attached": 412,
+   "two": 785,
+   "threeFour": 413,
+   "fivePlus": 3055,
+   "mobile": 0,
+   "total": 10196
+  },
+  "heating": {
+   "occupiedHomes": 9749,
+   "homes": {
+    "gas": 4320,
+    "bottled": 292,
+    "electric": 2057,
+    "oil": 2810,
+    "solar": 18,
+    "other": 107,
+    "none": 145
+   },
+   "pct": {
+    "gas": 44,
+    "bottled": 3,
+    "electric": 21,
+    "oil": 29,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 671900,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 235,
+   "datedBefore1800": 8,
+   "dated1800s": 172,
+   "dated1900to1949": 36,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     42
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Queen Anne",
+     36
+    ],
+    [
+     "Second Empire",
+     17
+    ],
+    [
+     "Victorian Eclectic",
+     12
+    ],
+    [
+     "Colonial Revival",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Central Square Historic District",
+    "Middlesex Fells Reservation Parkways",
+    "Middlesex Fells Reservoirs Historic District",
+    "Nobility Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 117,
+   "frostNightsRange": [
+    97,
+    135
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

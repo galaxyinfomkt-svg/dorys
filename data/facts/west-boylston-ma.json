@@ -1,0 +1,216 @@
+{
+ "slug": "west-boylston-ma",
+ "name": "West Boylston",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01583"
+ ],
+ "population2020": 7877,
+ "landSqMi": 13.0,
+ "waterSqMi": 0.9,
+ "fromMarlborough": {
+  "miles": 12.0,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "boylston-ma",
+   "name": "Boylston",
+   "miles": 3.7
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 4.1
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 5.4
+  },
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 5.7
+  },
+  {
+   "slug": "shrewsbury-ma",
+   "name": "Shrewsbury",
+   "miles": 6.9
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 7.0
+  },
+  {
+   "slug": "princeton-ma",
+   "name": "Princeton",
+   "miles": 7.5
+  },
+  {
+   "slug": "northborough-ma",
+   "name": "Northborough",
+   "miles": 7.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Medical Group — West Boylston Family Medicine",
+    "type": "primary care and family medicine office"
+   },
+   {
+    "name": "Oakdale Rehabilitation & Skilled Nursing Center",
+    "type": "skilled nursing facility"
+   },
+   {
+    "name": "Chris G Kirusis, DMD",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Central Mass Physical Therapy & Wellness",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "primary care and skilled nursing",
+  "medicalCorridors": [],
+  "note": "No assisted living located in West Boylston itself.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "West Boylston Board of Health",
+  "boardOfHealthUrl": "https://www.westboylston-ma.gov/board-health"
+ },
+ "measured": {
+  "elevationFt": 506,
+  "milesFromCoast": 42,
+  "housing": {
+   "homes": 2982,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 67,
+   "pctOwnerOccupied": 78,
+   "pctSingleFamily": 67,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 6,
+    "1950s": 23,
+    "1960s": 8,
+    "1970s": 15,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 7,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2012,
+   "attached": 373,
+   "two": 134,
+   "threeFour": 121,
+   "fivePlus": 342,
+   "mobile": 0,
+   "total": 2982
+  },
+  "heating": {
+   "occupiedHomes": 2982,
+   "homes": {
+    "gas": 1254,
+    "bottled": 192,
+    "electric": 401,
+    "oil": 1061,
+    "wood": 60,
+    "other": 14
+   },
+   "pct": {
+    "gas": 42,
+    "bottled": 6,
+    "electric": 13,
+    "oil": 36,
+    "wood": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 440000,
+  "utilities": {
+   "electric": "West Boylston Municipal Lighting Plant",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 216,
+   "datedBefore1800": 41,
+   "dated1800s": 120,
+   "dated1900to1949": 48,
+   "oldestDatedYear": 1730,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     44
+    ],
+    [
+     "Victorian Eclectic",
+     19
+    ],
+    [
+     "Colonial Revival",
+     16
+    ],
+    [
+     "Federal",
+     14
+    ],
+    [
+     "Queen Anne",
+     9
+    ],
+    [
+     "Italianate",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Bigelow Tavern Historic District",
+    "Oakdale Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    116,
+    159
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

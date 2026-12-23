@@ -1,0 +1,219 @@
+{
+ "slug": "sudbury-ma",
+ "name": "Sudbury",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01776"
+ ],
+ "population2020": 18934,
+ "landSqMi": 24.3,
+ "waterSqMi": 0.5,
+ "fromMarlborough": {
+  "miles": 7.2,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "maynard-ma",
+   "name": "Maynard",
+   "miles": 3.4
+  },
+  {
+   "slug": "wayland-ma",
+   "name": "Wayland",
+   "miles": 3.4
+  },
+  {
+   "slug": "framingham-ma",
+   "name": "Framingham",
+   "miles": 5.3
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 5.7
+  },
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 6.2
+  },
+  {
+   "slug": "weston-ma",
+   "name": "Weston",
+   "miles": 6.2
+  },
+  {
+   "slug": "lincoln-ma",
+   "name": "Lincoln",
+   "miles": 6.3
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 6.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Emerson Health Sudbury",
+    "type": "hospital-affiliated outpatient health center with imaging and laboratory"
+   },
+   {
+    "name": "Sudbury Family Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Sudbury Dental Excellence",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Emerson Health"
+  ],
+  "dominantFacilityType": "hospital-affiliated outpatient health center",
+  "medicalCorridors": [],
+  "note": "Emerson Health runs health centres in Bedford, Westford, Groton, Sudbury and Concord.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Sudbury Health Department / Board of Health",
+  "boardOfHealthUrl": "https://sudbury.ma.us/health/"
+ },
+ "measured": {
+  "elevationFt": 185,
+  "milesFromCoast": 23,
+  "housing": {
+   "homes": 6497,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 90,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 2,
+    "1950s": 17,
+    "1960s": 18,
+    "1970s": 10,
+    "1980s": 12,
+    "1990s": 10,
+    "2000s": 11,
+    "2010s": 10,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5446,
+   "attached": 526,
+   "two": 25,
+   "threeFour": 71,
+   "fivePlus": 429,
+   "mobile": 0,
+   "total": 6497
+  },
+  "heating": {
+   "occupiedHomes": 6297,
+   "homes": {
+    "gas": 3897,
+    "bottled": 416,
+    "electric": 527,
+    "oil": 1398,
+    "wood": 12,
+    "solar": 26,
+    "other": 10,
+    "none": 11
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 7,
+    "electric": 8,
+    "oil": 22
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 988900,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2025-09-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 524,
+   "datedBefore1800": 68,
+   "dated1800s": 197,
+   "dated1900to1949": 144,
+   "oldestDatedYear": 1647,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     61
+    ],
+    [
+     "Greek Revival",
+     55
+    ],
+    [
+     "Federal",
+     45
+    ],
+    [
+     "Italianate",
+     22
+    ],
+    [
+     "Postwar Traditional",
+     21
+    ],
+    [
+     "Bungalow",
+     21
+    ]
+   ],
+   "localHistoricDistricts": [
+    "George Pitts Tavern Historic District",
+    "Goodnow Library",
+    "King Philip Historic District",
+    "Old Sudbury Historic District",
+    "The Wayside Inn Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Sudbury Center Historic District",
+    "The Wayside Inn Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    112,
+    153
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,228 @@
+{
+ "slug": "northborough-ma",
+ "name": "Northborough",
+ "county": "Worcester County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01532"
+ ],
+ "population2020": 15741,
+ "landSqMi": 18.5,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 5.0,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "westborough-ma",
+   "name": "Westborough",
+   "miles": 4.2
+  },
+  {
+   "slug": "boylston-ma",
+   "name": "Boylston",
+   "miles": 4.2
+  },
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 4.3
+  },
+  {
+   "slug": "shrewsbury-ma",
+   "name": "Shrewsbury",
+   "miles": 4.4
+  },
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 5.4
+  },
+  {
+   "slug": "southborough-ma",
+   "name": "Southborough",
+   "miles": 6.2
+  },
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 6.5
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 6.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Health at Northborough Crossing",
+    "type": "multi-specialty outpatient center"
+   },
+   {
+    "name": "UMass Memorial Medical Group — Northborough Medical",
+    "type": "primary care office"
+   },
+   {
+    "name": "Northborough Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Family Dental Group (Northborough Office)",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Saint Vincent Physical Therapy at Northborough Crossing",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Flaherty Physical Therapy - Northborough",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "health-system multi-specialty outpatient center",
+  "medicalCorridors": [],
+  "note": "No hospital, surgery centre or dialysis centre confirmed in Northborough.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Northborough Board of Health",
+  "boardOfHealthUrl": "https://www.northboroughma.gov/board-health"
+ },
+ "measured": {
+  "elevationFt": 301,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 6108,
+   "typicalYearBuilt": 1980,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 49,
+   "pctOwnerOccupied": 83,
+   "pctSingleFamily": 75,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 2,
+    "1950s": 13,
+    "1960s": 9,
+    "1970s": 14,
+    "1980s": 18,
+    "1990s": 13,
+    "2000s": 9,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4566,
+   "attached": 489,
+   "two": 147,
+   "threeFour": 322,
+   "fivePlus": 584,
+   "mobile": 0,
+   "total": 6108
+  },
+  "heating": {
+   "occupiedHomes": 5929,
+   "homes": {
+    "gas": 2095,
+    "bottled": 444,
+    "electric": 807,
+    "oil": 2459,
+    "wood": 52,
+    "solar": 11,
+    "other": 61
+   },
+   "pct": {
+    "gas": 35,
+    "bottled": 7,
+    "electric": 14,
+    "oil": 41,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 620000,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 306,
+   "datedBefore1800": 40,
+   "dated1800s": 210,
+   "dated1900to1949": 41,
+   "oldestDatedYear": 1711,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     67
+    ],
+    [
+     "Victorian Eclectic",
+     42
+    ],
+    [
+     "Federal",
+     27
+    ],
+    [
+     "Colonial Revival",
+     18
+    ],
+    [
+     "Queen Anne",
+     17
+    ],
+    [
+     "Georgian",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Meeting House Common Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Wachusett Aqueduct Linear District",
+    "Westborough State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    120,
+    160
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

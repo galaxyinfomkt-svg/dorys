@@ -1,0 +1,245 @@
+{
+ "slug": "leominster-ma",
+ "name": "Leominster",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "city",
+ "zipCodes": [
+  "01453"
+ ],
+ "population2020": 43782,
+ "landSqMi": 28.8,
+ "waterSqMi": 0.9,
+ "fromMarlborough": {
+  "miles": 16.4,
+  "direction": "northwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "lunenburg-ma",
+   "name": "Lunenburg",
+   "miles": 5.0
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 5.0
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 5.5
+  },
+  {
+   "slug": "fitchburg-ma",
+   "name": "Fitchburg",
+   "miles": 6.1
+  },
+  {
+   "slug": "princeton-ma",
+   "name": "Princeton",
+   "miles": 7.1
+  },
+  {
+   "slug": "shirley-ma",
+   "name": "Shirley",
+   "miles": 7.5
+  },
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 8.6
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 9.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial HealthAlliance-Clinton Hospital — Leominster Campus",
+    "type": "acute care community hospital with 24/7 emergency department"
+   },
+   {
+    "name": "HealthAlliance-Clinton Hospital Leominster Campus Medical Office Building",
+    "type": "medical office building"
+   },
+   {
+    "name": "Leominster Family Dentists",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Coakley Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Leominster",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Joint Ventures Physical Therapy and Fitness - Leominster",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Leominster Rehabilitation and Nursing Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Life Care Center of Leominster",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Sunrise of Leominster",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "community acute care hospital campus serving North Central Massachusetts",
+  "medicalCorridors": [
+   "Hospital Road"
+  ],
+  "note": "The Leominster campus is the inpatient and emergency hub of the three-campus HealthAlliance-Clinton Hospital (Leominster, Fitchburg, Clinton).",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Leominster Health Department",
+  "boardOfHealthUrl": "https://www.leominster-ma.gov/261/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 390,
+  "milesFromCoast": 43,
+  "housing": {
+   "homes": 19255,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 23,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 62,
+   "pctSingleFamily": 47,
+   "pctIn2to4FamilyBuildings": 20,
+   "pctByDecade": {
+    "pre1940": 23,
+    "1940s": 6,
+    "1950s": 13,
+    "1960s": 12,
+    "1970s": 11,
+    "1980s": 16,
+    "1990s": 8,
+    "2000s": 7,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8983,
+   "attached": 956,
+   "two": 2003,
+   "threeFour": 1934,
+   "fivePlus": 5129,
+   "mobile": 250,
+   "total": 19255
+  },
+  "heating": {
+   "occupiedHomes": 18483,
+   "homes": {
+    "gas": 6287,
+    "bottled": 409,
+    "electric": 4494,
+    "oil": 6729,
+    "wood": 262,
+    "solar": 5,
+    "other": 158,
+    "none": 139
+   },
+   "pct": {
+    "gas": 34,
+    "bottled": 2,
+    "electric": 24,
+    "oil": 36,
+    "wood": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 380400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2013-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 115,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 344,
+   "datedBefore1800": 21,
+   "dated1800s": 206,
+   "dated1900to1949": 100,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     54
+    ],
+    [
+     "Queen Anne",
+     50
+    ],
+    [
+     "Federal",
+     31
+    ],
+    [
+     "Italianate",
+     26
+    ],
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Second Empire",
+     23
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Cluett Peabody and Company",
+    "Monument Square Historic District",
+    "Reed, W. S. Toy Company - Wachusett Shirt Company Historic District",
+    "Wachusett Shirt Company",
+    "Whitney, F. A. Carriage Company Complex District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    112,
+    161
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

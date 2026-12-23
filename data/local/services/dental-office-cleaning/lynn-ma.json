@@ -1,0 +1,54 @@
+{
+ "meta": "Dental office cleaning in Lynn, MA: busy city practices, waiting rooms that carry a full day of traffic, and written disinfectant and waste rules.",
+ "answer": "Lynn packs 101,253 residents into 10.7 square miles, so a dental practice there tends to see a full chair schedule and a waiting room that never really empties. Dory's Cleaning Services cleans dental offices across Lynn's six ZIP codes after the last patient, with the front of the office treated as seriously as the operatories.",
+ "sections": [
+  {
+   "heading": "A dense city changes where the dirt lands",
+   "paragraphs": [
+    "With roughly 9,500 people per square mile, Lynn is a crowded city, and a practice in the city has a lot of people moving through it. General dentistry is well represented: offices such as Lynn Family Dental Care and Alegre Dental as part of the local market, which is all they are here. They are not accounts of ours.",
+    "In a high-volume office the operatory is controlled by the clinical team all day, but the front is not. The check-in counter, payment terminal, clipboards, waiting-room chair arms and restroom fixtures are handled by every patient and every companion. Those surfaces get a full clean and disinfection on each visit, and the restroom is scrubbed rather than just mopped."
+   ]
+  },
+  {
+   "heading": "Mixing, dilution and the label",
+   "paragraphs": [
+    "One of the most frequent problems in dental offices is disinfectant that has been diluted by eye, mixed days ago or stored in a hot cabinet. The CDC dental guidance asks practices to follow the manufacturer on amount, dilution, contact time and disposal, and some solutions must be made fresh each day. Our approach in a Lynn practice:",
+    [
+     "ready-to-use products wherever the surface allows, so nobody is guessing a ratio",
+     "any solution that must be mixed is dated on the bottle",
+     "the contact time is written on the cart, and a surface that dries early is wetted again",
+     "Safety Data Sheets for everything we bring stay in your binder"
+    ]
+   ]
+  },
+  {
+   "heading": "Waste we find, and what we do with it",
+   "paragraphs": [
+    "Our crews empty general trash and recycling only. If blood-soaked gauze, an extracted tooth or a loose sharp turns up in an ordinary bin, the crew stops, leaves it in place and reports it, because sorting it would expose our staff and because segregation is a clinical duty under 29 CFR 1910.1030(d)(4)(iii). Amalgam and regulated waste stay with your contracted waste hauler.",
+    "Inside the operatory, we clean housekeeping surfaces such as floors, walls, sinks and cabinet exteriors, and the surfaces under barriers once your team has removed them at day's end. Waterlines, suction traps and instruments stay with your staff."
+   ]
+  },
+  {
+   "heading": "Routes and next steps",
+   "paragraphs": [
+    "Lynn is 31.4 miles east of our Marlborough base, and evening visits are set after each office's last appointment. Full detail on operatory scope and the Massachusetts Board of Registration in Dentistry rules is on our [dental office cleaning page](/services/dental-office-cleaning). Other healthcare settings in the city are on [our Lynn page](/locations/lynn-ma), and practices in [Saugus](/services/dental-office-cleaning/saugus-ma) and [Peabody](/services/dental-office-cleaning/peabody-ma) are on the same North Shore runs."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How often do OSHA inspectors actually cite dental offices?",
+   "a": "Federal OSHA cited the Bloodborne Pathogens Standard twelve times across seven inspections of dental offices between October 2024 and September 2025, more than any other standard for the sector. A written cleaning schedule is part of that standard, and we build it with you."
+  },
+  {
+   "q": "Who is the local health contact in Lynn?",
+   "a": "Lynn Public Health is the city's health department. Dental licensure and infection control rules come from the Massachusetts Board of Registration in Dentistry under 234 CMR, so a single set of logs should satisfy both."
+  },
+  {
+   "q": "Can we see the scope before we commit?",
+   "a": "Yes. The on-site assessment is free. Jeneva Thomas, our founder, brings 22 years of clinical experience to the walkthrough and sends a written operatory-by-operatory checklist. Call (978) 307-8107."
+  }
+ ],
+ "derived": {"9500": "101253 / 10.7 = 9463, rounded to 9,500"},
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP codes); CDC dental infection control guidance; OSHA citation data; Lynn Public Health page; practice names are market context, not clients."
+}

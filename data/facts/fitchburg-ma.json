@@ -1,0 +1,249 @@
+{
+ "slug": "fitchburg-ma",
+ "name": "Fitchburg",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "city",
+ "zipCodes": [
+  "01420"
+ ],
+ "population2020": 41946,
+ "landSqMi": 27.8,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 22.2,
+  "direction": "northwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "lunenburg-ma",
+   "name": "Lunenburg",
+   "miles": 5.0
+  },
+  {
+   "slug": "leominster-ma",
+   "name": "Leominster",
+   "miles": 6.1
+  },
+  {
+   "slug": "shirley-ma",
+   "name": "Shirley",
+   "miles": 9.1
+  },
+  {
+   "slug": "princeton-ma",
+   "name": "Princeton",
+   "miles": 10.7
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 10.8
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 10.9
+  },
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 12.5
+  },
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 12.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial HealthAlliance-Clinton Hospital — Fitchburg Campus",
+    "type": "outpatient and diagnostic campus (no emergency department, no inpatient beds)"
+   },
+   {
+    "name": "Simonds-Sinon Regional Cancer Center",
+    "type": "regional cancer center"
+   },
+   {
+    "name": "Community Health Connections — Fitchburg Community Health Center",
+    "type": "federally qualified community health center"
+   },
+   {
+    "name": "DiNinno Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Rollstone Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Fitchburg",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Complete Physical Therapy and Wellness",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Fitchburg Rehabilitation and Nursing Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "The Highlands",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "The Gables of Fitchburg",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "hospital-owned outpatient and diagnostic campus alongside community health center care",
+  "medicalCorridors": [
+   "Nichols Road"
+  ],
+  "note": "IMPORTANT: the Fitchburg (former Burbank) campus is OUTPATIENT ONLY. Emergency departments operate at the Clinton and Leominster campuses, not Fitchburg. Do not describe Fitchburg as having a hospital ED.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Fitchburg Health Department",
+  "boardOfHealthUrl": "https://www.fitchburgma.gov/211/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 452,
+  "milesFromCoast": 46,
+  "housing": {
+   "homes": 17744,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 43,
+   "pctBuiltBefore1960": 62,
+   "pctBuiltBefore1980": 79,
+   "pctOwnerOccupied": 54,
+   "pctSingleFamily": 42,
+   "pctIn2to4FamilyBuildings": 31,
+   "pctByDecade": {
+    "pre1940": 43,
+    "1940s": 7,
+    "1950s": 12,
+    "1960s": 10,
+    "1970s": 7,
+    "1980s": 7,
+    "1990s": 4,
+    "2000s": 7,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7522,
+   "attached": 1126,
+   "two": 2314,
+   "threeFour": 3205,
+   "fivePlus": 3534,
+   "mobile": 43,
+   "total": 17744
+  },
+  "heating": {
+   "occupiedHomes": 16659,
+   "homes": {
+    "gas": 8392,
+    "bottled": 541,
+    "electric": 2961,
+    "oil": 4300,
+    "wood": 260,
+    "solar": 75,
+    "other": 88,
+    "none": 42
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 3,
+    "electric": 18,
+    "oil": 26,
+    "wood": 2,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 336400,
+  "utilities": {
+   "electric": "Unitil (Fitchburg Gas & Electric)",
+   "gas": "Unitil (Fitchburg Gas & Electric)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 115,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 836,
+   "datedBefore1800": 35,
+   "dated1800s": 493,
+   "dated1900to1949": 234,
+   "oldestDatedYear": 1725,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     113
+    ],
+    [
+     "Greek Revival",
+     109
+    ],
+    [
+     "Colonial Revival",
+     75
+    ],
+    [
+     "Victorian Eclectic",
+     68
+    ],
+    [
+     "Italianate",
+     64
+    ],
+    [
+     "Federal",
+     52
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Monument Park Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Academy Street Educational Historic District",
+    "Crocker Field Historic District",
+    "Monument Park Historic District",
+    "Moran Square Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 140,
+   "frostNightsRange": [
+    120,
+    163
+   ],
+   "daysNeverAboveFreezing": 35,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,228 @@
+{
+ "slug": "acton-ma",
+ "name": "Acton",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01720"
+ ],
+ "population2020": 24021,
+ "landSqMi": 19.9,
+ "waterSqMi": 0.4,
+ "fromMarlborough": {
+  "miles": 11.2,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 4.0
+  },
+  {
+   "slug": "maynard-ma",
+   "name": "Maynard",
+   "miles": 4.1
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 4.2
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 4.5
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 5.3
+  },
+  {
+   "slug": "carlisle-ma",
+   "name": "Carlisle",
+   "miles": 5.3
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 7.0
+  },
+  {
+   "slug": "westford-ma",
+   "name": "Westford",
+   "miles": 7.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Acton Medical Associates",
+    "type": "large independent multi-site primary care group with on-site lab, imaging and weekend urgent care"
+   },
+   {
+    "name": "Acton Family Dentists",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Acton Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Acton",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Rehab Health 360",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Life Care Center of Acton",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Benchmark Senior Living at Robbins Brook",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "large independent primary care group practice",
+  "medicalCorridors": [],
+  "note": "No hospital and no hospital-system outpatient campus in Acton. Acton Medical Associates is physician-owned and independent, founded 1955, and is the town's main medical employer.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Acton Health Department",
+  "boardOfHealthUrl": "https://www.actonma.gov/Directory.aspx?did=18"
+ },
+ "measured": {
+  "elevationFt": 267,
+  "milesFromCoast": 26,
+  "housing": {
+   "homes": 9575,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 75,
+   "pctSingleFamily": 63,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 2,
+    "1950s": 13,
+    "1960s": 18,
+    "1970s": 19,
+    "1980s": 10,
+    "1990s": 12,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6061,
+   "attached": 790,
+   "two": 248,
+   "threeFour": 178,
+   "fivePlus": 2254,
+   "mobile": 0,
+   "total": 9575
+  },
+  "heating": {
+   "occupiedHomes": 9409,
+   "homes": {
+    "gas": 4896,
+    "bottled": 412,
+    "electric": 1816,
+    "oil": 2230,
+    "wood": 55
+   },
+   "pct": {
+    "gas": 52,
+    "bottled": 4,
+    "electric": 19,
+    "oil": 24,
+    "wood": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 807300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 822,
+   "datedBefore1800": 73,
+   "dated1800s": 491,
+   "dated1900to1949": 182,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     112
+    ],
+    [
+     "Greek Revival",
+     105
+    ],
+    [
+     "Italianate",
+     100
+    ],
+    [
+     "Queen Anne",
+     57
+    ],
+    [
+     "Victorian Eclectic",
+     46
+    ],
+    [
+     "Federal",
+     41
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Acton Centre Historic District",
+    "South Acton Village Historic District",
+    "West Acton Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Acton Centre Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    116,
+    156
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,226 @@
+{
+ "slug": "webster-ma",
+ "name": "Webster",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01570"
+ ],
+ "population2020": 17776,
+ "landSqMi": 12.4,
+ "waterSqMi": 2.2,
+ "fromMarlborough": {
+  "miles": 25.5,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "dudley-ma",
+   "name": "Dudley",
+   "miles": 4.6
+  },
+  {
+   "slug": "douglas-ma",
+   "name": "Douglas",
+   "miles": 4.8
+  },
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 5.7
+  },
+  {
+   "slug": "sutton-ma",
+   "name": "Sutton",
+   "miles": 7.6
+  },
+  {
+   "slug": "charlton-ma",
+   "name": "Charlton",
+   "miles": 8.7
+  },
+  {
+   "slug": "uxbridge-ma",
+   "name": "Uxbridge",
+   "miles": 10.4
+  },
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 10.5
+  },
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 10.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Health — Harrington Hospital, Webster Campus",
+    "type": "hospital campus with 24/7 emergency department and inpatient psychiatric units"
+   },
+   {
+    "name": "Reliant Medical Group Webster",
+    "type": "multi-specialty medical office building"
+   },
+   {
+    "name": "South County Dialysis Center",
+    "type": "outpatient dialysis center"
+   },
+   {
+    "name": "Webster Lake Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bidinger and Stiles",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health",
+   "Optum (Reliant Medical Group)",
+   "Fresenius Medical Care"
+  ],
+  "dominantFacilityType": "hospital campus with adjoining medical office and dialysis cluster",
+  "medicalCorridors": [
+   "Thompson Road"
+  ],
+  "note": "Thompson Road holds the hospital, the Reliant office and the dialysis centre — a real, verifiable address cluster. Harrington's main inpatient hospital is in Southbridge.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Webster Board of Health / Health Department",
+  "boardOfHealthUrl": "https://www.webster-ma.gov/495/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 457,
+  "milesFromCoast": 51,
+  "housing": {
+   "homes": 8229,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 30,
+   "pctBuiltBefore1960": 48,
+   "pctBuiltBefore1980": 66,
+   "pctOwnerOccupied": 60,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 31,
+   "pctByDecade": {
+    "pre1940": 30,
+    "1940s": 7,
+    "1950s": 11,
+    "1960s": 12,
+    "1970s": 7,
+    "1980s": 13,
+    "1990s": 11,
+    "2000s": 8,
+    "2010s": 2,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4329,
+   "attached": 265,
+   "two": 1068,
+   "threeFour": 1461,
+   "fivePlus": 1087,
+   "mobile": 19,
+   "total": 8229
+  },
+  "heating": {
+   "occupiedHomes": 7677,
+   "homes": {
+    "gas": 2197,
+    "bottled": 279,
+    "electric": 2163,
+    "oil": 2758,
+    "wood": 122,
+    "other": 158
+   },
+   "pct": {
+    "gas": 29,
+    "bottled": 4,
+    "electric": 28,
+    "oil": 36,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 361500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 370,
+   "datedBefore1800": 6,
+   "dated1800s": 237,
+   "dated1900to1949": 101,
+   "oldestDatedYear": 1718,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     90
+    ],
+    [
+     "Colonial Revival",
+     37
+    ],
+    [
+     "Italianate",
+     22
+    ],
+    [
+     "Victorian Eclectic",
+     22
+    ],
+    [
+     "Federal",
+     20
+    ],
+    [
+     "Queen Anne",
+     20
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Main Street Historic District",
+    "Webster Municipal Building",
+    "Webster Municipal Buildings Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 143,
+   "frostNightsRange": [
+    119,
+    160
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

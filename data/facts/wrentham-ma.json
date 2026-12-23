@@ -1,0 +1,217 @@
+{
+ "slug": "wrentham-ma",
+ "name": "Wrentham",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02093"
+ ],
+ "population2020": 12178,
+ "landSqMi": 21.7,
+ "waterSqMi": 0.9,
+ "fromMarlborough": {
+  "miles": 22.6,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 3.5
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 4.6
+  },
+  {
+   "slug": "foxborough-ma",
+   "name": "Foxborough",
+   "miles": 5.7
+  },
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 6.3
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 8.1
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 8.3
+  },
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 8.3
+  },
+  {
+   "slug": "blackstone-ma",
+   "name": "Blackstone",
+   "miles": 9.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "All American Assisted Living at Wrentham",
+    "type": "assisted living, memory care and respite"
+   },
+   {
+    "name": "Wrentham Developmental Center",
+    "type": "state intermediate care facility for individuals with intellectual disabilities"
+   },
+   {
+    "name": "Sein H. Siao, DMD & Associates, PC",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Smile Avenue Dental Studio",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Kaplan Development Group",
+   "Commonwealth of Massachusetts Department of Developmental Services"
+  ],
+  "dominantFacilityType": "assisted living and a state developmental center",
+  "medicalCorridors": [],
+  "note": "'Franklin-Wrentham Family Medicine' is physically in FRANKLIN, not Wrentham — a mailing-address trap.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Wrentham Board of Health",
+  "boardOfHealthUrl": "https://www.wrentham.gov/291/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 247,
+  "milesFromCoast": 24,
+  "housing": {
+   "homes": 4636,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 30,
+   "pctBuiltBefore1980": 44,
+   "pctOwnerOccupied": 82,
+   "pctSingleFamily": 75,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 5,
+    "1970s": 9,
+    "1980s": 16,
+    "1990s": 14,
+    "2000s": 10,
+    "2010s": 12,
+    "2020s": 4
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3485,
+   "attached": 283,
+   "two": 252,
+   "threeFour": 108,
+   "fivePlus": 508,
+   "mobile": 0,
+   "total": 4636
+  },
+  "heating": {
+   "occupiedHomes": 4339,
+   "homes": {
+    "gas": 1407,
+    "bottled": 188,
+    "electric": 613,
+    "oil": 2019,
+    "wood": 90,
+    "solar": 5,
+    "other": 17
+   },
+   "pct": {
+    "gas": 32,
+    "bottled": 4,
+    "electric": 14,
+    "oil": 47,
+    "wood": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 654900,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA), Liberty Utilities",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2022-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 335,
+   "datedBefore1800": 42,
+   "dated1800s": 162,
+   "dated1900to1949": 89,
+   "oldestDatedYear": 1600,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     77
+    ],
+    [
+     "Colonial Revival",
+     32
+    ],
+    [
+     "Federal",
+     28
+    ],
+    [
+     "Craftsman",
+     25
+    ],
+    [
+     "Italianate",
+     20
+    ],
+    [
+     "Victorian Eclectic",
+     20
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Wrentham State School"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 133,
+   "frostNightsRange": [
+    117,
+    152
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

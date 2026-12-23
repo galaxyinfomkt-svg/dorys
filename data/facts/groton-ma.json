@@ -1,0 +1,231 @@
+{
+ "slug": "groton-ma",
+ "name": "Groton",
+ "county": "Middlesex County",
+ "region": "Nashoba Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01450",
+  "01470",
+  "01471"
+ ],
+ "population2020": 11315,
+ "landSqMi": 32.8,
+ "waterSqMi": 1,
+ "fromMarlborough": {
+  "miles": 18.4,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 3.2
+  },
+  {
+   "slug": "shirley-ma",
+   "name": "Shirley",
+   "miles": 4.7
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 6.5
+  },
+  {
+   "slug": "westford-ma",
+   "name": "Westford",
+   "miles": 6.6
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 7.5
+  },
+  {
+   "slug": "lunenburg-ma",
+   "name": "Lunenburg",
+   "miles": 8.1
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 9.0
+  },
+  {
+   "slug": "chelmsford-ma",
+   "name": "Chelmsford",
+   "miles": 10.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "RiverCourt Residences",
+    "type": "assisted living, independent living and memory care"
+   },
+   {
+    "name": "Seven Hills Pediatric Center",
+    "type": "pediatric skilled nursing facility for medically complex children"
+   },
+   {
+    "name": "Emerson Health Primary Care Groton",
+    "type": "primary care office"
+   },
+   {
+    "name": "Smiles of Groton",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Groton Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Live Free Physical Therapy (Connections Physical Therapy) - Groton",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Emerson Health",
+   "Seven Hills Foundation"
+  ],
+  "dominantFacilityType": "senior living, pediatric skilled nursing and primary care",
+  "medicalCorridors": [],
+  "note": "UMass Memorial is building a new emergency facility in Groton, targeted for early 2027. Seven Hills Pediatric Center is a pediatric skilled nursing facility, a type usually excluded from CMS Nursing Home Compare.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Groton Board of Health",
+  "boardOfHealthUrl": "https://www.grotonma.gov/government/boards-and-committees/board-of-health/"
+ },
+ "measured": {
+  "elevationFt": 332,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 3818,
+   "typicalYearBuilt": 1988,
+   "pctBuiltBefore1940": 17,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 36,
+   "pctOwnerOccupied": 89,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 17,
+    "1940s": 2,
+    "1950s": 6,
+    "1960s": 5,
+    "1970s": 7,
+    "1980s": 17,
+    "1990s": 27,
+    "2000s": 10,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3049,
+   "attached": 223,
+   "two": 196,
+   "threeFour": 77,
+   "fivePlus": 273,
+   "mobile": 0,
+   "total": 3818
+  },
+  "heating": {
+   "occupiedHomes": 3705,
+   "homes": {
+    "gas": 912,
+    "bottled": 386,
+    "electric": 260,
+    "oil": 1982,
+    "coal": 11,
+    "wood": 47,
+    "other": 107
+   },
+   "pct": {
+    "gas": 25,
+    "bottled": 10,
+    "electric": 7,
+    "oil": 53,
+    "wood": 1,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 743400,
+  "utilities": {
+   "electric": "Groton Electric Light Department, National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2019-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 591,
+   "datedBefore1800": 66,
+   "dated1800s": 304,
+   "dated1900to1949": 148,
+   "oldestDatedYear": 1660,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     93
+    ],
+    [
+     "Federal",
+     83
+    ],
+    [
+     "Greek Revival",
+     81
+    ],
+    [
+     "Colonial Revival",
+     55
+    ],
+    [
+     "Italianate",
+     14
+    ],
+    [
+     "Colonial",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Groton Historic District #1",
+    "Groton Historic District #2",
+    "Groton Historic District #3",
+    "Groton Inn"
+   ],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    125,
+    166
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

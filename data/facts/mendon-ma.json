@@ -1,0 +1,215 @@
+{
+ "slug": "mendon-ma",
+ "name": "Mendon",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01756"
+ ],
+ "population2020": 6228,
+ "landSqMi": 17.8,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 17.4,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 2.1
+  },
+  {
+   "slug": "blackstone-ma",
+   "name": "Blackstone",
+   "miles": 3.8
+  },
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 3.8
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 4.6
+  },
+  {
+   "slug": "uxbridge-ma",
+   "name": "Uxbridge",
+   "miles": 5.6
+  },
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 6.3
+  },
+  {
+   "slug": "upton-ma",
+   "name": "Upton",
+   "miles": 6.5
+  },
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 6.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Mendon Internal Medicine",
+    "type": "internal medicine and adult primary care office"
+   },
+   {
+    "name": "Mendon Family Dentistry",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health (Milford Regional)"
+  ],
+  "dominantFacilityType": "primary care medical office building",
+  "medicalCorridors": [],
+  "note": "Milford Regional Endocrinology shares the same Uxbridge Road building. No assisted living in Mendon.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Mendon Board of Health",
+  "boardOfHealthUrl": "https://www.mendonma.gov/boh"
+ },
+ "measured": {
+  "elevationFt": 373,
+  "milesFromCoast": 34,
+  "housing": {
+   "homes": 2240,
+   "typicalYearBuilt": 1985,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 36,
+   "pctOwnerOccupied": 87,
+   "pctSingleFamily": 92,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 9,
+    "1970s": 5,
+    "1980s": 26,
+    "1990s": 20,
+    "2000s": 12,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2056,
+   "attached": 97,
+   "two": 62,
+   "threeFour": 25,
+   "fivePlus": 0,
+   "mobile": 0,
+   "total": 2240
+  },
+  "heating": {
+   "occupiedHomes": 2118,
+   "homes": {
+    "gas": 104,
+    "bottled": 220,
+    "electric": 88,
+    "oil": 1560,
+    "wood": 13,
+    "other": 116,
+    "none": 17
+   },
+   "pct": {
+    "gas": 5,
+    "bottled": 10,
+    "electric": 4,
+    "oil": 74,
+    "wood": 1,
+    "other": 5,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 616000,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 287,
+   "datedBefore1800": 19,
+   "dated1800s": 155,
+   "dated1900to1949": 68,
+   "oldestDatedYear": 1669,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     79
+    ],
+    [
+     "Federal",
+     38
+    ],
+    [
+     "Colonial Revival",
+     29
+    ],
+    [
+     "Craftsman",
+     20
+    ],
+    [
+     "Colonial",
+     18
+    ],
+    [
+     "Postwar Traditional",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Mendon Center Local Historic District",
+    "Washington Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Mendon Center Historic District",
+    "Mendon Center Local Historic District",
+    "North Avenue Rural Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    122,
+    158
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

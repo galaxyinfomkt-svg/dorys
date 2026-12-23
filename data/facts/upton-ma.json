@@ -1,0 +1,203 @@
+{
+ "slug": "upton-ma",
+ "name": "Upton",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01568"
+ ],
+ "population2020": 8000,
+ "landSqMi": 21.6,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 12.0,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 4.3
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 4.4
+  },
+  {
+   "slug": "hopkinton-ma",
+   "name": "Hopkinton",
+   "miles": 4.6
+  },
+  {
+   "slug": "grafton-ma",
+   "name": "Grafton",
+   "miles": 4.7
+  },
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 5.2
+  },
+  {
+   "slug": "westborough-ma",
+   "name": "Westborough",
+   "miles": 6.4
+  },
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 6.5
+  },
+  {
+   "slug": "holliston-ma",
+   "name": "Holliston",
+   "miles": 7.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Upton Dental Care",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "No assisted living, memory care or rest home physically in Upton. The Upton Center is a municipal senior center, not a care facility.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Upton Board of Health - Health Department",
+  "boardOfHealthUrl": "https://uptonma.gov/307/Board-of-Health---Health-Department"
+ },
+ "measured": {
+  "elevationFt": 299,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 3055,
+   "typicalYearBuilt": 1981,
+   "pctBuiltBefore1940": 18,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 48,
+   "pctOwnerOccupied": 87,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 18,
+    "1940s": 1,
+    "1950s": 7,
+    "1960s": 9,
+    "1970s": 12,
+    "1980s": 15,
+    "1990s": 17,
+    "2000s": 16,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2507,
+   "attached": 138,
+   "two": 142,
+   "threeFour": 114,
+   "fivePlus": 154,
+   "mobile": 0,
+   "total": 3055
+  },
+  "heating": {
+   "occupiedHomes": 3003,
+   "homes": {
+    "gas": 923,
+    "bottled": 85,
+    "electric": 287,
+    "oil": 1616,
+    "wood": 76,
+    "other": 16
+   },
+   "pct": {
+    "gas": 31,
+    "bottled": 3,
+    "electric": 10,
+    "oil": 54,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 576700,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2015-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 401,
+   "datedBefore1800": 38,
+   "dated1800s": 255,
+   "dated1900to1949": 63,
+   "oldestDatedYear": 1723,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     98
+    ],
+    [
+     "Federal",
+     28
+    ],
+    [
+     "Italianate",
+     25
+    ],
+    [
+     "Queen Anne",
+     25
+    ],
+    [
+     "Victorian Eclectic",
+     20
+    ],
+    [
+     "Postwar Traditional",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Upton Center Historic District",
+    "Upton State Forest - Civilian Conservation Corps"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    118,
+    155
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

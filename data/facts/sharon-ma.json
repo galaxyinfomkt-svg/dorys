@@ -1,0 +1,210 @@
+{
+ "slug": "sharon-ma",
+ "name": "Sharon",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "02067"
+ ],
+ "population2020": 18575,
+ "landSqMi": 23.4,
+ "waterSqMi": 1.0,
+ "fromMarlborough": {
+  "miles": 24.9,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "stoughton-ma",
+   "name": "Stoughton",
+   "miles": 4.2
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 4.5
+  },
+  {
+   "slug": "foxborough-ma",
+   "name": "Foxborough",
+   "miles": 4.5
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 5.5
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 5.6
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 7.4
+  },
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 8.1
+  },
+  {
+   "slug": "randolph-ma",
+   "name": "Randolph",
+   "miles": 8.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Sharon Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Alla Agamov, DMD",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "small independent medical and dental practices",
+  "medicalCorridors": [],
+  "note": "No hospital, surgery centre, dialysis centre or hospital-affiliated campus confirmed in Sharon. Nearest hospital-scale context is Foxborough and Norwood.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Sharon Health Department",
+  "boardOfHealthUrl": "https://www.sharonma.gov/1214/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 299,
+  "milesFromCoast": 16,
+  "housing": {
+   "homes": 6612,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 39,
+   "pctBuiltBefore1980": 63,
+   "pctOwnerOccupied": 88,
+   "pctSingleFamily": 83,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 3,
+    "1950s": 21,
+    "1960s": 11,
+    "1970s": 13,
+    "1980s": 15,
+    "1990s": 14,
+    "2000s": 5,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5468,
+   "attached": 194,
+   "two": 168,
+   "threeFour": 160,
+   "fivePlus": 622,
+   "mobile": 0,
+   "total": 6612
+  },
+  "heating": {
+   "occupiedHomes": 6393,
+   "homes": {
+    "gas": 4308,
+    "bottled": 92,
+    "electric": 560,
+    "oil": 1332,
+    "wood": 50,
+    "solar": 51
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 1,
+    "electric": 9,
+    "oil": 21,
+    "wood": 1,
+    "solar": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 737100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 484,
+   "datedBefore1800": 24,
+   "dated1800s": 147,
+   "dated1900to1949": 218,
+   "oldestDatedYear": 1717,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     110
+    ],
+    [
+     "Queen Anne",
+     48
+    ],
+    [
+     "Bungalow",
+     47
+    ],
+    [
+     "Craftsman",
+     32
+    ],
+    [
+     "Victorian Eclectic",
+     28
+    ],
+    [
+     "Greek Revival",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Historic District III",
+    "Sharon Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Borderland Historic District",
+    "Sharon Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 124,
+   "frostNightsRange": [
+    104,
+    144
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

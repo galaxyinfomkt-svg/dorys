@@ -1,0 +1,52 @@
+{
+ "meta": "Ambulatory and outpatient facility cleaning in Cambridge, MA: terminal cleans of procedure rooms, trained crews on record and care for older buildings.",
+ "answer": "Ambulatory and outpatient centers in Cambridge are judged on two separate questions: was each procedure room disinfected after every case, and was it terminally cleaned at day's end. Dory's Cleaning Services handles the terminal clean and the surrounding suite for outpatient facilities in the city, with signed completion records and training documentation a surveyor can pull on the spot.",
+ "sections": [
+  {
+   "heading": "Clearing up a common assumption about Cambridge",
+   "paragraphs": [
+    "People new to the city often picture Kendall Square as a medical district. It is a real place, but it is a biotech and life-sciences research cluster, not a row of clinics, and laboratory cleaning follows different rules from patient care. Outpatient care in Cambridge grows out of three health systems instead: Beth Israel Lahey Health, Cambridge Health Alliance and Mass General Brigham, alongside teaching hospitals and their academically affiliated clinics.",
+    "For a facilities director, that mix means procedure suites governed by different system policies, sometimes in the same neighborhood. Our scope adopts your system's product list and room sequence rather than importing one of our own."
+   ]
+  },
+  {
+   "heading": "Between cases versus the end of the day",
+   "paragraphs": [
+    "CMS Exhibit 351, the surveyor worksheet for surgery centers, keeps these as two items. Item A asks whether the room was disinfected with an EPA-registered product after each invasive procedure; item B asks whether it was terminally cleaned daily. A strong turnover does not cover a weak terminal clean, and the reverse is also true.",
+    [
+     "Turnover, usually your staff: table, arm boards, lights, positioning equipment, the contaminated floor area and waste.",
+     "Terminal, usually ours: high to low and clean to dirty, the entire floor including under fixed equipment, booms and light exteriors, cabinet fronts, kick buckets, step stools, and the pre-op and recovery bays with their rails and call devices."
+    ],
+    "Instruments and sterile supplies stay untouched, and the decontamination side of sterile processing gets its own equipment so nothing crosses into the clean side."
+   ]
+  },
+  {
+   "heading": "Old walls, modern procedure rooms",
+   "paragraphs": [
+    "Cambridge carries a long building record: the Massachusetts Historical Commission inventory lists 1,325 recorded properties, the oldest dated to 1630, and 677 from the nineteenth century. Districts such as Central Square appear on the National Register. When an outpatient suite is fitted into an older shell, the weak points tend to be the transitions: seams where new flooring meets old thresholds, painted trim around doors and porous patches the original finish left behind. We flag surfaces that can no longer be cleaned properly so your maintenance team can seal or replace them before a surveyor does it for you."
+   ]
+  },
+  {
+   "heading": "Paperwork that names the people who cleaned",
+   "paragraphs": [
+    "Exhibit 351 lists cleaning staff as a group whose infection control training the center must document. We provide training records for each crew member assigned to your site, a terminal-cleaning checklist for each procedure room, signed room completion records and ATP or fluorescent-marker results when you ask for verification.",
+    "More on the protocol is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Everything we offer in the city is listed under [Cambridge](/locations/cambridge-ma), and the same crews serve [Belmont](/services/ambulatory-outpatient/belmont-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you clean laboratory space in Kendall Square research buildings?",
+   "a": "That is not our specialty. Our crews are trained for patient-care environments such as procedure rooms, pre-op and recovery, and we would rather say so than stretch a healthcare protocol over a lab."
+  },
+  {
+   "q": "Can you follow our health system's product list instead of your own?",
+   "a": "Yes, and we prefer it. We confirm each product's EPA registration and wet time, check compatibility with light and equipment finishes, and attach the Safety Data Sheets to our file."
+  },
+  {
+   "q": "How does an assessment work?",
+   "a": "Jeneva Thomas, our founder, with 22 years of clinical background, walks the procedure rooms and recovery area with your facilities director at no charge. Call (978) 307-8107."
+  }
+ ],
+ "sources": "CMS Exhibit 351 (ASC infection control surveyor worksheet); 42 CFR 416.51; MACRIS via MassGIS (historic inventory); public listings (health systems, Kendall Square note); facility names are market context, not clients."
+}

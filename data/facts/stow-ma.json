@@ -1,0 +1,208 @@
+{
+ "slug": "stow-ma",
+ "name": "Stow",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01775"
+ ],
+ "population2020": 7174,
+ "landSqMi": 17.3,
+ "waterSqMi": 0.7,
+ "fromMarlborough": {
+  "miles": 6.1,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "maynard-ma",
+   "name": "Maynard",
+   "miles": 2.9
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 3.3
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 3.9
+  },
+  {
+   "slug": "bolton-ma",
+   "name": "Bolton",
+   "miles": 4.6
+  },
+  {
+   "slug": "acton-ma",
+   "name": "Acton",
+   "miles": 5.3
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 5.7
+  },
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 5.8
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 6.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Whitney Homestead",
+    "type": "rest home"
+   },
+   {
+    "name": "Stow Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Stow Family Dentists",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "small residential care",
+  "medicalCorridors": [],
+  "note": "Sources disagree on whether Whitney Homestead is a rest home or independent living. No Emerson Health location in Stow.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Stow Board of Health (Health Department/BOH); health agent services via Nashoba Associated Boards of Health (978) 772-3335",
+  "boardOfHealthUrl": "https://www.stow-ma.gov/290/Health-DepartmentBOH"
+ },
+ "measured": {
+  "elevationFt": 240,
+  "milesFromCoast": 29,
+  "housing": {
+   "homes": 2820,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 85,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 3,
+    "1950s": 8,
+    "1960s": 10,
+    "1970s": 17,
+    "1980s": 8,
+    "1990s": 7,
+    "2000s": 13,
+    "2010s": 12,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2248,
+   "attached": 144,
+   "two": 55,
+   "threeFour": 108,
+   "fivePlus": 265,
+   "mobile": 0,
+   "total": 2820
+  },
+  "heating": {
+   "occupiedHomes": 2773,
+   "homes": {
+    "gas": 610,
+    "bottled": 296,
+    "electric": 445,
+    "oil": 1376,
+    "wood": 19,
+    "other": 27
+   },
+   "pct": {
+    "gas": 22,
+    "bottled": 11,
+    "electric": 16,
+    "oil": 50,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 729600,
+  "utilities": {
+   "electric": "Hudson Light and Power Department",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 412,
+   "datedBefore1800": 30,
+   "dated1800s": 153,
+   "dated1900to1949": 165,
+   "oldestDatedYear": 1669,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     50
+    ],
+    [
+     "Federal",
+     47
+    ],
+    [
+     "Queen Anne",
+     25
+    ],
+    [
+     "Colonial Revival",
+     22
+    ],
+    [
+     "Altered beyond recognition",
+     18
+    ],
+    [
+     "Italianate",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    114,
+    155
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,237 @@
+{
+ "slug": "weymouth-ma",
+ "name": "Weymouth",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "city",
+ "zipCodes": [
+  "02188"
+ ],
+ "population2020": 57437,
+ "landSqMi": 16.8,
+ "waterSqMi": 4.8,
+ "fromMarlborough": {
+  "miles": 32.5,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "braintree-ma",
+   "name": "Braintree",
+   "miles": 2.9
+  },
+  {
+   "slug": "quincy-ma",
+   "name": "Quincy",
+   "miles": 5.0
+  },
+  {
+   "slug": "randolph-ma",
+   "name": "Randolph",
+   "miles": 5.8
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 7.4
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 9.4
+  },
+  {
+   "slug": "stoughton-ma",
+   "name": "Stoughton",
+   "miles": 10.1
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 12.3
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 12.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "South Shore Hospital",
+    "type": "acute care hospital, Level II trauma center"
+   },
+   {
+    "name": "Dana-Farber Brigham Cancer Center at South Shore Health",
+    "type": "cancer center"
+   },
+   {
+    "name": "Grayken Center for Treatment at South Shore Health",
+    "type": "substance use disorder treatment center"
+   },
+   {
+    "name": "Harvard Vanguard Medical Associates / Weymouth",
+    "type": "multispecialty group practice"
+   },
+   {
+    "name": "Weymouth Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Deluxe Family Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Cray Physical Therapy - Weymouth",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "South Shore Health",
+   "Dana-Farber Cancer Institute",
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "regional acute care hospital campus with a dense outpatient satellite cluster",
+  "medicalCorridors": [
+   "Columbian Street"
+  ],
+  "note": "The strongest healthcare market of the twenty. South Shore Hospital is the only verified Level II trauma center south of Boston and the only Massachusetts community hospital with a Level III NICU.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Weymouth Health Department",
+  "boardOfHealthUrl": "https://www.weymouth.ma.us/1556/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 79,
+  "milesFromCoast": 2,
+  "housing": {
+   "homes": 26733,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 46,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 67,
+   "pctSingleFamily": 55,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 8,
+    "1950s": 16,
+    "1960s": 12,
+    "1970s": 13,
+    "1980s": 11,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 14835,
+   "attached": 1276,
+   "two": 1010,
+   "threeFour": 802,
+   "fivePlus": 8733,
+   "mobile": 77,
+   "total": 26733
+  },
+  "heating": {
+   "occupiedHomes": 25759,
+   "homes": {
+    "gas": 11730,
+    "bottled": 670,
+    "electric": 6197,
+    "oil": 6874,
+    "wood": 37,
+    "solar": 28,
+    "other": 85,
+    "none": 138
+   },
+   "pct": {
+    "gas": 46,
+    "bottled": 3,
+    "electric": 24,
+    "oil": 27,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 552100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1190,
+   "datedBefore1800": 58,
+   "dated1800s": 672,
+   "dated1900to1949": 391,
+   "oldestDatedYear": 1636,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     180
+    ],
+    [
+     "Colonial Revival",
+     132
+    ],
+    [
+     "Victorian Eclectic",
+     105
+    ],
+    [
+     "Italianate",
+     86
+    ],
+    [
+     "Bungalow",
+     69
+    ],
+    [
+     "Queen Anne",
+     43
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Central Square Historic District",
+    "Front Street Historic District",
+    "Sea Street Historic District",
+    "Weymouth Civic District",
+    "Weymouth Meeting House District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 103,
+   "frostNightsRange": [
+    77,
+    122
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 52,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

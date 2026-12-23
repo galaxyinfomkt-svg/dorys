@@ -1,0 +1,244 @@
+{
+ "slug": "quincy-ma",
+ "name": "Quincy",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "city",
+ "zipCodes": [
+  "02169",
+  "02170",
+  "02171",
+  "02269"
+ ],
+ "population2020": 101636,
+ "landSqMi": 16.6,
+ "waterSqMi": 10.3,
+ "fromMarlborough": {
+  "miles": 28.4,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "braintree-ma",
+   "name": "Braintree",
+   "miles": 3.8
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 4.0
+  },
+  {
+   "slug": "weymouth-ma",
+   "name": "Weymouth",
+   "miles": 5.0
+  },
+  {
+   "slug": "randolph-ma",
+   "name": "Randolph",
+   "miles": 6.2
+  },
+  {
+   "slug": "brookline-ma",
+   "name": "Brookline",
+   "miles": 8.1
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 8.4
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 8.8
+  },
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 9.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Beth Israel Lahey Health Care Center – Quincy",
+    "type": "urgent care and multispecialty outpatient center"
+   },
+   {
+    "name": "Beth Israel Deaconess HealthCare – Quincy, Crown Colony",
+    "type": "multispecialty physician practice"
+   },
+   {
+    "name": "Manet Community Health Center",
+    "type": "federally qualified community health center"
+   },
+   {
+    "name": "Quincy Dentists Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Quincy Dental Specialists Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Quincy",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Quincy",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health",
+   "South Shore Health"
+  ],
+  "dominantFacilityType": "medical offices, community health centers and urgent care — no acute care hospital",
+  "medicalCorridors": [
+   "Crown Colony"
+  ],
+  "note": "CRITICAL: Quincy has NO acute care hospital and no emergency department. Quincy Medical Center closed inpatient care in 2014; the satellite ED closed in 2020. It is the largest Massachusetts city without one. Never name Quincy Medical Center on a live page. Crown Colony is a genuine place name but a general office park — say 'the Crown Colony area', not a medical corridor.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Quincy Health Department",
+  "boardOfHealthUrl": "https://www.quincyma.gov/departments/health/index.php"
+ },
+ "measured": {
+  "elevationFt": 36,
+  "milesFromCoast": 4,
+  "housing": {
+   "homes": 48072,
+   "typicalYearBuilt": 1958,
+   "pctBuiltBefore1940": 37,
+   "pctBuiltBefore1960": 52,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 45,
+   "pctSingleFamily": 33,
+   "pctIn2to4FamilyBuildings": 21,
+   "pctByDecade": {
+    "pre1940": 37,
+    "1940s": 7,
+    "1950s": 8,
+    "1960s": 6,
+    "1970s": 10,
+    "1980s": 9,
+    "1990s": 5,
+    "2000s": 6,
+    "2010s": 9,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 15717,
+   "attached": 2415,
+   "two": 5170,
+   "threeFour": 5050,
+   "fivePlus": 19464,
+   "mobile": 221,
+   "total": 48072
+  },
+  "heating": {
+   "occupiedHomes": 45285,
+   "homes": {
+    "gas": 24617,
+    "bottled": 1318,
+    "electric": 13409,
+    "oil": 5414,
+    "wood": 7,
+    "solar": 43,
+    "other": 129,
+    "none": 348
+   },
+   "pct": {
+    "gas": 54,
+    "bottled": 3,
+    "electric": 30,
+    "oil": 12,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 618500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1344,
+   "datedBefore1800": 19,
+   "dated1800s": 329,
+   "dated1900to1949": 826,
+   "oldestDatedYear": 1600,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     501
+    ],
+    [
+     "Queen Anne",
+     98
+    ],
+    [
+     "Four-square",
+     79
+    ],
+    [
+     "Craftsman",
+     58
+    ],
+    [
+     "Italianate",
+     50
+    ],
+    [
+     "Victorian Eclectic",
+     49
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Adams Birthplace Historic District",
+    "Adams National Historic Site Complex",
+    "Quincy Center Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Adams National Historic Site Complex",
+    "Baxter Street Historic District",
+    "Blue Hills Reservation Parkways",
+    "Furnace Brook Parkway",
+    "Mount Wollaston Cemetery",
+    "Quincy Shore Drive"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 97,
+   "frostNightsRange": [
+    71,
+    111
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

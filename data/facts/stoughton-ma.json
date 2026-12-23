@@ -1,0 +1,219 @@
+{
+ "slug": "stoughton-ma",
+ "name": "Stoughton",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "02072"
+ ],
+ "population2020": 29281,
+ "landSqMi": 16.1,
+ "waterSqMi": 0.4,
+ "fromMarlborough": {
+  "miles": 27.8,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 4.1
+  },
+  {
+   "slug": "sharon-ma",
+   "name": "Sharon",
+   "miles": 4.2
+  },
+  {
+   "slug": "randolph-ma",
+   "name": "Randolph",
+   "miles": 4.8
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 6.7
+  },
+  {
+   "slug": "braintree-ma",
+   "name": "Braintree",
+   "miles": 8.0
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 8.0
+  },
+  {
+   "slug": "foxborough-ma",
+   "name": "Foxborough",
+   "miles": 8.3
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 8.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "PAM Health Specialty Hospital of Stoughton",
+    "type": "long-term acute care hospital"
+   },
+   {
+    "name": "Signature Healthcare — Stoughton",
+    "type": "multi-specialty outpatient medical office"
+   },
+   {
+    "name": "Gerald Winkler, DMD",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Park Dental Group",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Signature Healthcare",
+   "PAM Health"
+  ],
+  "dominantFacilityType": "long-term acute care hospital and outpatient physician offices",
+  "medicalCorridors": [],
+  "note": "CLOSURE: New England Sinai Hospital in Stoughton closed permanently on 2 April 2024 under Steward Health Care. It must never appear as operating.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Stoughton Board of Health",
+  "boardOfHealthUrl": "https://www.stoughton.org/447/Health"
+ },
+ "measured": {
+  "elevationFt": 234,
+  "milesFromCoast": 13,
+  "housing": {
+   "homes": 11742,
+   "typicalYearBuilt": 1969,
+   "pctBuiltBefore1940": 17,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 74,
+   "pctSingleFamily": 63,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 17,
+    "1940s": 7,
+    "1950s": 12,
+    "1960s": 16,
+    "1970s": 20,
+    "1980s": 11,
+    "1990s": 5,
+    "2000s": 5,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7339,
+   "attached": 931,
+   "two": 559,
+   "threeFour": 654,
+   "fivePlus": 2237,
+   "mobile": 22,
+   "total": 11742
+  },
+  "heating": {
+   "occupiedHomes": 11302,
+   "homes": {
+    "gas": 6517,
+    "bottled": 252,
+    "electric": 1471,
+    "oil": 2763,
+    "coal": 39,
+    "wood": 30,
+    "solar": 63,
+    "other": 99,
+    "none": 68
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 2,
+    "electric": 13,
+    "oil": 24,
+    "solar": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 523800,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2015-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 109,
+   "datedBefore1800": 18,
+   "dated1800s": 59,
+   "dated1900to1949": 20,
+   "oldestDatedYear": 1732,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     14
+    ],
+    [
+     "Colonial",
+     12
+    ],
+    [
+     "Greek Revival",
+     10
+    ],
+    [
+     "Queen Anne",
+     9
+    ],
+    [
+     "Classical Revival",
+     9
+    ],
+    [
+     "Italianate",
+     5
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 119,
+   "frostNightsRange": [
+    99,
+    134
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,230 @@
+{
+ "slug": "hudson-ma",
+ "name": "Hudson",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01749"
+ ],
+ "population2020": 20092,
+ "landSqMi": 11.5,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 3.0,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 2.7
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 3.3
+  },
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 4.5
+  },
+  {
+   "slug": "bolton-ma",
+   "name": "Bolton",
+   "miles": 4.5
+  },
+  {
+   "slug": "maynard-ma",
+   "name": "Maynard",
+   "miles": 5.2
+  },
+  {
+   "slug": "southborough-ma",
+   "name": "Southborough",
+   "miles": 6.2
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 6.4
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 6.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Emerson Health Urgent Care Hudson",
+    "type": "hospital-affiliated urgent care center"
+   },
+   {
+    "name": "ReadyMED — Hudson",
+    "type": "urgent care center"
+   },
+   {
+    "name": "Hudson Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Hudson Dentistry & Braces",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Achieve Physical Therapy - Hudson",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Move Strong Physical Therapy",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Artisan at Hudson",
+    "type": "memory care residence"
+   }
+  ],
+  "healthSystems": [
+   "Emerson Health",
+   "Optum (Reliant Medical Group)"
+  ],
+  "dominantFacilityType": "urgent care and community physician offices",
+  "medicalCorridors": [],
+  "note": "No hospital in Hudson. The nearest is the UMass Memorial Marlborough Campus.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Hudson Health Department",
+  "boardOfHealthUrl": "https://www.townofhudson.org/205/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 210,
+  "milesFromCoast": 31,
+  "housing": {
+   "homes": 8858,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 23,
+   "pctBuiltBefore1960": 31,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 73,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 23,
+    "1940s": 2,
+    "1950s": 6,
+    "1960s": 19,
+    "1970s": 10,
+    "1980s": 14,
+    "1990s": 5,
+    "2000s": 12,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4769,
+   "attached": 633,
+   "two": 487,
+   "threeFour": 749,
+   "fivePlus": 1912,
+   "mobile": 308,
+   "total": 8858
+  },
+  "heating": {
+   "occupiedHomes": 8362,
+   "homes": {
+    "gas": 5216,
+    "bottled": 231,
+    "electric": 1811,
+    "oil": 918,
+    "wood": 79,
+    "other": 95,
+    "none": 12
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 3,
+    "electric": 22,
+    "oil": 11,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 496800,
+  "utilities": {
+   "electric": "Hudson Light and Power Department",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2019-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 386,
+   "datedBefore1800": 6,
+   "dated1800s": 167,
+   "dated1900to1949": 157,
+   "oldestDatedYear": 1693,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     48
+    ],
+    [
+     "Victorian Eclectic",
+     33
+    ],
+    [
+     "Italianate",
+     20
+    ],
+    [
+     "Greek Revival",
+     17
+    ],
+    [
+     "Colonial Revival",
+     15
+    ],
+    [
+     "Federal",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Felton, Silas Historic District"
+   ],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    115,
+    156
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

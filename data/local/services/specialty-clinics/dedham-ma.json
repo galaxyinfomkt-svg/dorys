@@ -1,0 +1,53 @@
+{
+ "meta": "Specialty clinic cleaning in Dedham, MA: a device-by-device map of who cleans what, finish-safe products and a utility closet that meets 105 CMR 140.",
+ "answer": "Who wipes the slit lamp, the allergy testing tray or the orthopedic positioning wedge? In a Dedham specialty clinic that question decides whether cleaning holds up under a state inspection. Dory's Cleaning Services answers it before the first night of work with a written map that gives every surface in the suite one owner.",
+ "sections": [
+  {
+   "heading": "The gray zone between clinician and cleaner",
+   "paragraphs": [
+    "Dermatology, ophthalmology, ENT, orthopedics and allergy each bring their own equipment, and most of it has a manufacturer's cleaning instruction that a general janitorial crew never reads. The usual failure is not dirt. It is a device that both teams assume the other one handles.",
+    "Massachusetts takes this seriously. Under 105 CMR 140.211(B) a clinic holding a state license must disinfect diagnostic and therapeutic equipment after each use to recognized standards of practice. That duty stays with the clinic, so our job is to take the surfaces that can safely be ours and to write down, in plain words, which ones are not."
+   ]
+  },
+  {
+   "heading": "Discipline by discipline",
+   "paragraphs": [
+    [
+     "Ophthalmology: we clean the exterior housings, tables and floors around slit lamps; chin rests and headrests between patients stay with your technicians unless you assign them to us in writing.",
+     "Dermatology: procedure chairs, carts and counters get cleaned before disinfecting, since a label kill claim assumes a pre-cleaned surface.",
+     "ENT: scopes and probes are semi-critical and need at least high-level disinfection by clinical staff, never a surface wipe from us.",
+     "Orthopedics and allergy: positioning aids, casting areas and testing counters are mapped one by one, with a product checked against each finish."
+    ]
+   ]
+  },
+  {
+   "heading": "What the state looks at besides the exam room",
+   "paragraphs": [
+    "Two clinic licensure sections land squarely on housekeeping. 105 CMR 140.206 expects cleaning compounds to be clearly labeled and kept in a locked utility closet with a service sink. 105 CMR 140.204 expects clean supply storage kept apart from the soiled workroom. We keep our own chemicals labeled, decanted only into marked bottles, and our cart never parks in the clean supply room.",
+    "Procedure rooms are cleaned last in the evening order, on their own cloths, so nothing from a restroom or a waiting area travels in."
+   ]
+  },
+  {
+   "heading": "Dedham as a place to run a specialty practice",
+   "paragraphs": [
+    "Dedham packs 25,364 residents into 10.3 square miles, and Beth Israel Lahey Health is the health system present in town. Specialty suites here often share a building with other practices, so we draw the cleaning scope along suite lines and confirm which corridor, restroom and lobby belong to whom.",
+    "We drive in from Marlborough, 20.2 miles to the west. Our [specialty clinic cleaning page](/services/specialty-clinics) carries the full protocol, and [our Dedham page](/locations/dedham-ma) lists the other settings we cover in town. Clinics in [Newton](/services/specialty-clinics/newton-ma) and [Brookline](/services/specialty-clinics/brookline-ma) are served on nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can your products damage our imaging or laser equipment finishes?",
+   "a": "That is checked before the first visit. We read the manufacturer's cleaning instructions for each device you list and choose products compatible with its housing, or leave that surface to your staff."
+  },
+  {
+   "q": "Who handles infectious waste from procedures?",
+   "a": "Your clinic and its waste hauler, as 105 CMR 140.211(F) expects. Our crew empties general trash only and reports anything regulated that ends up in the wrong bin."
+  },
+  {
+   "q": "What do we receive after each visit?",
+   "a": "A signed log by room and equipment area, plus a standing file with every product, its EPA registration number, contact time and Safety Data Sheet."
+  }
+ ],
+ "sources": "105 CMR 140.204, 140.206, 140.211; CDC Infection Prevention Checklist for Outpatient Settings; Census 2020 (population, area); public listings (health system)."
+}

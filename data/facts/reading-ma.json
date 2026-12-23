@@ -1,0 +1,223 @@
+{
+ "slug": "reading-ma",
+ "name": "Reading",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "01867"
+ ],
+ "population2020": 25518,
+ "landSqMi": 10.0,
+ "waterSqMi": 0.0,
+ "fromMarlborough": {
+  "miles": 26.3,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 3.0
+  },
+  {
+   "slug": "woburn-ma",
+   "name": "Woburn",
+   "miles": 4.1
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 4.2
+  },
+  {
+   "slug": "burlington-ma",
+   "name": "Burlington",
+   "miles": 5.4
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 6.0
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 6.0
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 6.6
+  },
+  {
+   "slug": "peabody-ma",
+   "name": "Peabody",
+   "miles": 6.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Winchester Hospital Reading Health Center",
+    "type": "outpatient center"
+   },
+   {
+    "name": "Beth Israel Lahey Health Primary Care — Reading Internal Medicine Associates",
+    "type": "primary care office"
+   },
+   {
+    "name": "Reading Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Pitcher Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bay State Physical Therapy - Reading",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "hospital-affiliated primary care and outpatient offices",
+  "medicalCorridors": [],
+  "note": "No hospital and no ambulatory surgery centre in Reading. Both confirmed sites sit in the same building on Pondmeadow Drive.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Reading Board of Health",
+  "boardOfHealthUrl": "https://www.readingma.gov/361/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 91,
+  "milesFromCoast": 11,
+  "housing": {
+   "homes": 9951,
+   "typicalYearBuilt": 1960,
+   "pctBuiltBefore1940": 27,
+   "pctBuiltBefore1960": 51,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 82,
+   "pctSingleFamily": 71,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 27,
+    "1940s": 9,
+    "1950s": 15,
+    "1960s": 13,
+    "1970s": 11,
+    "1980s": 4,
+    "1990s": 7,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7085,
+   "attached": 310,
+   "two": 377,
+   "threeFour": 323,
+   "fivePlus": 1856,
+   "mobile": 0,
+   "total": 9951
+  },
+  "heating": {
+   "occupiedHomes": 9740,
+   "homes": {
+    "gas": 4233,
+    "bottled": 420,
+    "electric": 931,
+    "oil": 4088,
+    "none": 68
+   },
+   "pct": {
+    "gas": 43,
+    "bottled": 4,
+    "electric": 10,
+    "oil": 42,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 809000,
+  "utilities": {
+   "electric": "Reading Municipal Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 419,
+   "datedBefore1800": 41,
+   "dated1800s": 209,
+   "dated1900to1949": 136,
+   "oldestDatedYear": 1694,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     74
+    ],
+    [
+     "Colonial Revival",
+     69
+    ],
+    [
+     "Federal",
+     55
+    ],
+    [
+     "Queen Anne",
+     46
+    ],
+    [
+     "Craftsman",
+     37
+    ],
+    [
+     "Italianate",
+     31
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Kemp Place",
+    "Summer Avenue Local Historic District",
+    "West Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Reading Common Historic District",
+    "Woburn Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 122,
+   "frostNightsRange": [
+    98,
+    140
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

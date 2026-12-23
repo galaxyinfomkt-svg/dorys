@@ -1,0 +1,226 @@
+{
+ "slug": "wayland-ma",
+ "name": "Wayland",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01778"
+ ],
+ "population2020": 13943,
+ "landSqMi": 15.0,
+ "waterSqMi": 0.8,
+ "fromMarlborough": {
+  "miles": 9.8,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "weston-ma",
+   "name": "Weston",
+   "miles": 2.9
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 3.4
+  },
+  {
+   "slug": "lincoln-ma",
+   "name": "Lincoln",
+   "miles": 5.2
+  },
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 5.3
+  },
+  {
+   "slug": "framingham-ma",
+   "name": "Framingham",
+   "miles": 5.3
+  },
+  {
+   "slug": "wellesley-ma",
+   "name": "Wellesley",
+   "miles": 5.5
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 6.4
+  },
+  {
+   "slug": "maynard-ma",
+   "name": "Maynard",
+   "miles": 6.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Sunrise of Wayland",
+    "type": "assisted living and memory care"
+   },
+   {
+    "name": "Carriage House at Lee's Farm",
+    "type": "independent living, assisted living and memory care"
+   },
+   {
+    "name": "The Residence at Paine Estate",
+    "type": "independent living, assisted living and memory care"
+   },
+   {
+    "name": "Wayland Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Lit Dental Esthetics & Implant Center",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Sunrise Senior Living",
+   "Northbridge Communities",
+   "LCB Senior Living"
+  ],
+  "dominantFacilityType": "senior living communities",
+  "medicalCorridors": [],
+  "note": "The Residence at Paine Estate is the former Traditions of Wayland — same building, renamed. If both names appear in a data set they are one facility. No medical or outpatient facility confirmed in Wayland.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Wayland Board of Health / Health Department",
+  "boardOfHealthUrl": "https://www.wayland.ma.us/227/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 117,
+  "milesFromCoast": 21,
+  "housing": {
+   "homes": 5245,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 19,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 88,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 19,
+    "1940s": 7,
+    "1950s": 20,
+    "1960s": 15,
+    "1970s": 7,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 6,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4131,
+   "attached": 506,
+   "two": 170,
+   "threeFour": 71,
+   "fivePlus": 367,
+   "mobile": 0,
+   "total": 5245
+  },
+  "heating": {
+   "occupiedHomes": 5062,
+   "homes": {
+    "gas": 3168,
+    "bottled": 82,
+    "electric": 602,
+    "oil": 1192,
+    "solar": 18
+   },
+   "pct": {
+    "gas": 63,
+    "bottled": 2,
+    "electric": 12,
+    "oil": 24
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 978400,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 267,
+   "datedBefore1800": 26,
+   "dated1800s": 169,
+   "dated1900to1949": 56,
+   "oldestDatedYear": 1645,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     47
+    ],
+    [
+     "Italianate",
+     37
+    ],
+    [
+     "Federal",
+     35
+    ],
+    [
+     "Greek Revival",
+     26
+    ],
+    [
+     "Colonial",
+     24
+    ],
+    [
+     "Victorian Eclectic",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bow Road Historic District",
+    "First Parish Church, Carriage Shed and Parish House",
+    "Wayland Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Cochituate Aqueduct Linear District",
+    "First Parish Church, Carriage Shed and Parish House",
+    "Wayland Center Historic District",
+    "Weston Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    107,
+    151
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

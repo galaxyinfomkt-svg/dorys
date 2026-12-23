@@ -1,0 +1,220 @@
+{
+ "slug": "blackstone-ma",
+ "name": "Blackstone",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01504"
+ ],
+ "population2020": 9208,
+ "landSqMi": 11.1,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 21.2,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 3.8
+  },
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 3.9
+  },
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 5.7
+  },
+  {
+   "slug": "uxbridge-ma",
+   "name": "Uxbridge",
+   "miles": 5.9
+  },
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 7.0
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 8.2
+  },
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 8.9
+  },
+  {
+   "slug": "wrentham-ma",
+   "name": "Wrentham",
+   "miles": 9.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Du Charme Estates",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "Oak Ledge Terrace",
+    "type": "assisted living and residential care home"
+   },
+   {
+    "name": "Blackstone Valley Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Blackstone Valley Physical Therapy Services - Blackstone",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "small assisted living residences",
+  "medicalCorridors": [],
+  "note": "Both confirmed via the CMS NPI Registry under the Assisted Living Facility taxonomy. No dialysis, urgent care or medical office building.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Blackstone Board of Health",
+  "boardOfHealthUrl": "https://www.townofblackstone.org/464/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 184,
+  "milesFromCoast": 36,
+  "housing": {
+   "homes": 4013,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 39,
+   "pctBuiltBefore1980": 62,
+   "pctOwnerOccupied": 73,
+   "pctSingleFamily": 61,
+   "pctIn2to4FamilyBuildings": 21,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 6,
+    "1950s": 11,
+    "1960s": 17,
+    "1970s": 6,
+    "1980s": 17,
+    "1990s": 10,
+    "2000s": 7,
+    "2010s": 4,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2467,
+   "attached": 242,
+   "two": 583,
+   "threeFour": 259,
+   "fivePlus": 462,
+   "mobile": 0,
+   "total": 4013
+  },
+  "heating": {
+   "occupiedHomes": 3904,
+   "homes": {
+    "gas": 1213,
+    "bottled": 79,
+    "electric": 381,
+    "oil": 2077,
+    "wood": 69,
+    "solar": 25,
+    "other": 60
+   },
+   "pct": {
+    "gas": 31,
+    "bottled": 2,
+    "electric": 10,
+    "oil": 53,
+    "wood": 2,
+    "solar": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 404400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Liberty Utilities",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 479,
+   "datedBefore1800": 15,
+   "dated1800s": 339,
+   "dated1900to1949": 108,
+   "oldestDatedYear": 1725,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     172
+    ],
+    [
+     "Colonial Revival",
+     69
+    ],
+    [
+     "Italianate",
+     37
+    ],
+    [
+     "Federal",
+     29
+    ],
+    [
+     "Victorian Eclectic",
+     26
+    ],
+    [
+     "Craftsman",
+     21
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District",
+    "Blackstone Manufacturing Company Historic District",
+    "East Blackstone Village Historic District",
+    "Farnum's Gate Historic District",
+    "Southwick - Daniels Farm"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    103,
+    144
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

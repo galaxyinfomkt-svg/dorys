@@ -1,0 +1,228 @@
+{
+ "slug": "foxborough-ma",
+ "name": "Foxborough",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "02035"
+ ],
+ "population2020": 18618,
+ "landSqMi": 19.8,
+ "waterSqMi": 1.0,
+ "fromMarlborough": {
+  "miles": 25.2,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "sharon-ma",
+   "name": "Sharon",
+   "miles": 4.5
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 5.7
+  },
+  {
+   "slug": "wrentham-ma",
+   "name": "Wrentham",
+   "miles": 5.7
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 5.9
+  },
+  {
+   "slug": "stoughton-ma",
+   "name": "Stoughton",
+   "miles": 8.3
+  },
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 8.6
+  },
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 9.0
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 9.1
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Mass General Brigham Healthcare Center, 20 Patriot Place",
+    "type": "large multi-specialty outpatient campus with day surgery and diagnostic radiology"
+   },
+   {
+    "name": "Mass General Brigham Healthcare Center, 22 Patriot Place",
+    "type": "outpatient specialty and primary care building"
+   },
+   {
+    "name": "Barounis Dental Family & Cosmetic",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Foxboro Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bay State Physical Therapy - Foxborough",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Highbar Physical Therapy - Foxborough",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "large hospital-affiliated ambulatory care campus",
+  "medicalCorridors": [
+   "Patriot Place"
+  ],
+  "note": "Patriot Place is a genuine, locally used name for this medical concentration. Services span cardiology, orthopedic surgery, dermatology, neurosurgery, OB/GYN and day surgery.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Foxborough Board of Health",
+  "boardOfHealthUrl": "https://www.foxboroughma.gov/boards_committees/board_of_health"
+ },
+ "measured": {
+  "elevationFt": 288,
+  "milesFromCoast": 21,
+  "housing": {
+   "homes": 7394,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 31,
+   "pctBuiltBefore1980": 55,
+   "pctOwnerOccupied": 74,
+   "pctSingleFamily": 61,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 2,
+    "1950s": 15,
+    "1960s": 12,
+    "1970s": 12,
+    "1980s": 14,
+    "1990s": 13,
+    "2000s": 10,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4512,
+   "attached": 314,
+   "two": 267,
+   "threeFour": 556,
+   "fivePlus": 1500,
+   "mobile": 245,
+   "total": 7394
+  },
+  "heating": {
+   "occupiedHomes": 7134,
+   "homes": {
+    "gas": 4003,
+    "bottled": 393,
+    "electric": 1043,
+    "oil": 1490,
+    "wood": 36,
+    "other": 169
+   },
+   "pct": {
+    "gas": 56,
+    "bottled": 6,
+    "electric": 15,
+    "oil": 21,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 606300,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 308,
+   "datedBefore1800": 17,
+   "dated1800s": 200,
+   "dated1900to1949": 71,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     49
+    ],
+    [
+     "Colonial Revival",
+     27
+    ],
+    [
+     "Victorian Eclectic",
+     22
+    ],
+    [
+     "Queen Anne",
+     21
+    ],
+    [
+     "Italianate",
+     19
+    ],
+    [
+     "Federal",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Baker Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Foxborough State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 127,
+   "frostNightsRange": [
+    107,
+    145
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

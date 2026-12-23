@@ -1,0 +1,233 @@
+{
+ "slug": "milton-ma",
+ "name": "Milton",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "02186"
+ ],
+ "population2020": 28630,
+ "landSqMi": 13.0,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 25.1,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "quincy-ma",
+   "name": "Quincy",
+   "miles": 4.0
+  },
+  {
+   "slug": "randolph-ma",
+   "name": "Randolph",
+   "miles": 4.8
+  },
+  {
+   "slug": "braintree-ma",
+   "name": "Braintree",
+   "miles": 4.8
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 5.0
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 5.1
+  },
+  {
+   "slug": "brookline-ma",
+   "name": "Brookline",
+   "miles": 6.5
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 6.9
+  },
+  {
+   "slug": "weymouth-ma",
+   "name": "Weymouth",
+   "miles": 7.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Beth Israel Deaconess Hospital — Milton",
+    "type": "acute care community hospital with 24-hour emergency department"
+   },
+   {
+    "name": "Harte Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Murphy Dental Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bay State Physical Therapy - Milton",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Elliott Physical Therapy - Milton",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "community hospital campus",
+  "medicalCorridors": [],
+  "note": "Open and stable, 100 beds. Quincy Medical Center in the neighbouring town closed in 2014, which increased Milton's catchment.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Milton Health Department",
+  "boardOfHealthUrl": "https://www.miltonma.gov/232/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 125,
+  "milesFromCoast": 7,
+  "housing": {
+   "homes": 9335,
+   "typicalYearBuilt": 1945,
+   "pctBuiltBefore1940": 46,
+   "pctBuiltBefore1960": 69,
+   "pctBuiltBefore1980": 81,
+   "pctOwnerOccupied": 85,
+   "pctSingleFamily": 75,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 46,
+    "1940s": 9,
+    "1950s": 14,
+    "1960s": 8,
+    "1970s": 5,
+    "1980s": 5,
+    "1990s": 4,
+    "2000s": 7,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7042,
+   "attached": 463,
+   "two": 1070,
+   "threeFour": 81,
+   "fivePlus": 679,
+   "mobile": 0,
+   "total": 9335
+  },
+  "heating": {
+   "occupiedHomes": 9094,
+   "homes": {
+    "gas": 6077,
+    "bottled": 141,
+    "electric": 766,
+    "oil": 1997,
+    "coal": 19,
+    "wood": 7,
+    "solar": 50,
+    "other": 7,
+    "none": 30
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 2,
+    "electric": 8,
+    "oil": 22,
+    "solar": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 933200,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 4634,
+   "datedBefore1800": 70,
+   "dated1800s": 732,
+   "dated1900to1949": 2836,
+   "oldestDatedYear": 1640,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     1583
+    ],
+    [
+     "Garrison Colonial",
+     430
+    ],
+    [
+     "Postwar Traditional",
+     371
+    ],
+    [
+     "Craftsman",
+     306
+    ],
+    [
+     "Ranch",
+     196
+    ],
+    [
+     "Cape",
+     168
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blue Hills Parkway",
+    "Blue Hills Reservation Parkways",
+    "Brush Hill Historic District",
+    "Davenport Estate Historic District",
+    "Dorchester-Milton Lower Mills Industrial District",
+    "Eustis Estate Historic District",
+    "Forbes, Capt. R. B. House",
+    "Milton Centre Historic District",
+    "Milton Hill Historic District",
+    "Neponset Valley Parkway",
+    "Railway Village Historic District",
+    "Scott's Woods Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 110,
+   "frostNightsRange": [
+    83,
+    126
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

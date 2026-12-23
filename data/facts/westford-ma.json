@@ -1,0 +1,223 @@
+{
+ "slug": "westford-ma",
+ "name": "Westford",
+ "county": "Middlesex County",
+ "region": "Nashoba Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01886"
+ ],
+ "population2020": 24643,
+ "landSqMi": 30.2,
+ "waterSqMi": 1.1,
+ "fromMarlborough": {
+  "miles": 17.5,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "chelmsford-ma",
+   "name": "Chelmsford",
+   "miles": 3.7
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 4.3
+  },
+  {
+   "slug": "carlisle-ma",
+   "name": "Carlisle",
+   "miles": 5.2
+  },
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 6.6
+  },
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 7.0
+  },
+  {
+   "slug": "acton-ma",
+   "name": "Acton",
+   "miles": 7.0
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 8.0
+  },
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 9.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Emerson Health Westford",
+    "type": "hospital-affiliated outpatient health center with imaging"
+   },
+   {
+    "name": "Circle Health Westford",
+    "type": "outpatient center with urgent care and diagnostic imaging"
+   },
+   {
+    "name": "Family Dentistry of Westford",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Westford Smiles Dental Center",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Emerson Health",
+   "Tufts Medicine"
+  ],
+  "dominantFacilityType": "hospital-affiliated outpatient and imaging centers",
+  "medicalCorridors": [
+   "Littleton Road (Route 110)"
+  ],
+  "note": "No hospital in town. Two competing systems both run outpatient campuses on Littleton Road, which is a genuine local concentration.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Westford Health Department",
+  "boardOfHealthUrl": "https://www.westfordma.gov/215/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 394,
+  "milesFromCoast": 28,
+  "housing": {
+   "homes": 9241,
+   "typicalYearBuilt": 1983,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 45,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 79,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 1,
+    "1950s": 8,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 15,
+    "1990s": 19,
+    "2000s": 11,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7317,
+   "attached": 728,
+   "two": 161,
+   "threeFour": 74,
+   "fivePlus": 956,
+   "mobile": 5,
+   "total": 9241
+  },
+  "heating": {
+   "occupiedHomes": 8795,
+   "homes": {
+    "gas": 6117,
+    "bottled": 349,
+    "electric": 810,
+    "oil": 1417,
+    "wood": 75,
+    "other": 19,
+    "none": 8
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 4,
+    "electric": 9,
+    "oil": 16,
+    "wood": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 748500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-07-01",
+   "specialized": "2028-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 726,
+   "datedBefore1800": 40,
+   "dated1800s": 302,
+   "dated1900to1949": 278,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     166
+    ],
+    [
+     "Colonial Revival",
+     96
+    ],
+    [
+     "Cape",
+     34
+    ],
+    [
+     "Federal",
+     29
+    ],
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Bungalow",
+     19
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Brookside Historic District",
+    "Forge Village Historic District",
+    "Graniteville Historic District",
+    "Parker Village Historic District",
+    "Westford Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    123,
+    165
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

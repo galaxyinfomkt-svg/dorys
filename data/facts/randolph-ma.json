@@ -1,0 +1,210 @@
+{
+ "slug": "randolph-ma",
+ "name": "Randolph",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "02368"
+ ],
+ "population2020": 34984,
+ "landSqMi": 9.8,
+ "waterSqMi": 0.6,
+ "fromMarlborough": {
+  "miles": 28.2,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "braintree-ma",
+   "name": "Braintree",
+   "miles": 3.3
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 3.8
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 4.8
+  },
+  {
+   "slug": "stoughton-ma",
+   "name": "Stoughton",
+   "miles": 4.8
+  },
+  {
+   "slug": "weymouth-ma",
+   "name": "Weymouth",
+   "miles": 5.8
+  },
+  {
+   "slug": "quincy-ma",
+   "name": "Quincy",
+   "miles": 6.2
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 7.4
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 8.2
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Randolph Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Randolph Dental Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bay State Physical Therapy - Randolph",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "BD Physical Therapy - Randolph",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "independent primary care and small private practices",
+  "medicalCorridors": [],
+  "note": "Genuinely low. No hospital, no ambulatory surgery centre, no confirmed freestanding dialysis. Residents use Milton, Braintree and Brockton facilities.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Randolph Health Department",
+  "boardOfHealthUrl": "https://www.randolph-ma.gov/341/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 217,
+  "milesFromCoast": 9,
+  "housing": {
+   "homes": 13080,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 38,
+   "pctBuiltBefore1980": 70,
+   "pctOwnerOccupied": 71,
+   "pctSingleFamily": 63,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 6,
+    "1950s": 17,
+    "1960s": 19,
+    "1970s": 13,
+    "1980s": 15,
+    "1990s": 3,
+    "2000s": 3,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8233,
+   "attached": 1272,
+   "two": 801,
+   "threeFour": 251,
+   "fivePlus": 2481,
+   "mobile": 42,
+   "total": 13080
+  },
+  "heating": {
+   "occupiedHomes": 12747,
+   "homes": {
+    "gas": 7037,
+    "bottled": 487,
+    "electric": 2414,
+    "oil": 2714,
+    "wood": 48,
+    "other": 47
+   },
+   "pct": {
+    "gas": 55,
+    "bottled": 4,
+    "electric": 19,
+    "oil": 21
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 496400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2026-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 754,
+   "datedBefore1800": 12,
+   "dated1800s": 326,
+   "dated1900to1949": 129,
+   "oldestDatedYear": 1713,
+   "stylesMostRecorded": [
+    [
+     "Contemporary",
+     253
+    ],
+    [
+     "Split-Level - Raised Ranch",
+     162
+    ],
+    [
+     "Ranch",
+     67
+    ],
+    [
+     "Colonial Revival",
+     58
+    ],
+    [
+     "Greek Revival",
+     54
+    ],
+    [
+     "Victorian Eclectic",
+     52
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 117,
+   "frostNightsRange": [
+    95,
+    132
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

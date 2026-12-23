@@ -1,0 +1,226 @@
+{
+ "slug": "saugus-ma",
+ "name": "Saugus",
+ "county": "Essex County",
+ "region": "North Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "01906"
+ ],
+ "population2020": 28619,
+ "landSqMi": 10.8,
+ "waterSqMi": 1.0,
+ "fromMarlborough": {
+  "miles": 28.7,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 2.5
+  },
+  {
+   "slug": "lynn-ma",
+   "name": "Lynn",
+   "miles": 2.7
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 3.5
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 3.6
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 4.3
+  },
+  {
+   "slug": "peabody-ma",
+   "name": "Peabody",
+   "miles": 5.1
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 5.8
+  },
+  {
+   "slug": "salem-ma",
+   "name": "Salem",
+   "miles": 6.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Salem Hospital Blood Draw Lab — Saugus",
+    "type": "outpatient laboratory"
+   },
+   {
+    "name": "North Shore Physicians Group — Saugus",
+    "type": "primary care office"
+   },
+   {
+    "name": "Petinge Dental - Stephen Petinge DMD",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Saugus Smiles",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Saugus",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Saugus",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "satellite lab and primary care offices",
+  "medicalCorridors": [],
+  "note": "Genuinely low. Union Hospital in neighbouring Lynn closed and was demolished, so Saugus residents travel to Salem or Melrose.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Saugus Board of Health",
+  "boardOfHealthUrl": "https://www.saugus-ma.gov/196/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 21,
+  "milesFromCoast": 5,
+  "housing": {
+   "homes": 11402,
+   "typicalYearBuilt": 1962,
+   "pctBuiltBefore1940": 29,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 72,
+   "pctSingleFamily": 66,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 29,
+    "1940s": 5,
+    "1950s": 12,
+    "1960s": 14,
+    "1970s": 11,
+    "1980s": 14,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7476,
+   "attached": 510,
+   "two": 882,
+   "threeFour": 436,
+   "fivePlus": 2050,
+   "mobile": 48,
+   "total": 11402
+  },
+  "heating": {
+   "occupiedHomes": 10958,
+   "homes": {
+    "gas": 6001,
+    "bottled": 231,
+    "electric": 2114,
+    "oil": 2427,
+    "wood": 88,
+    "other": 85,
+    "none": 12
+   },
+   "pct": {
+    "gas": 55,
+    "bottled": 2,
+    "electric": 19,
+    "oil": 22,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 603400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 317,
+   "datedBefore1800": 6,
+   "dated1800s": 132,
+   "dated1900to1949": 134,
+   "oldestDatedYear": 1630,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     33
+    ],
+    [
+     "Craftsman",
+     33
+    ],
+    [
+     "Greek Revival",
+     29
+    ],
+    [
+     "Italianate",
+     29
+    ],
+    [
+     "Colonial Revival",
+     28
+    ],
+    [
+     "Queen Anne",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Breakheart Reservation Parkways",
+    "Lynn Fells Parkway"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 99,
+   "frostNightsRange": [
+    72,
+    116
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,240 @@
+{
+ "slug": "malden-ma",
+ "name": "Malden",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "city",
+ "zipCodes": [
+  "02148"
+ ],
+ "population2020": 66263,
+ "landSqMi": 5.0,
+ "waterSqMi": 0.0,
+ "fromMarlborough": {
+  "miles": 25.8,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 1.8
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 2.6
+  },
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 3.4
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 3.5
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 3.7
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 4.7
+  },
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 4.8
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 5.2
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Tufts Medicine Behavioral Health Hospital",
+    "type": "behavioral health hospital"
+   },
+   {
+    "name": "Cambridge Health Alliance Malden Care Center",
+    "type": "multispecialty outpatient care center"
+   },
+   {
+    "name": "Family Dental of Malden",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Malden Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Spaulding Outpatient Center Malden",
+    "type": "rehabilitation clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Malden",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Atria Maplewood Place",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "Forestdale Park",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "Tufts Medicine",
+   "Cambridge Health Alliance"
+  ],
+  "dominantFacilityType": "behavioral health hospital and hospital-affiliated outpatient clinics",
+  "medicalCorridors": [],
+  "note": "Malden has NO acute-care general hospital. The former Malden Hospital closed; its site now holds the Tufts Medicine Behavioral Health Hospital, which opened February 2026 — new and confirmed open, not a legacy name.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Malden Board of Health",
+  "boardOfHealthUrl": "https://www.cityofmalden.org/188/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 11,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 27876,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 45,
+   "pctBuiltBefore1960": 56,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 41,
+   "pctSingleFamily": 24,
+   "pctIn2to4FamilyBuildings": 34,
+   "pctByDecade": {
+    "pre1940": 45,
+    "1940s": 5,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 8,
+    "1980s": 7,
+    "1990s": 7,
+    "2000s": 6,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6622,
+   "attached": 2041,
+   "two": 5987,
+   "threeFour": 3380,
+   "fivePlus": 9657,
+   "mobile": 73,
+   "total": 27876
+  },
+  "heating": {
+   "occupiedHomes": 26042,
+   "homes": {
+    "gas": 16006,
+    "bottled": 856,
+    "electric": 6068,
+    "oil": 2553,
+    "coal": 138,
+    "wood": 11,
+    "solar": 39,
+    "other": 172,
+    "none": 199
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 3,
+    "electric": 23,
+    "oil": 10,
+    "coal": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 633500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 544,
+   "datedBefore1800": 6,
+   "dated1800s": 333,
+   "dated1900to1949": 157,
+   "oldestDatedYear": 1649,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     86
+    ],
+    [
+     "Colonial Revival",
+     74
+    ],
+    [
+     "Italianate",
+     43
+    ],
+    [
+     "Classical Revival",
+     33
+    ],
+    [
+     "Victorian Eclectic",
+     29
+    ],
+    [
+     "Greek Revival",
+     23
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Fells Connector Parkways",
+    "Fellsmere Park Parkways",
+    "Middlesex Fells Reservation Parkways",
+    "Middlesex Fells Reservoirs Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 103,
+   "frostNightsRange": [
+    77,
+    120
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

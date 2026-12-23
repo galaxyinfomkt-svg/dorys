@@ -1,0 +1,246 @@
+{
+ "slug": "arlington-ma",
+ "name": "Arlington",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "02474",
+  "02476"
+ ],
+ "population2020": 46308,
+ "landSqMi": 5.1,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 20.5,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 1.8
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 2.6
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 2.8
+  },
+  {
+   "slug": "watertown-ma",
+   "name": "Watertown",
+   "miles": 3.5
+  },
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 3.7
+  },
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 3.8
+  },
+  {
+   "slug": "lexington-ma",
+   "name": "Lexington",
+   "miles": 3.8
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 4.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Mount Auburn Hospital / Beth Israel Lahey Health, 22 Mill Street",
+    "type": "hospital-affiliated outpatient medical offices"
+   },
+   {
+    "name": "Dental Associates of Arlington",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Arlington Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Arlington",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Boston Physical Therapy & Wellness - Arlington",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Park Avenue Healthcare",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Sunrise of Arlington",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "Brightview Arlington",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "outpatient medical offices and primary care; no hospital in town",
+  "medicalCorridors": [],
+  "note": "Arlington has NO hospital. Symmes Hospital closed in 1999, was demolished in 2008 and the site is now housing — never reference it as operating. Nearest hospitals are Mount Auburn in Cambridge and Winchester Hospital in Winchester.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Arlington Health Department",
+  "boardOfHealthUrl": "https://www.arlingtonma.gov/departments/health-human-services/health-department"
+ },
+ "measured": {
+  "elevationFt": 70,
+  "milesFromCoast": 11,
+  "housing": {
+   "homes": 20746,
+   "typicalYearBuilt": 1945,
+   "pctBuiltBefore1940": 47,
+   "pctBuiltBefore1960": 65,
+   "pctBuiltBefore1980": 86,
+   "pctOwnerOccupied": 62,
+   "pctSingleFamily": 38,
+   "pctIn2to4FamilyBuildings": 29,
+   "pctByDecade": {
+    "pre1940": 47,
+    "1940s": 6,
+    "1950s": 12,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 4,
+    "1990s": 2,
+    "2000s": 3,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7856,
+   "attached": 1532,
+   "two": 4957,
+   "threeFour": 1151,
+   "fivePlus": 5170,
+   "mobile": 69,
+   "total": 20746
+  },
+  "heating": {
+   "occupiedHomes": 20005,
+   "homes": {
+    "gas": 11835,
+    "bottled": 586,
+    "electric": 3608,
+    "oil": 3646,
+    "wood": 49,
+    "solar": 33,
+    "other": 63,
+    "none": 185
+   },
+   "pct": {
+    "gas": 59,
+    "bottled": 3,
+    "electric": 18,
+    "oil": 18,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 933800,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1222,
+   "datedBefore1800": 15,
+   "dated1800s": 595,
+   "dated1900to1949": 506,
+   "oldestDatedYear": 1637,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     307
+    ],
+    [
+     "Queen Anne",
+     128
+    ],
+    [
+     "Craftsman",
+     100
+    ],
+    [
+     "Victorian Eclectic",
+     98
+    ],
+    [
+     "Italianate",
+     83
+    ],
+    [
+     "Greek Revival",
+     82
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Avon Place Historic District",
+    "Broadway Historic District",
+    "Central Street Historic District",
+    "Jason - Gray Historic District",
+    "Mount Gilboa - Crescent Hill Historic District",
+    "Pleasant Street Historic District",
+    "Russell Street Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Arlington Center Historic District",
+    "Kensington Park Historic District",
+    "Mystic Valley Parkway",
+    "Orvis Road Historic District",
+    "Peirce Farm Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 120,
+   "frostNightsRange": [
+    97,
+    138
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

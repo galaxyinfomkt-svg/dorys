@@ -1,0 +1,251 @@
+{
+ "slug": "danvers-ma",
+ "name": "Danvers",
+ "county": "Essex County",
+ "region": "North Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "01923"
+ ],
+ "population2020": 28087,
+ "landSqMi": 13.3,
+ "waterSqMi": 0.9,
+ "fromMarlborough": {
+  "miles": 34.5,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "peabody-ma",
+   "name": "Peabody",
+   "miles": 2.9
+  },
+  {
+   "slug": "beverly-ma",
+   "name": "Beverly",
+   "miles": 5.6
+  },
+  {
+   "slug": "salem-ma",
+   "name": "Salem",
+   "miles": 5.8
+  },
+  {
+   "slug": "lynn-ma",
+   "name": "Lynn",
+   "miles": 6.9
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 7.5
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 8.0
+  },
+  {
+   "slug": "reading-ma",
+   "name": "Reading",
+   "miles": 8.3
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 9.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Mass General Brigham Healthcare Center — Danvers",
+    "type": "multi-specialty outpatient campus with outpatient surgery and urgent care"
+   },
+   {
+    "name": "Mass General Brigham Imaging — Danvers",
+    "type": "comprehensive outpatient imaging"
+   },
+   {
+    "name": "Beth Israel Lahey Health Care Center — Danvers",
+    "type": "multispecialty outpatient center"
+   },
+   {
+    "name": "Hathorne Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Danvers Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Danvers",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Danvers",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Hunt Nursing and Rehabilitation Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Brightview Danvers",
+    "type": "senior living community with assisted living"
+   },
+   {
+    "name": "The Atrium at Veronica Drive",
+    "type": "memory care residence"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham",
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "large hospital-affiliated outpatient campuses",
+  "medicalCorridors": [
+   "Endicott Street"
+  ],
+  "note": "No licensed hospital, but among the densest outpatient towns in the region — two competing systems run full multispecialty campuses with surgery.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Danvers Public Health",
+  "boardOfHealthUrl": "https://www.danversma.gov/358/Public-Health"
+ },
+ "measured": {
+  "elevationFt": 23,
+  "milesFromCoast": 4,
+  "housing": {
+   "homes": 11536,
+   "typicalYearBuilt": 1963,
+   "pctBuiltBefore1940": 25,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 69,
+   "pctSingleFamily": 58,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 25,
+    "1940s": 3,
+    "1950s": 15,
+    "1960s": 19,
+    "1970s": 7,
+    "1980s": 9,
+    "1990s": 5,
+    "2000s": 10,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6643,
+   "attached": 698,
+   "two": 800,
+   "threeFour": 488,
+   "fivePlus": 2759,
+   "mobile": 133,
+   "total": 11536
+  },
+  "heating": {
+   "occupiedHomes": 11005,
+   "homes": {
+    "gas": 5343,
+    "bottled": 274,
+    "electric": 1633,
+    "oil": 3504,
+    "wood": 39,
+    "other": 81,
+    "none": 131
+   },
+   "pct": {
+    "gas": 49,
+    "bottled": 2,
+    "electric": 15,
+    "oil": 32,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 644200,
+  "utilities": {
+   "electric": "Danvers Electric Division",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 643,
+   "datedBefore1800": 57,
+   "dated1800s": 425,
+   "dated1900to1949": 78,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     153
+    ],
+    [
+     "Italianate",
+     81
+    ],
+    [
+     "Colonial Revival",
+     36
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Victorian Eclectic",
+     31
+    ],
+    [
+     "Colonial",
+     23
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Glen Magna Estate",
+    "Holten House",
+    "Salem Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Glen Magna Estate",
+    "Holten House",
+    "Salem Village Historic District",
+    "State Lunatic Hospital at Danvers"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 116,
+   "frostNightsRange": [
+    90,
+    133
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "medford-ma",
+ "name": "Medford",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "city",
+ "zipCodes": [
+  "02153",
+  "02155"
+ ],
+ "population2020": 59659,
+ "landSqMi": 8.1,
+ "waterSqMi": 0.6,
+ "fromMarlborough": {
+  "miles": 23.2,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 2.3
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 2.6
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 2.7
+  },
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 2.8
+  },
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 3.3
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 3.4
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 3.5
+  },
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 4.1
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Lawrence Memorial Hospital of Medford",
+    "type": "outpatient and urgent care campus (no emergency department)"
+   },
+   {
+    "name": "Renato Carpinito DMD",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Medford Square Dentistry & Implants",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Medford",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Professional Physical Therapy - Medford",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Tufts Medicine"
+  ],
+  "dominantFacilityType": "hospital-affiliated outpatient campus, urgent care and ambulatory surgery",
+  "medicalCorridors": [],
+  "note": "CREDIBILITY RISK: still branded 'Hospital' but it cut all med/surg and ICU beds in 2017 and permanently closed its emergency department in 2018. Never describe it as a full-service hospital or imply an ER.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Medford Health and Human Services Department",
+  "boardOfHealthUrl": "https://www.medfordma.org/departments/health-department"
+ },
+ "measured": {
+  "elevationFt": 13,
+  "milesFromCoast": 9,
+  "housing": {
+   "homes": 25587,
+   "typicalYearBuilt": 1942,
+   "pctBuiltBefore1940": 49,
+   "pctBuiltBefore1960": 64,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 54,
+   "pctSingleFamily": 34,
+   "pctIn2to4FamilyBuildings": 34,
+   "pctByDecade": {
+    "pre1940": 49,
+    "1940s": 6,
+    "1950s": 9,
+    "1960s": 5,
+    "1970s": 7,
+    "1980s": 8,
+    "1990s": 3,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8648,
+   "attached": 1712,
+   "two": 6929,
+   "threeFour": 1832,
+   "fivePlus": 6388,
+   "mobile": 78,
+   "total": 25587
+  },
+  "heating": {
+   "occupiedHomes": 24339,
+   "homes": {
+    "gas": 15034,
+    "bottled": 528,
+    "electric": 4723,
+    "oil": 3543,
+    "solar": 67,
+    "other": 255,
+    "none": 189
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 2,
+    "electric": 19,
+    "oil": 15,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 755500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 2153,
+   "datedBefore1800": 20,
+   "dated1800s": 876,
+   "dated1900to1949": 975,
+   "oldestDatedYear": 1645,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     323
+    ],
+    [
+     "Queen Anne",
+     289
+    ],
+    [
+     "Italianate",
+     152
+    ],
+    [
+     "Craftsman",
+     122
+    ],
+    [
+     "Greek Revival",
+     100
+    ],
+    [
+     "Altered beyond recognition",
+     81
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fletcher, Jonathan House",
+    "Hillside Avenue Historic District",
+    "Marm Simonds Hill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Fells Connector Parkways",
+    "Hillside Avenue Historic District",
+    "Middlesex Canal Historic and Archaeological District",
+    "Middlesex Fells Reservation Parkways",
+    "Middlesex Fells Reservoirs Historic District",
+    "Mystic Valley Parkway",
+    "Old Ship Street Historic District",
+    "Revere Beach Parkway",
+    "Unitarian Universalist Church and Parsonage"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 110,
+   "frostNightsRange": [
+    87,
+    127
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

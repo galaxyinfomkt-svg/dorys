@@ -1,0 +1,56 @@
+{
+ "meta": "Ambulatory and outpatient facility cleaning in Stow, MA: terminal cleans after the last case, training records for surveyors and a plan for storm days.",
+ "answer": "Stow has no surgery center we could confirm in town, so this page is written for a facilities director who runs an outpatient procedure suite in Stow or manages one here alongside sites in nearby towns. Dory's Cleaning Services, 6.1 miles away in Marlborough, provides the evening terminal clean after the last case and the training paperwork surveyors ask for.",
+ "sections": [
+  {
+   "heading": "An honest picture of Stow's healthcare",
+   "paragraphs": [
+    "The town's listed care settings are small: a rest home and two general dental practices, with small residential care as the dominant type. Sources even disagree on whether Whitney Homestead is a rest home or independent living. There is no Emerson Health location in Stow. A procedure room here is more likely to sit inside a practice than in a freestanding center, and the cleaning standard does not shrink with the building."
+   ]
+  },
+  {
+   "heading": "Between cases and after the last case are two jobs",
+   "paragraphs": [
+    "CMS separates them on its surgery center worksheet, Exhibit 351. Item A asks whether each operating or procedure room is cleaned and disinfected after every invasive procedure. Item B asks, separately, whether the room is terminally cleaned each day. A no on either is a deficient practice.",
+    "Your perioperative team turns rooms between cases. Our crew arrives after the last case for the terminal clean:",
+    [
+     "High to low, clean to dirty: lights and booms first, then monitors, IV poles and anesthesia cart exteriors.",
+     "Procedure table, stretchers, kick buckets and step stools.",
+     "Pre-op and recovery bays: rails, call devices, curtains on your schedule.",
+     "The entire floor, including under fixed equipment, not only the contaminated zone.",
+     "A signed completion record for each room before we leave."
+    ],
+    "Sterile supplies and instruments stay untouched, and our cart follows your reprocessing flow from soiled to clean without crossing back."
+   ]
+  },
+  {
+   "heading": "The training question surveyors ask",
+   "paragraphs": [
+    "The same CMS worksheet names cleaning staff as a category in questions 19, 19b, 19d and 19e and asks for documentation that they were trained in the center's infection control program. A center that outsources cleaning still owns that answer. Ask us, as you would any vendor, for a training record covering each person assigned to your rooms, and keep it in your file before a surveyor asks."
+   ]
+  },
+  {
+   "heading": "Power, snow and the evening schedule",
+   "paragraphs": [
+    "Electric service in Stow comes from Hudson Light and Power Department, a municipal light plant, rather than one of the large investor-owned utilities. If a storm interrupts power during the evening, your facility's restart plan decides when rooms reopen, and our terminal clean starts that room over from the top.",
+    "Winters are long here. NOAA normals show about 136 frost nights a year and roughly 29 days when the air stays below freezing, and the state building code sets a 50 psf ground snow load for the town. We plan entry floor care and late arrivals for storm nights with your team in advance.",
+    "Our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient) has the full protocol. Visit [Stow services](/locations/stow-ma) for other settings in town, or see neighboring [Acton](/services/ambulatory-outpatient/acton-ma) and [Marlborough](/services/ambulatory-outpatient/marlborough-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our last case ends at different times each day. Can the crew adjust?",
+   "a": "Yes. Terminal cleaning starts after the last case, so we set a standard start time and agree how your charge nurse tells us when the final room is released."
+  },
+  {
+   "q": "How do you verify a terminal clean?",
+   "a": "Each room gets a signed completion record, and ATP or fluorescent-marker checks can be added so you have measured results on file."
+  },
+  {
+   "q": "Who is the local health contact in Stow?",
+   "a": "The Stow Board of Health, with health agent services from the Nashoba Associated Boards of Health. The Massachusetts DPH licenses clinics under 105 CMR 140."
+  }
+ ],
+ "sources": "public listings (care settings, Board of Health); MassGIS utility layers; NOAA RCC-ACIS 1991-2020; 780 CMR 10th ed.; CMS Exhibit 351; 42 CFR 416.51."
+}

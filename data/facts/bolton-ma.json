@@ -1,0 +1,209 @@
+{
+ "slug": "bolton-ma",
+ "name": "Bolton",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01740"
+ ],
+ "population2020": 5665,
+ "landSqMi": 19.9,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 7.0,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 4.1
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 4.5
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 4.5
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 4.6
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 4.8
+  },
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 4.9
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 5.2
+  },
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 6.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Bolton Country Manor",
+    "type": "independent and affordable senior housing"
+   },
+   {
+    "name": "Dentistry by Dr. David (Bolton Dental)",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "senior housing",
+  "medicalCorridors": [],
+  "note": "Not a licensed assisted living residence — it is the town's elderly housing complex. No assisted living or memory care in Bolton.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Bolton Board of Health",
+  "boardOfHealthUrl": "https://www.townofbolton.com/board-health/pages/contacts-resources"
+ },
+ "measured": {
+  "elevationFt": 378,
+  "milesFromCoast": 34,
+  "housing": {
+   "homes": 2084,
+   "typicalYearBuilt": 1988,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 15,
+   "pctBuiltBefore1980": 40,
+   "pctOwnerOccupied": 95,
+   "pctSingleFamily": 92,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 1,
+    "1950s": 2,
+    "1960s": 10,
+    "1970s": 15,
+    "1980s": 13,
+    "1990s": 18,
+    "2000s": 15,
+    "2010s": 14,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1909,
+   "attached": 67,
+   "two": 18,
+   "threeFour": 0,
+   "fivePlus": 90,
+   "mobile": 0,
+   "total": 2084
+  },
+  "heating": {
+   "occupiedHomes": 1976,
+   "homes": {
+    "gas": 38,
+    "bottled": 313,
+    "electric": 283,
+    "oil": 1285,
+    "wood": 48,
+    "other": 9
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 16,
+    "electric": 14,
+    "oil": 65,
+    "wood": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 796000,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 584,
+   "datedBefore1800": 53,
+   "dated1800s": 235,
+   "dated1900to1949": 144,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     50
+    ],
+    [
+     "Greek Revival",
+     31
+    ],
+    [
+     "Cape",
+     29
+    ],
+    [
+     "Colonial Revival",
+     25
+    ],
+    [
+     "Postwar Traditional",
+     15
+    ],
+    [
+     "Colonial",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Bolton Center Historic District",
+    "East End Historic District",
+    "Eastwood Cemetery",
+    "Pan Burying Ground",
+    "Pan Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    109,
+    154
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

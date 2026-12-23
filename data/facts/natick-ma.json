@@ -1,0 +1,228 @@
+{
+ "slug": "natick-ma",
+ "name": "Natick",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01760"
+ ],
+ "population2020": 37006,
+ "landSqMi": 15.0,
+ "waterSqMi": 1.0,
+ "fromMarlborough": {
+  "miles": 11.2,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "wellesley-ma",
+   "name": "Wellesley",
+   "miles": 3.7
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 3.9
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 4.6
+  },
+  {
+   "slug": "framingham-ma",
+   "name": "Framingham",
+   "miles": 4.7
+  },
+  {
+   "slug": "wayland-ma",
+   "name": "Wayland",
+   "miles": 5.3
+  },
+  {
+   "slug": "needham-ma",
+   "name": "Needham",
+   "miles": 5.4
+  },
+  {
+   "slug": "weston-ma",
+   "name": "Weston",
+   "miles": 5.7
+  },
+  {
+   "slug": "ashland-ma",
+   "name": "Ashland",
+   "miles": 6.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "MetroWest Medical Center — Leonard Morse Hospital",
+    "type": "behavioral health specialty hospital"
+   },
+   {
+    "name": "Natick Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Boudreau Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Natick",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Jump Start Physical Therapy - Natick",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Tenet Healthcare"
+  ],
+  "dominantFacilityType": "behavioral health hospital campus",
+  "medicalCorridors": [],
+  "note": "MAJOR STATUS CHANGE: do not describe Leonard Morse as a general or acute hospital. Its emergency department closed in October 2020, and in February 2025 MetroWest filed to discontinue the remaining med/surg unit, ICU and operating rooms, converting the campus fully to behavioral health.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Natick Health Department",
+  "boardOfHealthUrl": "https://www.natickma.gov/218/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 175,
+  "milesFromCoast": 20,
+  "housing": {
+   "homes": 15777,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 68,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 8,
+    "1950s": 15,
+    "1960s": 6,
+    "1970s": 10,
+    "1980s": 15,
+    "1990s": 7,
+    "2000s": 7,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9005,
+   "attached": 611,
+   "two": 981,
+   "threeFour": 725,
+   "fivePlus": 4455,
+   "mobile": 0,
+   "total": 15777
+  },
+  "heating": {
+   "occupiedHomes": 15287,
+   "homes": {
+    "gas": 7470,
+    "bottled": 613,
+    "electric": 3603,
+    "oil": 3465,
+    "wood": 33,
+    "solar": 20,
+    "other": 20,
+    "none": 63
+   },
+   "pct": {
+    "gas": 49,
+    "bottled": 4,
+    "electric": 24,
+    "oil": 23
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 821000,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2025-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 519,
+   "datedBefore1800": 29,
+   "dated1800s": 319,
+   "dated1900to1949": 96,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     61
+    ],
+    [
+     "Victorian Eclectic",
+     58
+    ],
+    [
+     "Colonial Revival",
+     51
+    ],
+    [
+     "Queen Anne",
+     49
+    ],
+    [
+     "Italianate",
+     42
+    ],
+    [
+     "Second Empire",
+     31
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Clark Houses",
+    "Eliot, John Historic District",
+    "Wilson, Henry Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Cochituate Aqueduct Linear District",
+    "Eliot, John Historic District",
+    "Hunnewell Estates Historic District",
+    "Natick Center Historic District",
+    "Sudbury Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    114,
+    155
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

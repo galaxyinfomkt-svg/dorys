@@ -1,0 +1,247 @@
+{
+ "slug": "beverly-ma",
+ "name": "Beverly",
+ "county": "Essex County",
+ "region": "North Shore",
+ "municipalType": "city",
+ "zipCodes": [
+  "01915"
+ ],
+ "population2020": 42670,
+ "landSqMi": 15.1,
+ "waterSqMi": 7.5,
+ "fromMarlborough": {
+  "miles": 39.0,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "salem-ma",
+   "name": "Salem",
+   "miles": 4.9
+  },
+  {
+   "slug": "danvers-ma",
+   "name": "Danvers",
+   "miles": 5.6
+  },
+  {
+   "slug": "peabody-ma",
+   "name": "Peabody",
+   "miles": 6.6
+  },
+  {
+   "slug": "lynn-ma",
+   "name": "Lynn",
+   "miles": 8.3
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 10.6
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 11.8
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 13.0
+  },
+  {
+   "slug": "reading-ma",
+   "name": "Reading",
+   "miles": 13.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Beverly Hospital",
+    "type": "acute care community hospital, Level III trauma center"
+   },
+   {
+    "name": "Beth Israel Lahey Health Primary Care & Specialty Care — Beverly Medical Associates",
+    "type": "multi-site physician practice group"
+   },
+   {
+    "name": "Davidyan Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Northshore Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Beverly",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Beverly",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Blueberry Hill Rehabilitation & Healthcare Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "The Herrick House",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "The Current Beverly",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "regional acute care community hospital plus a large medical office park cluster",
+  "medicalCorridors": [
+   "Herrick Street",
+   "Cummings Center"
+  ],
+  "note": "Addison Gilbert Hospital and BayRidge Hospital are affiliated but located in Gloucester and Lynn — do not attribute them to Beverly.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Beverly Health Department",
+  "boardOfHealthUrl": "https://www.beverlyma.gov/885/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 29,
+  "milesFromCoast": 2,
+  "housing": {
+   "homes": 17630,
+   "typicalYearBuilt": 1956,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 56,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 60,
+   "pctSingleFamily": 50,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 5,
+    "1950s": 16,
+    "1960s": 8,
+    "1970s": 8,
+    "1980s": 12,
+    "1990s": 6,
+    "2000s": 3,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8902,
+   "attached": 633,
+   "two": 1070,
+   "threeFour": 2202,
+   "fivePlus": 4815,
+   "mobile": 0,
+   "total": 17630
+  },
+  "heating": {
+   "occupiedHomes": 16980,
+   "homes": {
+    "gas": 8538,
+    "bottled": 441,
+    "electric": 3454,
+    "oil": 4284,
+    "wood": 93,
+    "solar": 23,
+    "other": 103,
+    "none": 44
+   },
+   "pct": {
+    "gas": 50,
+    "bottled": 3,
+    "electric": 20,
+    "oil": 25,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 650300,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2026-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1108,
+   "datedBefore1800": 133,
+   "dated1800s": 534,
+   "dated1900to1949": 344,
+   "oldestDatedYear": 1636,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     158
+    ],
+    [
+     "Queen Anne",
+     107
+    ],
+    [
+     "Greek Revival",
+     92
+    ],
+    [
+     "Colonial",
+     85
+    ],
+    [
+     "Federal",
+     78
+    ],
+    [
+     "Italianate",
+     73
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fish Flake Hill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Beverly Center Historic District",
+    "Beverly Depot - Odell Park Historic District",
+    "Fish Flake Hill Historic District",
+    "Hospital Point Range Light",
+    "Lynch, David S. Memorial Park"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 107,
+   "frostNightsRange": [
+    74,
+    126
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

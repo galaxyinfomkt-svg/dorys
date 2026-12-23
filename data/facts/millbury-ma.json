@@ -1,0 +1,214 @@
+{
+ "slug": "millbury-ma",
+ "name": "Millbury",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01527"
+ ],
+ "population2020": 13831,
+ "landSqMi": 15.7,
+ "waterSqMi": 0.7,
+ "fromMarlborough": {
+  "miles": 15.7,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 3.5
+  },
+  {
+   "slug": "sutton-ma",
+   "name": "Sutton",
+   "miles": 4.4
+  },
+  {
+   "slug": "grafton-ma",
+   "name": "Grafton",
+   "miles": 5.0
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 5.6
+  },
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 6.4
+  },
+  {
+   "slug": "shrewsbury-ma",
+   "name": "Shrewsbury",
+   "miles": 7.2
+  },
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 7.6
+  },
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 7.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Medical Group — Millbury Internal Medicine",
+    "type": "primary care office"
+   },
+   {
+    "name": "Millbury Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Select Physical Therapy - Millbury",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "primary care office",
+  "medicalCorridors": [],
+  "note": "No assisted living residence found in Millbury.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Millbury Board of Health",
+  "boardOfHealthUrl": "https://www.millburyma.gov/board-health"
+ },
+ "measured": {
+  "elevationFt": 418,
+  "milesFromCoast": 42,
+  "housing": {
+   "homes": 5819,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 26,
+   "pctBuiltBefore1960": 42,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 75,
+   "pctSingleFamily": 67,
+   "pctIn2to4FamilyBuildings": 18,
+   "pctByDecade": {
+    "pre1940": 26,
+    "1940s": 5,
+    "1950s": 11,
+    "1960s": 15,
+    "1970s": 8,
+    "1980s": 10,
+    "1990s": 8,
+    "2000s": 7,
+    "2010s": 10,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3911,
+   "attached": 440,
+   "two": 601,
+   "threeFour": 416,
+   "fivePlus": 435,
+   "mobile": 16,
+   "total": 5819
+  },
+  "heating": {
+   "occupiedHomes": 5572,
+   "homes": {
+    "gas": 1835,
+    "bottled": 342,
+    "electric": 929,
+    "oil": 2122,
+    "wood": 201,
+    "solar": 62,
+    "other": 81
+   },
+   "pct": {
+    "gas": 33,
+    "bottled": 6,
+    "electric": 17,
+    "oil": 38,
+    "wood": 4,
+    "solar": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 450100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 484,
+   "datedBefore1800": 25,
+   "dated1800s": 191,
+   "dated1900to1949": 54,
+   "oldestDatedYear": 1725,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     84
+    ],
+    [
+     "Federal",
+     50
+    ],
+    [
+     "Victorian Eclectic",
+     36
+    ],
+    [
+     "Colonial Revival",
+     31
+    ],
+    [
+     "Queen Anne",
+     20
+    ],
+    [
+     "Bungalow",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 140,
+   "frostNightsRange": [
+    119,
+    162
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

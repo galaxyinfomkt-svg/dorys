@@ -1,0 +1,217 @@
+{
+ "slug": "norwood-ma",
+ "name": "Norwood",
+ "county": "Norfolk County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "02062"
+ ],
+ "population2020": 31611,
+ "landSqMi": 10.4,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 21.3,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 3.7
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 4.2
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 4.2
+  },
+  {
+   "slug": "sharon-ma",
+   "name": "Sharon",
+   "miles": 5.5
+  },
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 5.6
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 5.8
+  },
+  {
+   "slug": "stoughton-ma",
+   "name": "Stoughton",
+   "miles": 6.7
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 6.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Norwood Dialysis Center",
+    "type": "outpatient dialysis facility"
+   },
+   {
+    "name": "Norwood Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Dr. Despina Liakos (Greatest Smiles)",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bay State Physical Therapy - Norwood",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Highbar Physical Therapy - Norwood",
+    "type": "sports medicine and rehabilitation clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "dialysis and independent specialty practices",
+  "medicalCorridors": [],
+  "note": "DO NOT LIST NORWOOD HOSPITAL AS OPERATING. It has been closed since a June 2020 flood; the rebuild halted in February 2024, the state revoked its Determination of Need in autumn 2024, and as of January 2026 the site is a sealed shell with no operator. Norwood is a market that LOST its hospital.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Norwood Board of Health",
+  "boardOfHealthUrl": "https://www.norwoodma.gov/government/committees_boards/board_of_health/index.php"
+ },
+ "measured": {
+  "elevationFt": 126,
+  "milesFromCoast": 15,
+  "housing": {
+   "homes": 13815,
+   "typicalYearBuilt": 1960,
+   "pctBuiltBefore1940": 25,
+   "pctBuiltBefore1960": 49,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 54,
+   "pctSingleFamily": 47,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 25,
+    "1940s": 4,
+    "1950s": 20,
+    "1960s": 12,
+    "1970s": 10,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 5,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6460,
+   "attached": 976,
+   "two": 1199,
+   "threeFour": 1461,
+   "fivePlus": 3710,
+   "mobile": 9,
+   "total": 13815
+  },
+  "heating": {
+   "occupiedHomes": 13259,
+   "homes": {
+    "gas": 8215,
+    "bottled": 265,
+    "electric": 2292,
+    "oil": 2299,
+    "wood": 39,
+    "other": 69,
+    "none": 80
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 2,
+    "electric": 17,
+    "oil": 17,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 651700,
+  "utilities": {
+   "electric": "Norwood Municipal Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2019-07-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 303,
+   "datedBefore1800": 9,
+   "dated1800s": 194,
+   "dated1900to1949": 90,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     51
+    ],
+    [
+     "Italianate",
+     45
+    ],
+    [
+     "Victorian Eclectic",
+     30
+    ],
+    [
+     "Queen Anne",
+     27
+    ],
+    [
+     "Greek Revival",
+     20
+    ],
+    [
+     "Classical Revival",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    105,
+    149
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

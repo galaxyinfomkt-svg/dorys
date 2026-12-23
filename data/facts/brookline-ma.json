@@ -1,0 +1,266 @@
+{
+ "slug": "brookline-ma",
+ "name": "Brookline",
+ "county": "Norfolk County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "02445",
+  "02446"
+ ],
+ "population2020": 63191,
+ "landSqMi": 6.8,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 21.0,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "newton-ma",
+   "name": "Newton",
+   "miles": 3.4
+  },
+  {
+   "slug": "watertown-ma",
+   "name": "Watertown",
+   "miles": 3.6
+  },
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 3.8
+  },
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 5.1
+  },
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 5.3
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 5.7
+  },
+  {
+   "slug": "needham-ma",
+   "name": "Needham",
+   "miles": 5.9
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 6.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "HRI Hospital",
+    "type": "behavioral health hospital"
+   },
+   {
+    "name": "Boston Children's Brookline",
+    "type": "pediatric ambulatory specialty care center"
+   },
+   {
+    "name": "Brookline Progressive Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Dr. Gloria Barzi Brookline Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Brookline",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Brookline Washington Street",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "CareOne at Brookline",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Goddard House",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "The Newbury of Brookline",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [
+   "Universal Health Services",
+   "Boston Children's Hospital"
+  ],
+  "dominantFacilityType": "psychiatric hospital plus a large pediatric ambulatory specialty center",
+  "medicalCorridors": [
+   "Brookline Village"
+  ],
+  "note": "Brookline has no acute-care general hospital. Do NOT claim the Longwood Medical Area as Brookline — it is in Boston, though it abuts the town line.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Brookline Public Health Department",
+  "boardOfHealthUrl": "https://www.brooklinema.gov/health"
+ },
+ "measured": {
+  "elevationFt": 26,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 28873,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 52,
+   "pctBuiltBefore1960": 65,
+   "pctBuiltBefore1980": 86,
+   "pctOwnerOccupied": 47,
+   "pctSingleFamily": 18,
+   "pctIn2to4FamilyBuildings": 26,
+   "pctByDecade": {
+    "pre1940": 52,
+    "1940s": 7,
+    "1950s": 7,
+    "1960s": 10,
+    "1970s": 11,
+    "1980s": 5,
+    "1990s": 1,
+    "2000s": 4,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5282,
+   "attached": 1505,
+   "two": 2892,
+   "threeFour": 4526,
+   "fivePlus": 14668,
+   "mobile": 0,
+   "total": 28873
+  },
+  "heating": {
+   "occupiedHomes": 27587,
+   "homes": {
+    "gas": 16622,
+    "bottled": 726,
+    "electric": 7310,
+    "oil": 2468,
+    "coal": 16,
+    "wood": 16,
+    "solar": 21,
+    "other": 203,
+    "none": 205
+   },
+   "pct": {
+    "gas": 60,
+    "bottled": 3,
+    "electric": 26,
+    "oil": 9,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1246800,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2023-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 3665,
+   "datedBefore1800": 15,
+   "dated1800s": 1253,
+   "dated1900to1949": 2061,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     1090
+    ],
+    [
+     "Queen Anne",
+     370
+    ],
+    [
+     "English Revival",
+     259
+    ],
+    [
+     "Craftsman",
+     243
+    ],
+    [
+     "Shingle Style",
+     177
+    ],
+    [
+     "Classical Revival",
+     170
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Chestnut Hill North Local Historic District",
+    "Cottage Farm Local Historic District",
+    "Crowninshield Local Historic District",
+    "Graffam - McKay Local Historic District",
+    "Graffam Development Historic District",
+    "Harvard Avenue, 76-96",
+    "Lawrence Local Historic District",
+    "Olmsted - Richardson Thematic Local Historic District",
+    "Olmsted, Frederick Law National Historic Site",
+    "Pill Hill Local Historic District",
+    "Wild, Dr. Charles E. House and Carriage Barn"
+   ],
+   "nationalRegisterDistricts": [
+    "Anderson, Larz Park Historic District",
+    "Beacon Street Historic District",
+    "Beaconsfield Terraces Historic District",
+    "Brookline Reservoir of the Cochituate Aqueduct",
+    "Brookline Town Green Historic District",
+    "Brookline Village Commercial District",
+    "Chestnut Hill Historic District",
+    "Chestnut Hill North Local Historic District",
+    "Cochituate Aqueduct Linear District",
+    "Cottage Farm Historic District",
+    "Cypress - Emerson Historic District",
+    "Fisher Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 112,
+   "frostNightsRange": [
+    89,
+    130
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

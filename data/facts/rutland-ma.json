@@ -1,0 +1,207 @@
+{
+ "slug": "rutland-ma",
+ "name": "Rutland",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01543"
+ ],
+ "population2020": 9049,
+ "landSqMi": 35.1,
+ "waterSqMi": 1.1,
+ "fromMarlborough": {
+  "miles": 21.5,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "paxton-ma",
+   "name": "Paxton",
+   "miles": 5.5
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 5.9
+  },
+  {
+   "slug": "princeton-ma",
+   "name": "Princeton",
+   "miles": 6.5
+  },
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 9.5
+  },
+  {
+   "slug": "spencer-ma",
+   "name": "Spencer",
+   "miles": 9.8
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 10.7
+  },
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 10.8
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 11.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Devereux Advanced Behavioral Health — Massachusetts",
+    "type": "psychiatric residential treatment facility and behavioral health campus"
+   },
+   {
+    "name": "Carewell Dental",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Devereux Foundation"
+  ],
+  "dominantFacilityType": "behavioral health campus and small primary care offices",
+  "medicalCorridors": [],
+  "note": "No assisted living, dialysis or urgent care. 'Rutland Regional Medical Center' results refer to Vermont.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Rutland Board of Health",
+  "boardOfHealthUrl": "https://www.rutlandma.gov/242/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 1122,
+  "milesFromCoast": 50,
+  "housing": {
+   "homes": 3392,
+   "typicalYearBuilt": 1990,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 22,
+   "pctBuiltBefore1980": 44,
+   "pctOwnerOccupied": 89,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 6,
+    "1950s": 6,
+    "1960s": 5,
+    "1970s": 18,
+    "1980s": 5,
+    "1990s": 18,
+    "2000s": 17,
+    "2010s": 13,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2743,
+   "attached": 336,
+   "two": 88,
+   "threeFour": 57,
+   "fivePlus": 168,
+   "mobile": 0,
+   "total": 3392
+  },
+  "heating": {
+   "occupiedHomes": 3185,
+   "homes": {
+    "gas": 77,
+    "bottled": 408,
+    "electric": 298,
+    "oil": 2222,
+    "wood": 140,
+    "solar": 14,
+    "other": 26
+   },
+   "pct": {
+    "gas": 2,
+    "bottled": 13,
+    "electric": 9,
+    "oil": 70,
+    "wood": 4,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 462800,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": null,
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 23,
+   "datedBefore1800": 4,
+   "dated1800s": 7,
+   "dated1900to1949": 9,
+   "oldestDatedYear": 1717,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     2
+    ],
+    [
+     "Federal",
+     2
+    ],
+    [
+     "Craftsman",
+     1
+    ],
+    [
+     "Bungalow",
+     1
+    ],
+    [
+     "Greek Revival",
+     1
+    ],
+    [
+     "Georgian",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 143,
+   "frostNightsRange": [
+    125,
+    162
+   ],
+   "daysNeverAboveFreezing": 45,
+   "nightsAtOrBelowZeroF": 7,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

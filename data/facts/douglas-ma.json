@@ -1,0 +1,218 @@
+{
+ "slug": "douglas-ma",
+ "name": "Douglas",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01516"
+ ],
+ "population2020": 8983,
+ "landSqMi": 36.4,
+ "waterSqMi": 1.5,
+ "fromMarlborough": {
+  "miles": 22.7,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "webster-ma",
+   "name": "Webster",
+   "miles": 4.8
+  },
+  {
+   "slug": "sutton-ma",
+   "name": "Sutton",
+   "miles": 5.5
+  },
+  {
+   "slug": "uxbridge-ma",
+   "name": "Uxbridge",
+   "miles": 5.6
+  },
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 7.1
+  },
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 7.9
+  },
+  {
+   "slug": "dudley-ma",
+   "name": "Dudley",
+   "miles": 9.4
+  },
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 9.7
+  },
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 11.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Medical Group — Douglas Primary Care",
+    "type": "primary care office in a small multi-tenant medical building"
+   },
+   {
+    "name": "Douglas Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Douglas Valley Dentistry",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "primary care offices",
+  "medicalCorridors": [],
+  "note": "Nothing else confirmed. All 'urgent care in Douglas' results are other towns.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Douglas Board of Health",
+  "boardOfHealthUrl": "https://www.douglas-ma.gov/261/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 613,
+  "milesFromCoast": 45,
+  "housing": {
+   "homes": 3497,
+   "typicalYearBuilt": 1986,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 84,
+   "pctSingleFamily": 83,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 3,
+    "1950s": 1,
+    "1960s": 5,
+    "1970s": 10,
+    "1980s": 14,
+    "1990s": 19,
+    "2000s": 14,
+    "2010s": 7,
+    "2020s": 4
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2888,
+   "attached": 98,
+   "two": 102,
+   "threeFour": 151,
+   "fivePlus": 215,
+   "mobile": 23,
+   "total": 3497
+  },
+  "heating": {
+   "occupiedHomes": 3320,
+   "homes": {
+    "gas": 22,
+    "bottled": 588,
+    "electric": 302,
+    "oil": 1973,
+    "coal": 6,
+    "wood": 120,
+    "solar": 46,
+    "other": 243,
+    "none": 20
+   },
+   "pct": {
+    "gas": 1,
+    "bottled": 18,
+    "electric": 9,
+    "oil": 59,
+    "wood": 4,
+    "solar": 1,
+    "other": 7,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 470600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": null,
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 434,
+   "datedBefore1800": 28,
+   "dated1800s": 312,
+   "dated1900to1949": 80,
+   "oldestDatedYear": 1740,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     97
+    ],
+    [
+     "Federal",
+     61
+    ],
+    [
+     "Victorian Eclectic",
+     56
+    ],
+    [
+     "Colonial Revival",
+     54
+    ],
+    [
+     "Colonial",
+     33
+    ],
+    [
+     "Italianate",
+     18
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hayward Mill Historic District",
+    "Old Douglas Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    108,
+    150
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

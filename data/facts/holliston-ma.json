@@ -1,0 +1,220 @@
+{
+ "slug": "holliston-ma",
+ "name": "Holliston",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01746"
+ ],
+ "population2020": 14996,
+ "landSqMi": 18.6,
+ "waterSqMi": 0.4,
+ "fromMarlborough": {
+  "miles": 11.5,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 3.0
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 4.3
+  },
+  {
+   "slug": "ashland-ma",
+   "name": "Ashland",
+   "miles": 4.4
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 4.8
+  },
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 4.9
+  },
+  {
+   "slug": "hopkinton-ma",
+   "name": "Hopkinton",
+   "miles": 4.9
+  },
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 6.4
+  },
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 7.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Charles River Medical Associates — Holliston",
+    "type": "multi-site independent group practice office"
+   },
+   {
+    "name": "Holliston Pediatrics",
+    "type": "hospital-affiliated pediatric practice"
+   },
+   {
+    "name": "Holliston Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Holliston Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Connections Physical Therapy - Holliston",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Boston Children's Hospital"
+  ],
+  "dominantFacilityType": "independent group-practice medical offices",
+  "medicalCorridors": [],
+  "note": "No hospital, surgery centre or dialysis centre in Holliston.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Holliston Health",
+  "boardOfHealthUrl": "https://www.townofholliston.us/179/Health"
+ },
+ "measured": {
+  "elevationFt": 194,
+  "milesFromCoast": 26,
+  "housing": {
+   "homes": 5884,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 18,
+   "pctBuiltBefore1960": 36,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 87,
+   "pctSingleFamily": 80,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 18,
+    "1940s": 2,
+    "1950s": 16,
+    "1960s": 24,
+    "1970s": 12,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 5,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4707,
+   "attached": 328,
+   "two": 90,
+   "threeFour": 287,
+   "fivePlus": 451,
+   "mobile": 21,
+   "total": 5884
+  },
+  "heating": {
+   "occupiedHomes": 5684,
+   "homes": {
+    "gas": 3277,
+    "bottled": 144,
+    "electric": 666,
+    "oil": 1550,
+    "wood": 11,
+    "other": 21,
+    "none": 15
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 3,
+    "electric": 12,
+    "oil": 27
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 650300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2015-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 353,
+   "datedBefore1800": 29,
+   "dated1800s": 245,
+   "dated1900to1949": 39,
+   "oldestDatedYear": 1660,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     113
+    ],
+    [
+     "Federal",
+     47
+    ],
+    [
+     "Italianate",
+     31
+    ],
+    [
+     "Colonial Revival",
+     16
+    ],
+    [
+     "Victorian Eclectic",
+     11
+    ],
+    [
+     "Altered beyond recognition",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "East Holliston Historic District",
+    "Hollis, Thomas Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    120,
+    161
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

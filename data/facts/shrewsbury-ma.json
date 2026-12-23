@@ -1,0 +1,224 @@
+{
+ "slug": "shrewsbury-ma",
+ "name": "Shrewsbury",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01545",
+  "01546"
+ ],
+ "population2020": 38325,
+ "landSqMi": 20.7,
+ "waterSqMi": 1.0,
+ "fromMarlborough": {
+  "miles": 9.3,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "northborough-ma",
+   "name": "Northborough",
+   "miles": 4.4
+  },
+  {
+   "slug": "boylston-ma",
+   "name": "Boylston",
+   "miles": 4.9
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 4.9
+  },
+  {
+   "slug": "westborough-ma",
+   "name": "Westborough",
+   "miles": 5.3
+  },
+  {
+   "slug": "grafton-ma",
+   "name": "Grafton",
+   "miles": 5.5
+  },
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 6.9
+  },
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 7.2
+  },
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 8.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "The Surgery Center at Shrewsbury",
+    "type": "ambulatory surgery center"
+   },
+   {
+    "name": "UMass Memorial Shrewsbury Radiology",
+    "type": "outpatient imaging center"
+   },
+   {
+    "name": "Lakeside Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Precise Dental Care",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health",
+   "Reliant Medical Group",
+   "Shields Health Care Group"
+  ],
+  "dominantFacilityType": "ambulatory surgery and outpatient physician offices",
+  "medicalCorridors": [],
+  "note": "No hospital in Shrewsbury. Some directories list the UMass Memorial Memorial Campus with a Shrewsbury address; that campus is in Worcester.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Shrewsbury Board of Health",
+  "boardOfHealthUrl": "https://shrewsburyma.gov/188/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 649,
+  "milesFromCoast": 39,
+  "housing": {
+   "homes": 15393,
+   "typicalYearBuilt": 1979,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 31,
+   "pctBuiltBefore1980": 51,
+   "pctOwnerOccupied": 72,
+   "pctSingleFamily": 65,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 4,
+    "1950s": 15,
+    "1960s": 6,
+    "1970s": 14,
+    "1980s": 13,
+    "1990s": 21,
+    "2000s": 9,
+    "2010s": 5,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 10018,
+   "attached": 1213,
+   "two": 653,
+   "threeFour": 262,
+   "fivePlus": 3152,
+   "mobile": 86,
+   "total": 15393
+  },
+  "heating": {
+   "occupiedHomes": 14708,
+   "homes": {
+    "gas": 7147,
+    "bottled": 385,
+    "electric": 3459,
+    "oil": 3425,
+    "coal": 8,
+    "wood": 102,
+    "other": 79,
+    "none": 103
+   },
+   "pct": {
+    "gas": 49,
+    "bottled": 3,
+    "electric": 24,
+    "oil": 23,
+    "wood": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 592300,
+  "utilities": {
+   "electric": "Shrewsbury Electric and Cable Operations",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 71,
+   "datedBefore1800": 13,
+   "dated1800s": 19,
+   "dated1900to1949": 35,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     14
+    ],
+    [
+     "Bungalow",
+     7
+    ],
+    [
+     "Craftsman",
+     7
+    ],
+    [
+     "Colonial Revival",
+     6
+    ],
+    [
+     "Georgian",
+     2
+    ],
+    [
+     "Art Deco",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Shrewsbury Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Shrewsbury Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    113,
+    154
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

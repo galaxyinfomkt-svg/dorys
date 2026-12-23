@@ -1,0 +1,238 @@
+{
+ "slug": "lynn-ma",
+ "name": "Lynn",
+ "county": "Essex County",
+ "region": "North Shore",
+ "municipalType": "city",
+ "zipCodes": [
+  "01901",
+  "01902",
+  "01903",
+  "01904",
+  "01905",
+  "01910"
+ ],
+ "population2020": 101253,
+ "landSqMi": 10.7,
+ "waterSqMi": 2.8,
+ "fromMarlborough": {
+  "miles": 31.4,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 2.7
+  },
+  {
+   "slug": "salem-ma",
+   "name": "Salem",
+   "miles": 3.7
+  },
+  {
+   "slug": "peabody-ma",
+   "name": "Peabody",
+   "miles": 4.1
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 5.1
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 5.6
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 5.8
+  },
+  {
+   "slug": "danvers-ma",
+   "name": "Danvers",
+   "miles": 6.9
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 6.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "BayRidge Hospital",
+    "type": "inpatient psychiatric hospital"
+   },
+   {
+    "name": "Mass General Brigham Healthcare Center (Lynn)",
+    "type": "outpatient healthcare center"
+   },
+   {
+    "name": "Lynn Family Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Alegre Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Spaulding Outpatient Center Lynn",
+    "type": "rehabilitation clinic"
+   },
+   {
+    "name": "Advance Physical Therapy & Sport Rehabilitation",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health",
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "outpatient medical offices and behavioral health — no general acute care hospital",
+  "medicalCorridors": [],
+  "note": "CRITICAL: Union Hospital CLOSED (2019/2020) and the buildings were demolished. Never reference it. General acute care for Lynn is at Salem Hospital, which is in Salem, not Lynn.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Lynn Public Health",
+  "boardOfHealthUrl": "https://www.lynnma.gov/city_government/departments/publichealth"
+ },
+ "measured": {
+  "elevationFt": 36,
+  "milesFromCoast": 2,
+  "housing": {
+   "homes": 37960,
+   "typicalYearBuilt": 1946,
+   "pctBuiltBefore1940": 46,
+   "pctBuiltBefore1960": 63,
+   "pctBuiltBefore1980": 78,
+   "pctOwnerOccupied": 48,
+   "pctSingleFamily": 35,
+   "pctIn2to4FamilyBuildings": 33,
+   "pctByDecade": {
+    "pre1940": 46,
+    "1940s": 8,
+    "1950s": 10,
+    "1960s": 8,
+    "1970s": 7,
+    "1980s": 10,
+    "1990s": 4,
+    "2000s": 4,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 13280,
+   "attached": 1553,
+   "two": 5873,
+   "threeFour": 6453,
+   "fivePlus": 10728,
+   "mobile": 73,
+   "total": 37960
+  },
+  "heating": {
+   "occupiedHomes": 36414,
+   "homes": {
+    "gas": 20599,
+    "bottled": 892,
+    "electric": 7834,
+    "oil": 6348,
+    "wood": 94,
+    "solar": 95,
+    "other": 225,
+    "none": 327
+   },
+   "pct": {
+    "gas": 57,
+    "bottled": 2,
+    "electric": 22,
+    "oil": 17,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 510100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2020-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1237,
+   "datedBefore1800": 16,
+   "dated1800s": 664,
+   "dated1900to1949": 401,
+   "oldestDatedYear": 1666,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     205
+    ],
+    [
+     "Queen Anne",
+     113
+    ],
+    [
+     "Italianate",
+     91
+    ],
+    [
+     "Craftsman",
+     66
+    ],
+    [
+     "Greek Revival",
+     57
+    ],
+    [
+     "Second Empire",
+     55
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Central Square Historic District",
+    "Diamond Historic District",
+    "High Rock Tower, High Rock Cottage, Daisy Cottage",
+    "Lynn Common Historic District",
+    "Lynn Woods Historic District",
+    "Munroe Street Historic District",
+    "Nahant Beach Boulevard"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 96,
+   "frostNightsRange": [
+    68,
+    113
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

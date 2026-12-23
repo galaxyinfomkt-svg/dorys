@@ -1,0 +1,54 @@
+{
+ "meta": "Dental office cleaning in Dedham, MA: after-hours operatory cleans, a one-way sterilization room routine and a written scope your office manager can file.",
+ "answer": "A Dedham dental practice needs a cleaning crew that knows exactly where the dental assistant's chairside work ends. Dory's Cleaning Services cleans operatories, sterilization rooms and front offices across both Dedham ZIP codes, 02026 and 02027, after the last patient leaves, and puts the dividing line between clinical and housekeeping surfaces in writing before the first visit.",
+ "sections": [
+  {
+   "heading": "A town of independent practices and small teams",
+   "paragraphs": [
+    "Dedham has no hospital and no ambulatory surgery center inside town lines. Care here is mostly hospital-affiliated primary care plus independent offices, and general dentistry fits that second group: practices near Dedham Family Dental Care or Dental Park are the kind of setting this page describes, named only as market context.",
+    "In an office that size the office manager often carries the infection control binder as well as the schedule. So the scope we write is meant to double as the practice's written procedure for environmental surfaces, which the 2016 CDC summary for dental settings expects every office to keep. Each surface gets an owner, a product and a frequency on one sheet."
+   ]
+  },
+  {
+   "heading": "Where the assistant's cloth stops and ours starts",
+   "paragraphs": [
+    [
+     "Your clinical team, between patients: barriers on chair switches, light handles and sensor holders; disinfection of anything touched during care or hit by spatter.",
+     "Your clinical team, always: dental unit waterlines, suction traps, instrument reprocessing, amalgam and sharps.",
+     "Our crew, after close: floors, walls, sinks, cabinet fronts and pulls, door hardware, keyboards, the front-desk counter and payment terminal.",
+     "Our crew, by agreement: non-barrier operatory surfaces at end of day, using the product your practice already stocks."
+    ],
+    "When a barrier comes off at night, the surface underneath still gets looked at. CDC lists a missed check under removed barriers as a recurring gap in dental offices, and our log notes any soil we find there instead of quietly wiping it away."
+   ]
+  },
+  {
+   "heading": "Aerosol does not stay at the chair",
+   "paragraphs": [
+    "Handpieces and ultrasonic scalers throw a fine spray that settles on cabinet tops, the X-ray tube head housing, the wall behind the operator and the floor well beyond the chair. That is why we clean each operatory from the back wall toward the door, high surfaces before low, and finish with a damp mop that runs under the delivery cart rather than around it.",
+    "Product choice matters as much as order. Where blood is visible, a low-level disinfectant is the wrong tool; the surface needs an intermediate-level product with a tuberculocidal claim on the label. We match the practice's dilution and contact time, and if a solution has to be mixed fresh each day, the log says who mixed it."
+   ]
+  },
+  {
+   "heading": "The sterilization room runs one way",
+   "paragraphs": [
+    "This room is where a careless cleaner undoes a careful clinical team. We start on the clean side, use a separate cloth for it, move to the dirty side and never travel back. Instrument packs, the autoclave and the ultrasonic tank stay untouched.",
+    "Full details on our dental protocol and the paperwork we leave are on the [dental office cleaning page](/services/dental-office-cleaning). For other care settings in town, see [our Dedham services](/locations/dedham-ma). Practices in [Needham](/services/dental-office-cleaning/needham-ma) and [Milton](/services/dental-office-cleaning/milton-ma) sit on the same evening routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will your crew flush our dental unit waterlines or clean suction traps?",
+   "a": "No. Waterline treatment, suction traps and instrument reprocessing belong to trained clinical staff. Our scope covers the room around the unit, and we flag anything we notice for your team."
+  },
+  {
+   "q": "What happens to extracted teeth, blood-soaked gauze and sharps?",
+   "a": "They stay in your biohazard containers for your regulated waste hauler. We empty general trash only, and we report any regulated item we find in an ordinary bin."
+  },
+  {
+   "q": "Who regulates a Dedham dental office's infection control?",
+   "a": "The Massachusetts Board of Registration in Dentistry sets the rules under 234 CMR, and the Dedham Board of Health handles local matters. Our founder, Jeneva Thomas, walks the office during a free assessment; call (978) 307-8107."
+  }
+ ],
+ "sources": "public listings (facility types, ZIPs, Board of Health); CDC Summary of Infection Prevention Practices in Dental Settings (2016); 234 CMR; facility names are market context, not clients."
+}

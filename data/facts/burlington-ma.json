@@ -1,0 +1,231 @@
+{
+ "slug": "burlington-ma",
+ "name": "Burlington",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "01803",
+  "01805"
+ ],
+ "population2020": 26377,
+ "landSqMi": 11.7,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 20.9,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "woburn-ma",
+   "name": "Woburn",
+   "miles": 2.6
+  },
+  {
+   "slug": "bedford-ma",
+   "name": "Bedford",
+   "miles": 4.1
+  },
+  {
+   "slug": "lexington-ma",
+   "name": "Lexington",
+   "miles": 4.3
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 4.6
+  },
+  {
+   "slug": "reading-ma",
+   "name": "Reading",
+   "miles": 5.4
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 5.7
+  },
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 6.1
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 7.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Lahey Hospital & Medical Center",
+    "type": "tertiary academic medical center and teaching hospital"
+   },
+   {
+    "name": "Burlington Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Dental Care of Burlington",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bay State Physical Therapy - Burlington",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Club Move Physical Therapy",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Sunrise of Burlington",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "Stonebridge at Burlington",
+    "type": "senior living community with assisted living"
+   },
+   {
+    "name": "Atria Longmeadow Place",
+    "type": "memory care residence"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "tertiary academic medical center campus",
+  "medicalCorridors": [],
+  "note": "Highest-density town in the region. Open and actively expanding: an April 2026 Determination of Need covers roughly $79.5M for 36 new med/surg beds and a new cardiac lab, because the campus runs above typical capacity.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Burlington Board of Health",
+  "boardOfHealthUrl": "https://www.burlington.org/218/Public-Health"
+ },
+ "measured": {
+  "elevationFt": 217,
+  "milesFromCoast": 15,
+  "housing": {
+   "homes": 10371,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 6,
+   "pctBuiltBefore1960": 30,
+   "pctBuiltBefore1980": 62,
+   "pctOwnerOccupied": 74,
+   "pctSingleFamily": 71,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 6,
+    "1940s": 1,
+    "1950s": 23,
+    "1960s": 17,
+    "1970s": 15,
+    "1980s": 9,
+    "1990s": 5,
+    "2000s": 9,
+    "2010s": 14,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7314,
+   "attached": 354,
+   "two": 256,
+   "threeFour": 116,
+   "fivePlus": 2331,
+   "mobile": 0,
+   "total": 10371
+  },
+  "heating": {
+   "occupiedHomes": 9974,
+   "homes": {
+    "gas": 5199,
+    "bottled": 307,
+    "electric": 1174,
+    "oil": 3176,
+    "wood": 35,
+    "solar": 8,
+    "other": 30,
+    "none": 45
+   },
+   "pct": {
+    "gas": 52,
+    "bottled": 3,
+    "electric": 12,
+    "oil": 32
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 740600,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2019-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 98,
+   "datedBefore1800": 21,
+   "dated1800s": 41,
+   "dated1900to1949": 20,
+   "oldestDatedYear": 1640,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     21
+    ],
+    [
+     "Colonial Revival",
+     13
+    ],
+    [
+     "Italianate",
+     6
+    ],
+    [
+     "Federal",
+     6
+    ],
+    [
+     "Altered beyond recognition",
+     5
+    ],
+    [
+     "Georgian",
+     4
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 130,
+   "frostNightsRange": [
+    106,
+    150
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

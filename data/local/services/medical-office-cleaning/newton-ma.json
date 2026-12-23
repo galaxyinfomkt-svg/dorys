@@ -1,0 +1,52 @@
+{
+ "meta": "Medical office cleaning in Newton, MA: a written room-by-room schedule, receptacles decontaminated on a set interval, and care for older office buildings.",
+ "answer": "Newton has a community teaching hospital, Newton-Wellesley, and a wide ring of affiliated and independent physician practices around it. Dory's Cleaning Services cleans medical offices in Newton after the last patient, working from a written schedule that names every room, surface, product and frequency, so the practice manager can hand it to a compliance officer and have it match what the crew actually does.",
+ "sections": [
+  {
+   "heading": "Practices in old buildings and new ones",
+   "paragraphs": [
+    "Newton's building stock runs old. Census data put 49 percent of its homes as built before 1940, and the Massachusetts Historical Commission has inventoried 7,333 buildings in the city, with local historic districts in places such as Auburndale, Newtonville, Chestnut Hill and Newton Upper Falls. Newer office space exists too, in parks such as Wells Avenue, where the Newton-Wellesley Ambulatory Care Center sits at number 159. Facilities are named for context only; we do not present any of them as accounts.",
+    "If your practice is in an older building, the cleaning list changes. Radiators, deep window sills, wood trim and stairwells collect dust that has to come off before anything can be disinfected, and older floors may not tolerate the same product as the vinyl in a newer exam room. The walkthrough records surface types room by room so the schedule fits the building you actually occupy."
+   ]
+  },
+  {
+   "heading": "The written schedule is the deliverable",
+   "paragraphs": [
+    "OSHA's Bloodborne Pathogens Standard asks for a written cleaning schedule and decontamination method by location, surface, soil and procedure. Federal OSHA cited that standard thirty-three times across twelve inspections of physicians' offices between October 2024 and September 2025. For a Newton practice we write it with you, and it shows:",
+    [
+     "each room, from consult offices to restrooms and soiled utility",
+     "the surface classes in it, such as exam table, stools, wall-mounted diagnostic sets, keyboards and scale platform",
+     "the product, dilution and label contact time for each class",
+     "who owns it: your clinical staff between patients, our crew at day's end"
+    ]
+   ]
+  },
+  {
+   "heading": "Bins, glass and the work nobody lists",
+   "paragraphs": [
+    "Changing a trash liner does not decontaminate the can. Receptacles likely to become contaminated get inspected at every visit and cleaned on a named interval, and any that is visibly soiled is cleaned that night. Broken glass that may be contaminated is picked up with a brush and pan or tongs, never by hand, and goes into the puncture-resistant container your staff designate. Sharps containers and regulated waste stay with your staff and your waste vendor; we keep the area around them clean and report a container nearing its fill line."
+   ]
+  },
+  {
+   "heading": "Close by and next steps",
+   "paragraphs": [
+    "Newton is 17.6 miles east of our Marlborough base. The complete medical office protocol, including verification by ATP or fluorescent marker when a practice wants it, is on our [medical office cleaning page](/services/medical-office-cleaning). Other healthcare services in the city are on [our Newton page](/locations/newton-ma), and practices in [Watertown](/services/medical-office-cleaning/watertown-ma) and [Needham](/services/medical-office-cleaning/needham-ma) share the same routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the Newton-Wellesley campus in Newton or in Wellesley?",
+   "a": "The main hospital campus is in Newton despite the name. The outpatient surgery center and a second ambulatory care center are in Wellesley. We mention them only to describe the local market around your practice."
+  },
+  {
+   "q": "Who is the local health authority for a Newton practice?",
+   "a": "Newton Health and Human Services handles city-level public health. Clinic licensure runs through the Massachusetts Department of Public Health under 105 CMR 140, and accreditation surveys come from bodies such as the Joint Commission or AAAHC."
+  },
+  {
+   "q": "What happens at the first meeting?",
+   "a": "Jeneva Thomas, our founder, with 22 years of clinical experience, walks the office with your practice manager at no charge, then sends the draft schedule. Call (978) 307-8107 to book."
+  }
+ ],
+ "sources": "ACS 2020-2024 5-year (housing age); MACRIS via MassGIS (historic inventory and districts); OSHA citation data; Newton Health and Human Services page; facility names are market context, not clients."
+}

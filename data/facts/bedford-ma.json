@@ -1,0 +1,239 @@
+{
+ "slug": "bedford-ma",
+ "name": "Bedford",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "01730"
+ ],
+ "population2020": 14383,
+ "landSqMi": 13.7,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 17.4,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "burlington-ma",
+   "name": "Burlington",
+   "miles": 4.1
+  },
+  {
+   "slug": "lexington-ma",
+   "name": "Lexington",
+   "miles": 4.6
+  },
+  {
+   "slug": "carlisle-ma",
+   "name": "Carlisle",
+   "miles": 4.8
+  },
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 4.9
+  },
+  {
+   "slug": "lincoln-ma",
+   "name": "Lincoln",
+   "miles": 5.3
+  },
+  {
+   "slug": "woburn-ma",
+   "name": "Woburn",
+   "miles": 6.5
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 7.7
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 7.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Edith Nourse Rogers Memorial Veterans' Hospital",
+    "type": "federal VA medical center with primary, specialty, mental health and long-term care"
+   },
+   {
+    "name": "Emerson Health Bedford",
+    "type": "hospital-affiliated outpatient health center"
+   },
+   {
+    "name": "Bedford Family & Laser Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Kennedy Family and Cosmetic Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "FYZICAL Therapy & Balance Centers - Bedford",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Bedford",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Carleton-Willard Village",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "The Residence at Bedford",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "U.S. Department of Veterans Affairs",
+   "Emerson Health"
+  ],
+  "dominantFacilityType": "federal VA medical campus plus hospital-affiliated outpatient care",
+  "medicalCorridors": [],
+  "note": "The VA campus is roughly 179 acres and by far the largest healthcare site in Bedford, serving Middlesex and Essex counties.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Bedford Health Department",
+  "boardOfHealthUrl": "https://www.bedfordma.gov/197/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 134,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 5970,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 9,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 69,
+   "pctSingleFamily": 64,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 9,
+    "1940s": 3,
+    "1950s": 20,
+    "1960s": 13,
+    "1970s": 9,
+    "1980s": 7,
+    "1990s": 13,
+    "2000s": 13,
+    "2010s": 12,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3810,
+   "attached": 652,
+   "two": 226,
+   "threeFour": 269,
+   "fivePlus": 1013,
+   "mobile": 0,
+   "total": 5970
+  },
+  "heating": {
+   "occupiedHomes": 5869,
+   "homes": {
+    "gas": 3534,
+    "bottled": 250,
+    "electric": 784,
+    "oil": 1288,
+    "other": 13
+   },
+   "pct": {
+    "gas": 60,
+    "bottled": 4,
+    "electric": 13,
+    "oil": 22
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 898500,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 686,
+   "datedBefore1800": 41,
+   "dated1800s": 235,
+   "dated1900to1949": 279,
+   "oldestDatedYear": 1638,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     174
+    ],
+    [
+     "Greek Revival",
+     53
+    ],
+    [
+     "Victorian Eclectic",
+     52
+    ],
+    [
+     "Postwar Traditional",
+     37
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Cape",
+     29
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Bedford Historic District",
+    "Old Burying Ground"
+   ],
+   "nationalRegisterDistricts": [
+    "Bedford Depot Park Historic District",
+    "Bedford Veterans Administration Hospital Historic",
+    "Historic Wilson Mill - Old Burlington Road",
+    "Old Bedford Center Historic District",
+    "Old Billerica Road Historic District",
+    "Old Burying Ground",
+    "Two Brothers Rocks - Dudley Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    108,
+    152
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

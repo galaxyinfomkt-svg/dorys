@@ -1,0 +1,202 @@
+{
+ "slug": "boxborough-ma",
+ "name": "Boxborough",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01719"
+ ],
+ "population2020": 5506,
+ "landSqMi": 10.3,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 9.8,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 3.7
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 3.8
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 3.9
+  },
+  {
+   "slug": "acton-ma",
+   "name": "Acton",
+   "miles": 4.2
+  },
+  {
+   "slug": "bolton-ma",
+   "name": "Bolton",
+   "miles": 5.2
+  },
+  {
+   "slug": "maynard-ma",
+   "name": "Maynard",
+   "miles": 5.3
+  },
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 6.2
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 6.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Boxborough Teeth",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "Zero senior living communities with a Boxborough address.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Boxborough Board of Health",
+  "boardOfHealthUrl": "https://www.boxborough-ma.gov/292/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 316,
+  "milesFromCoast": 30,
+  "housing": {
+   "homes": 2353,
+   "typicalYearBuilt": 1989,
+   "pctBuiltBefore1940": 1,
+   "pctBuiltBefore1960": 10,
+   "pctBuiltBefore1980": 46,
+   "pctOwnerOccupied": 73,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 1,
+    "1940s": 7,
+    "1950s": 2,
+    "1960s": 11,
+    "1970s": 24,
+    "1980s": 5,
+    "1990s": 29,
+    "2000s": 9,
+    "2010s": 11,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1395,
+   "attached": 115,
+   "two": 16,
+   "threeFour": 0,
+   "fivePlus": 807,
+   "mobile": 0,
+   "total": 2353
+  },
+  "heating": {
+   "occupiedHomes": 2279,
+   "homes": {
+    "gas": 542,
+    "bottled": 60,
+    "electric": 710,
+    "oil": 901,
+    "wood": 29,
+    "other": 37
+   },
+   "pct": {
+    "gas": 24,
+    "bottled": 3,
+    "electric": 31,
+    "oil": 40,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 706900,
+  "utilities": {
+   "electric": "Littleton Electric Light & Water Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2020-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 165,
+   "datedBefore1800": 29,
+   "dated1800s": 42,
+   "dated1900to1949": 44,
+   "oldestDatedYear": 1690,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     17
+    ],
+    [
+     "Federal",
+     14
+    ],
+    [
+     "Postwar Traditional",
+     13
+    ],
+    [
+     "Ranch",
+     13
+    ],
+    [
+     "Victorian Eclectic",
+     12
+    ],
+    [
+     "Greek Revival",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Boxborough Old Town Center"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    114,
+    156
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

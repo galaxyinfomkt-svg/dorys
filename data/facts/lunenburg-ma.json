@@ -1,0 +1,206 @@
+{
+ "slug": "lunenburg-ma",
+ "name": "Lunenburg",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01462"
+ ],
+ "population2020": 11782,
+ "landSqMi": 26.4,
+ "waterSqMi": 1.3,
+ "fromMarlborough": {
+  "miles": 18.5,
+  "direction": "northwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "shirley-ma",
+   "name": "Shirley",
+   "miles": 4.1
+  },
+  {
+   "slug": "leominster-ma",
+   "name": "Leominster",
+   "miles": 5.0
+  },
+  {
+   "slug": "fitchburg-ma",
+   "name": "Fitchburg",
+   "miles": 5.0
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 7.2
+  },
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 7.5
+  },
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 8.1
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 8.6
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 9.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "David D. Gianino, DDS",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Walker Orthodontics",
+    "type": "orthodontic practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "No assisted living, memory care, rest home, dialysis, urgent care or health-system outpatient site with a Lunenburg address. Verified against the CMS NPI Registry by ZIP.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Lunenburg Board Of Health",
+  "boardOfHealthUrl": "https://www.lunenburgma.gov/207/Board-Of-Health"
+ },
+ "measured": {
+  "elevationFt": 570,
+  "milesFromCoast": 42,
+  "housing": {
+   "homes": 4876,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 37,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 81,
+   "pctSingleFamily": 78,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 7,
+    "1950s": 18,
+    "1960s": 11,
+    "1970s": 12,
+    "1980s": 7,
+    "1990s": 8,
+    "2000s": 11,
+    "2010s": 14,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3814,
+   "attached": 134,
+   "two": 141,
+   "threeFour": 299,
+   "fivePlus": 411,
+   "mobile": 77,
+   "total": 4876
+  },
+  "heating": {
+   "occupiedHomes": 4744,
+   "homes": {
+    "gas": 931,
+    "bottled": 525,
+    "electric": 488,
+    "oil": 2424,
+    "coal": 11,
+    "wood": 351,
+    "none": 14
+   },
+   "pct": {
+    "gas": 20,
+    "bottled": 11,
+    "electric": 10,
+    "oil": 51,
+    "wood": 7
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 463900,
+  "utilities": {
+   "electric": "Unitil (Fitchburg Gas & Electric)",
+   "gas": "National Grid (Boston Gas), Unitil (Fitchburg Gas & Electric)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 115,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 133,
+   "datedBefore1800": 15,
+   "dated1800s": 54,
+   "dated1900to1949": 33,
+   "oldestDatedYear": 1724,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Federal",
+     12
+    ],
+    [
+     "Colonial Revival",
+     6
+    ],
+    [
+     "Cape",
+     5
+    ],
+    [
+     "Queen Anne",
+     4
+    ],
+    [
+     "Bungalow",
+     4
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Lunenburg Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    118,
+    163
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 46,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

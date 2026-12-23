@@ -1,0 +1,54 @@
+{
+ "meta": "Specialty clinic cleaning in Worcester, MA: a device-by-device responsibility matrix and suite layouts checked against Massachusetts clinic licensure rules.",
+ "answer": "Specialty clinics in Worcester, from dermatology and ENT to ophthalmology and orthopedics, share one weak spot: equipment that nobody is sure who cleans. Dory's Cleaning Services starts every specialty account by assigning each device and surface an owner in writing, then cleans the part that is ours after hours.",
+ "sections": [
+  {
+   "heading": "Old buildings, new specialties",
+   "paragraphs": [
+    "A large share of Worcester's built environment predates modern clinic design. Census housing data put 59% of the city's homes before 1960, and the Massachusetts Historical Commission has inventoried 2,808 local buildings, with triple-deckers, Queen Anne and Colonial Revival houses among the most recorded styles. Specialists who practice near the teaching hospitals and the UMass Chan Medical School often lease converted or retrofitted space rather than purpose-built suites. Those institutions are named only as market context.",
+    "Retrofitted space matters because two Massachusetts licensure rules are about rooms, not cleaning products. 105 CMR 140.206 expects cleaning compounds to be labeled and kept in a locked utility closet with a service sink that has hot and cold water. 105 CMR 140.204 expects clean supply storage to be separate from soiled holding. In an older suite, the janitor closet may be a former coat closet with no sink, and the soiled room may share a wall of shelving with clean stock. Our walkthrough report flags both conditions plainly, because they are licensure exposures a cleaning crew cannot fix by working harder."
+   ]
+  },
+  {
+   "heading": "The responsibility matrix",
+   "paragraphs": [
+    "Every room in the suite gets a short table: the device or surface, who cleans it, with which product, how often. Typical lines look like this:",
+    [
+     "Slit lamp and chin rest exteriors: clinical staff between patients; our crew only where the maker's instructions allow our method.",
+     "Procedure chair and positioning aids: clinical staff between patients; full clean by our crew at end of day.",
+     "Probes and scopes: never ours, because they need high-level disinfection by trained staff.",
+     "Treatment carts, counters, door hardware, check-in counter: ours, nightly.",
+     "Any device with no cleaning instructions: returned to your administrator to resolve with the vendor."
+    ],
+    "Massachusetts treats disinfection of diagnostic and therapeutic equipment after each use as a clinic duty under 105 CMR 140.211(B). The matrix keeps that duty visible instead of assumed."
+   ]
+  },
+  {
+   "heading": "Procedure rooms and consult rooms are cleaned differently",
+   "paragraphs": [
+    "A cryotherapy or minor-procedure room gets its own cloths, its own product set and a place at the end of the room order. A consult room with a desk and two chairs gets a high-touch pass and a floor. Coated optical surfaces in eye lanes are touched only with the chemistry the equipment maker specifies. Floors are damp-mopped under procedure chairs, not around them, and trash leaves while sharps and regulated waste stay for your waste vendor."
+   ]
+  },
+  {
+   "heading": "Next steps",
+   "paragraphs": [
+    "Survey findings and the documentation we leave behind are detailed on the [specialty clinic cleaning page](/services/specialty-clinics). Other healthcare work in the city is under [Worcester services](/locations/worcester-ma), and suites north and south of the city are served alongside [West Boylston](/services/specialty-clinics/west-boylston-ma) and [Millbury](/services/specialty-clinics/millbury-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our suite has no utility sink. Can you still clean it?",
+   "a": "Yes, with interim routing: mop water never goes into a handwashing or clinical sink, chemicals stay labeled and locked, and the missing sink goes on our written report so your landlord or administrator can plan the fix."
+  },
+  {
+   "q": "We share a floor with another practice. Where does your scope stop?",
+   "a": "At your suite line, unless both practices agree otherwise in writing. Shared corridors and restrooms are drawn on the floor plan so each party knows who owns them."
+  },
+  {
+   "q": "Who walks the suite before we sign?",
+   "a": "Jeneva Thomas, our founder, with 22 years of clinical experience, does the free on-site assessment room by room and sends the draft matrix with the scope. Call (978) 307-8107."
+  }
+ ],
+ "sources": "ACS 2020-2024 (housing age); MACRIS via MassGIS (historic inventory); 105 CMR 140.204, 140.206 and 140.211; CDC Infection Prevention Checklist for Outpatient Settings; facility names are market context, not customers."
+}

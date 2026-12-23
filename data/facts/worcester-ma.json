@@ -1,0 +1,263 @@
+{
+ "slug": "worcester-ma",
+ "name": "Worcester",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "city",
+ "zipCodes": [
+  "01601",
+  "01602",
+  "01603",
+  "01604",
+  "01605",
+  "01606",
+  "01607",
+  "01608",
+  "01609",
+  "01610",
+  "01613",
+  "01614",
+  "01615",
+  "01653",
+  "01654",
+  "01655"
+ ],
+ "population2020": 206518,
+ "landSqMi": 37.4,
+ "waterSqMi": 1.1,
+ "fromMarlborough": {
+  "miles": 14.1,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "shrewsbury-ma",
+   "name": "Shrewsbury",
+   "miles": 4.9
+  },
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 5.3
+  },
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 5.6
+  },
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 5.8
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 6.6
+  },
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 7.0
+  },
+  {
+   "slug": "paxton-ma",
+   "name": "Paxton",
+   "miles": 7.4
+  },
+  {
+   "slug": "boylston-ma",
+   "name": "Boylston",
+   "miles": 7.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Medical Center (University, Memorial and Hahnemann campuses)",
+    "type": "academic medical center"
+   },
+   {
+    "name": "Saint Vincent Hospital",
+    "type": "acute care teaching hospital"
+   },
+   {
+    "name": "Fairlawn Rehabilitation Hospital",
+    "type": "inpatient rehabilitation hospital"
+   },
+   {
+    "name": "UMass Chan Medical School",
+    "type": "medical school campus"
+   },
+   {
+    "name": "Dr. Joseph Costa Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "University Dental Group",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health",
+   "Tenet Healthcare",
+   "Encompass Health"
+  ],
+  "dominantFacilityType": "academic medical center and teaching hospitals",
+  "medicalCorridors": [],
+  "note": "The UMass Memorial Marlborough campus is NOT in Worcester. No named local medical corridor is established — the Plantation Street biotech cluster is research, not clinical. Never reference the long-closed Worcester City, Worcester County or Worcester State hospitals.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Worcester Division of Public Health",
+  "boardOfHealthUrl": "https://www.worcesterma.gov/public-health"
+ },
+ "measured": {
+  "elevationFt": 484,
+  "milesFromCoast": 43,
+  "housing": {
+   "homes": 85876,
+   "typicalYearBuilt": 1951,
+   "pctBuiltBefore1940": 41,
+   "pctBuiltBefore1960": 59,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 43,
+   "pctSingleFamily": 32,
+   "pctIn2to4FamilyBuildings": 34,
+   "pctByDecade": {
+    "pre1940": 41,
+    "1940s": 8,
+    "1950s": 10,
+    "1960s": 8,
+    "1970s": 9,
+    "1980s": 10,
+    "1990s": 6,
+    "2000s": 5,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 27107,
+   "attached": 4984,
+   "two": 7433,
+   "threeFour": 21346,
+   "fivePlus": 24573,
+   "mobile": 433,
+   "total": 85876
+  },
+  "heating": {
+   "occupiedHomes": 79501,
+   "homes": {
+    "gas": 40718,
+    "bottled": 2884,
+    "electric": 22805,
+    "oil": 11115,
+    "coal": 59,
+    "wood": 450,
+    "solar": 213,
+    "other": 547,
+    "none": 710
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 4,
+    "electric": 29,
+    "oil": 14,
+    "wood": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 374400,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 2808,
+   "datedBefore1800": 23,
+   "dated1800s": 1278,
+   "dated1900to1949": 1343,
+   "oldestDatedYear": 1717,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     472
+    ],
+    [
+     "Triple-decker",
+     437
+    ],
+    [
+     "Queen Anne",
+     368
+    ],
+    [
+     "Classical Revival",
+     211
+    ],
+    [
+     "Victorian Eclectic",
+     196
+    ],
+    [
+     "Second Empire",
+     133
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Crown Hill Historic District",
+    "Elm Park Neighborhood Local Historic District",
+    "Elm Street Historic District",
+    "Lincoln Estate - Elm Park Historic District",
+    "Massachusetts Avenue Historic District",
+    "Montvale Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Beaver Street Historic District",
+    "Blackstone Canal Historic District",
+    "Boynton, The and Windsor, The",
+    "Castle Street Row",
+    "Clark University Historic District",
+    "Crystal Street Historic District",
+    "Dale and Ethan Allen Streets Historic District",
+    "Elm Street Historic District",
+    "Euclid Avenue - Montrose Street Historic District",
+    "Fay Street Historic District",
+    "Hammond Heights Historic District",
+    "Harding - Winter Street Manufacturing District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    115,
+    162
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

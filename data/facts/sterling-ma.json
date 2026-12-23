@@ -1,0 +1,210 @@
+{
+ "slug": "sterling-ma",
+ "name": "Sterling",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01564"
+ ],
+ "population2020": 7985,
+ "landSqMi": 30.6,
+ "waterSqMi": 1.1,
+ "fromMarlborough": {
+  "miles": 13.4,
+  "direction": "northwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 5.0
+  },
+  {
+   "slug": "leominster-ma",
+   "name": "Leominster",
+   "miles": 5.0
+  },
+  {
+   "slug": "princeton-ma",
+   "name": "Princeton",
+   "miles": 5.2
+  },
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 5.4
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 5.7
+  },
+  {
+   "slug": "boylston-ma",
+   "name": "Boylston",
+   "miles": 7.1
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 7.7
+  },
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 8.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Sterling Village",
+    "type": "licensed nursing facility with subacute unit"
+   },
+   {
+    "name": "Sterling Dental Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Hamilton Orthodontics (Dr. Carla French Hamilton)",
+    "type": "orthodontic practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "skilled nursing",
+  "medicalCorridors": [],
+  "note": "Sterling Village is a licensed NURSING facility, not assisted living, despite aggregator claims — confirmed on its own site and via Mass Senior Care. No assisted living in Sterling.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Sterling Board of Health",
+  "boardOfHealthUrl": "https://www.sterling-ma.gov/256/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 509,
+  "milesFromCoast": 41,
+  "housing": {
+   "homes": 3309,
+   "typicalYearBuilt": 1980,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 24,
+   "pctBuiltBefore1980": 50,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 6,
+    "1950s": 4,
+    "1960s": 13,
+    "1970s": 13,
+    "1980s": 15,
+    "1990s": 11,
+    "2000s": 15,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2702,
+   "attached": 278,
+   "two": 107,
+   "threeFour": 99,
+   "fivePlus": 123,
+   "mobile": 0,
+   "total": 3309
+  },
+  "heating": {
+   "occupiedHomes": 3282,
+   "homes": {
+    "gas": 136,
+    "bottled": 241,
+    "electric": 491,
+    "oil": 2171,
+    "wood": 179,
+    "other": 64
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 7,
+    "electric": 15,
+    "oil": 66,
+    "wood": 5,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 498800,
+  "utilities": {
+   "electric": "Sterling Municipal Light Department",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 564,
+   "datedBefore1800": 69,
+   "dated1800s": 240,
+   "dated1900to1949": 154,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     82
+    ],
+    [
+     "Federal",
+     69
+    ],
+    [
+     "Colonial Revival",
+     31
+    ],
+    [
+     "Victorian Eclectic",
+     16
+    ],
+    [
+     "Colonial",
+     14
+    ],
+    [
+     "Italianate",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Sterling Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    116,
+    160
+   ],
+   "daysNeverAboveFreezing": 34,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

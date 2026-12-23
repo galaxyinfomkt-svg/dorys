@@ -1,0 +1,234 @@
+{
+ "slug": "holden-ma",
+ "name": "Holden",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01520"
+ ],
+ "population2020": 19905,
+ "landSqMi": 35.1,
+ "waterSqMi": 1.2,
+ "fromMarlborough": {
+  "miles": 15.9,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 4.1
+  },
+  {
+   "slug": "paxton-ma",
+   "name": "Paxton",
+   "miles": 5.0
+  },
+  {
+   "slug": "rutland-ma",
+   "name": "Rutland",
+   "miles": 5.9
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 6.6
+  },
+  {
+   "slug": "princeton-ma",
+   "name": "Princeton",
+   "miles": 6.8
+  },
+  {
+   "slug": "boylston-ma",
+   "name": "Boylston",
+   "miles": 7.5
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 7.7
+  },
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 8.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Reliant Medical Group Holden",
+    "type": "multi-specialty medical office with on-site lab and imaging"
+   },
+   {
+    "name": "UMass Memorial Medical Group — Holden Family Medicine",
+    "type": "primary care office"
+   },
+   {
+    "name": "Khanani Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Shaw Family Smiles",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Holden Physical Therapy",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Physical Therapy Innovations - Holden",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Holden Rehabilitation & Skilled Nursing Center",
+    "type": "skilled nursing and rehabilitation center"
+   }
+  ],
+  "healthSystems": [
+   "Optum (Reliant Medical Group)",
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "primary care and multi-specialty medical offices",
+  "medicalCorridors": [],
+  "note": "Reliant is part of Optum, not UMass Memorial — the two are frequently conflated.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Holden Board of Health/Health Department",
+  "boardOfHealthUrl": "https://holdenma.gov/511/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 823,
+  "milesFromCoast": 46,
+  "housing": {
+   "homes": 7188,
+   "typicalYearBuilt": 1971,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 60,
+   "pctOwnerOccupied": 85,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 5,
+    "1950s": 20,
+    "1960s": 13,
+    "1970s": 12,
+    "1980s": 12,
+    "1990s": 7,
+    "2000s": 12,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5863,
+   "attached": 294,
+   "two": 101,
+   "threeFour": 125,
+   "fivePlus": 793,
+   "mobile": 0,
+   "total": 7188
+  },
+  "heating": {
+   "occupiedHomes": 7158,
+   "homes": {
+    "gas": 1355,
+    "bottled": 422,
+    "electric": 723,
+    "oil": 4342,
+    "wood": 216,
+    "other": 88,
+    "none": 12
+   },
+   "pct": {
+    "gas": 19,
+    "bottled": 6,
+    "electric": 10,
+    "oil": 61,
+    "wood": 3,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 470700,
+  "utilities": {
+   "electric": "Holden Municipal Light Department",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 379,
+   "datedBefore1800": 36,
+   "dated1800s": 199,
+   "dated1900to1949": 115,
+   "oldestDatedYear": 1733,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     72
+    ],
+    [
+     "Victorian Eclectic",
+     54
+    ],
+    [
+     "Federal",
+     37
+    ],
+    [
+     "Colonial Revival",
+     37
+    ],
+    [
+     "Colonial",
+     30
+    ],
+    [
+     "Craftsman",
+     16
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Boyden Road Historic District",
+    "Holden Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Eagleville Historic District",
+    "Holden Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    111,
+    153
+   ],
+   "daysNeverAboveFreezing": 42,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,228 @@
+{
+ "slug": "charlton-ma",
+ "name": "Charlton",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01507"
+ ],
+ "population2020": 13315,
+ "landSqMi": 42.2,
+ "waterSqMi": 1.6,
+ "fromMarlborough": {
+  "miles": 25.8,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 5.2
+  },
+  {
+   "slug": "dudley-ma",
+   "name": "Dudley",
+   "miles": 5.8
+  },
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 7.7
+  },
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 7.8
+  },
+  {
+   "slug": "spencer-ma",
+   "name": "Spencer",
+   "miles": 7.9
+  },
+  {
+   "slug": "webster-ma",
+   "name": "Webster",
+   "miles": 8.7
+  },
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 10.5
+  },
+  {
+   "slug": "sutton-ma",
+   "name": "Sutton",
+   "miles": 11.2
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "The Overlook",
+    "type": "continuing care retirement community with assisted living, memory care and skilled nursing"
+   },
+   {
+    "name": "Harrington at Charlton",
+    "type": "outpatient medical office building with lab, imaging and specialty care"
+   },
+   {
+    "name": "Charlton Manor Rest Home",
+    "type": "rest home"
+   },
+   {
+    "name": "Charlton Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Select Physical Therapy - Charlton",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Masonic Health System of Massachusetts",
+   "UMass Memorial Health — Harrington"
+  ],
+  "dominantFacilityType": "continuing care community and hospital-affiliated outpatient offices",
+  "medicalCorridors": [],
+  "note": "The densest of the small Worcester County towns. The Overlook's assisted living building is named Stonebrook; aggregators calling it 'Fieldstone' are stale.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Charlton Board of Health",
+  "boardOfHealthUrl": "https://www.townofcharlton.net/274/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 885,
+  "milesFromCoast": 54,
+  "housing": {
+   "homes": 5197,
+   "typicalYearBuilt": 1985,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 17,
+   "pctBuiltBefore1980": 40,
+   "pctOwnerOccupied": 85,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 15,
+    "1980s": 22,
+    "1990s": 15,
+    "2000s": 19,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4286,
+   "attached": 96,
+   "two": 154,
+   "threeFour": 299,
+   "fivePlus": 351,
+   "mobile": 11,
+   "total": 5197
+  },
+  "heating": {
+   "occupiedHomes": 5007,
+   "homes": {
+    "gas": 174,
+    "bottled": 555,
+    "electric": 871,
+    "oil": 2926,
+    "wood": 226,
+    "other": 194,
+    "none": 61
+   },
+   "pct": {
+    "gas": 3,
+    "bottled": 11,
+    "electric": 17,
+    "oil": 58,
+    "wood": 5,
+    "other": 4,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 427500,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": null,
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 171,
+   "datedBefore1800": 35,
+   "dated1800s": 59,
+   "dated1900to1949": 49,
+   "oldestDatedYear": 1726,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     25
+    ],
+    [
+     "Colonial Revival",
+     17
+    ],
+    [
+     "Greek Revival",
+     14
+    ],
+    [
+     "Victorian Eclectic",
+     10
+    ],
+    [
+     "Colonial",
+     9
+    ],
+    [
+     "Craftsman",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Northside Historic District Central",
+    "Northside Historic District East",
+    "Northside Historic District South"
+   ],
+   "nationalRegisterDistricts": [
+    "Charlton Center Historic District",
+    "Northside Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 135,
+   "frostNightsRange": [
+    113,
+    152
+   ],
+   "daysNeverAboveFreezing": 38,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

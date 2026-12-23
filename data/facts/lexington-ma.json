@@ -1,0 +1,260 @@
+{
+ "slug": "lexington-ma",
+ "name": "Lexington",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "02420",
+  "02421"
+ ],
+ "population2020": 34454,
+ "landSqMi": 16.4,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 17.8,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 3.8
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 3.9
+  },
+  {
+   "slug": "burlington-ma",
+   "name": "Burlington",
+   "miles": 4.3
+  },
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 4.3
+  },
+  {
+   "slug": "lincoln-ma",
+   "name": "Lincoln",
+   "miles": 4.3
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 4.4
+  },
+  {
+   "slug": "bedford-ma",
+   "name": "Bedford",
+   "miles": 4.6
+  },
+  {
+   "slug": "woburn-ma",
+   "name": "Woburn",
+   "miles": 4.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Lahey Outpatient Center — Lexington",
+    "type": "multispecialty hospital-affiliated outpatient center"
+   },
+   {
+    "name": "Mass Eye and Ear — Lexington",
+    "type": "specialty outpatient center"
+   },
+   {
+    "name": "Beth Israel Lahey Health Primary Care — Hartwell Avenue",
+    "type": "primary care and outpatient services"
+   },
+   {
+    "name": "Clarke Street Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Keith Asarkof, DMD & Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Lexington",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Kalogeris Physical Therapy",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "CareOne at Lexington",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Pine Knoll Nursing Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Waterstone of Lexington",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health",
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "hospital-affiliated outpatient specialty centers",
+  "medicalCorridors": [
+   "Hartwell Avenue"
+  ],
+  "note": "No hospital in Lexington. Hartwell Avenue hosts at least two distinct system-run medical buildings. Lahey's outpatient center is on Hayden Avenue, a separate road.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Lexington Board of Health",
+  "boardOfHealthUrl": "https://www.lexingtonma.gov/559/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 210,
+  "milesFromCoast": 15,
+  "housing": {
+   "homes": 12754,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 43,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 80,
+   "pctSingleFamily": 74,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 5,
+    "1950s": 17,
+    "1960s": 14,
+    "1970s": 7,
+    "1980s": 6,
+    "1990s": 6,
+    "2000s": 10,
+    "2010s": 10,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9394,
+   "attached": 1138,
+   "two": 267,
+   "threeFour": 320,
+   "fivePlus": 1635,
+   "mobile": 0,
+   "total": 12754
+  },
+  "heating": {
+   "occupiedHomes": 12477,
+   "homes": {
+    "gas": 6025,
+    "bottled": 724,
+    "electric": 1762,
+    "oil": 3868,
+    "wood": 8,
+    "solar": 25,
+    "other": 65
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 6,
+    "electric": 14,
+    "oil": 31,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1203100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 2192,
+   "datedBefore1800": 51,
+   "dated1800s": 607,
+   "dated1900to1949": 964,
+   "oldestDatedYear": 1636,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     514
+    ],
+    [
+     "Contemporary",
+     390
+    ],
+    [
+     "Split-Level - Raised Ranch",
+     219
+    ],
+    [
+     "Queen Anne",
+     169
+    ],
+    [
+     "Craftsman",
+     133
+    ],
+    [
+     "Cape",
+     130
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Battle Green Historic District",
+    "Buckman Tavern",
+    "East Village Historic District",
+    "Hancock - Clarke Historic District",
+    "Lexington Green",
+    "Lexington Green Historic District",
+    "Munroe Tavern Historic District",
+    "Sanderson House - Munroe Tavern"
+   ],
+   "nationalRegisterDistricts": [
+    "Buckman Tavern",
+    "Lexington Green",
+    "Lexington Green Historic District",
+    "Metropolitan State Hospital",
+    "Minute Man National Historical Park",
+    "Peacock Farm Historic District",
+    "Sanderson House - Munroe Tavern",
+    "Six Moon Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    107,
+    150
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,206 @@
+{
+ "slug": "shirley-ma",
+ "name": "Shirley",
+ "county": "Middlesex County",
+ "region": "Nashoba Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01464"
+ ],
+ "population2020": 7431,
+ "landSqMi": 15.8,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 16.4,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 3.4
+  },
+  {
+   "slug": "lunenburg-ma",
+   "name": "Lunenburg",
+   "miles": 4.1
+  },
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 4.7
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 5.5
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 6.5
+  },
+  {
+   "slug": "leominster-ma",
+   "name": "Leominster",
+   "miles": 7.5
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 8.1
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 8.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Nashoba Valley Dental",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "No assisted living or memory care in Shirley. RiverCourt Residences markets to Shirley but is physically in West Groton.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Shirley Board of Health",
+  "boardOfHealthUrl": "https://www.shirley-ma.gov/262/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 253,
+  "milesFromCoast": 38,
+  "housing": {
+   "homes": 2413,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 44,
+   "pctOwnerOccupied": 77,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 0,
+    "1950s": 7,
+    "1960s": 8,
+    "1970s": 9,
+    "1980s": 17,
+    "1990s": 13,
+    "2000s": 18,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1651,
+   "attached": 266,
+   "two": 76,
+   "threeFour": 15,
+   "fivePlus": 356,
+   "mobile": 49,
+   "total": 2413
+  },
+  "heating": {
+   "occupiedHomes": 2277,
+   "homes": {
+    "gas": 487,
+    "bottled": 277,
+    "electric": 318,
+    "oil": 1122,
+    "wood": 33,
+    "other": 40
+   },
+   "pct": {
+    "gas": 21,
+    "bottled": 12,
+    "electric": 14,
+    "oil": 49,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 427600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 60,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 411,
+   "datedBefore1800": 39,
+   "dated1800s": 223,
+   "dated1900to1949": 101,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     57
+    ],
+    [
+     "Colonial Revival",
+     49
+    ],
+    [
+     "Italianate",
+     44
+    ],
+    [
+     "Federal",
+     44
+    ],
+    [
+     "Craftsman",
+     22
+    ],
+    [
+     "Georgian",
+     14
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Shirley Center Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Shirley Center Historic District",
+    "Shirley Shaker Village",
+    "Shirley Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    114,
+    159
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

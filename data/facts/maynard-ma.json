@@ -1,0 +1,222 @@
+{
+ "slug": "maynard-ma",
+ "name": "Maynard",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01754"
+ ],
+ "population2020": 10746,
+ "landSqMi": 5.2,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 7.4,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 2.9
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 3.4
+  },
+  {
+   "slug": "acton-ma",
+   "name": "Acton",
+   "miles": 4.1
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 5.2
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 5.3
+  },
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 5.3
+  },
+  {
+   "slug": "wayland-ma",
+   "name": "Wayland",
+   "miles": 6.6
+  },
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 7.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Emerson Health Urgent Care Maynard",
+    "type": "urgent care center"
+   },
+   {
+    "name": "Camellia Gardens",
+    "type": "independent living community"
+   },
+   {
+    "name": "Maynard Family Dentists",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Nexus Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Platinum Physical Therapy - Maynard",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Assabet Valley Chiropractic & Physical Therapy",
+    "type": "rehabilitation clinic"
+   }
+  ],
+  "healthSystems": [
+   "Emerson Health",
+   "Hawthorn Senior Living"
+  ],
+  "dominantFacilityType": "urgent care and primary care offices",
+  "medicalCorridors": [],
+  "note": "Camellia Gardens is INDEPENDENT LIVING only, not assisted living or memory care, despite aggregator claims. No dialysis or memory care in Maynard.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Maynard Board of Health",
+  "boardOfHealthUrl": "https://www.townofmaynard-ma.gov/237/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 164,
+  "milesFromCoast": 26,
+  "housing": {
+   "homes": 4956,
+   "typicalYearBuilt": 1963,
+   "pctBuiltBefore1940": 34,
+   "pctBuiltBefore1960": 44,
+   "pctBuiltBefore1980": 69,
+   "pctOwnerOccupied": 75,
+   "pctSingleFamily": 62,
+   "pctIn2to4FamilyBuildings": 12,
+   "pctByDecade": {
+    "pre1940": 34,
+    "1940s": 4,
+    "1950s": 6,
+    "1960s": 18,
+    "1970s": 6,
+    "1980s": 11,
+    "1990s": 8,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3053,
+   "attached": 451,
+   "two": 428,
+   "threeFour": 185,
+   "fivePlus": 828,
+   "mobile": 0,
+   "total": 4956
+  },
+  "heating": {
+   "occupiedHomes": 4821,
+   "homes": {
+    "gas": 2970,
+    "bottled": 104,
+    "electric": 665,
+    "oil": 920,
+    "wood": 144,
+    "other": 18
+   },
+   "pct": {
+    "gas": 62,
+    "bottled": 2,
+    "electric": 14,
+    "oil": 19,
+    "wood": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 527400,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-07-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1069,
+   "datedBefore1800": 5,
+   "dated1800s": 270,
+   "dated1900to1949": 656,
+   "oldestDatedYear": 1764,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     267
+    ],
+    [
+     "Four-square",
+     72
+    ],
+    [
+     "Victorian Eclectic",
+     71
+    ],
+    [
+     "Italianate",
+     68
+    ],
+    [
+     "Bungalow",
+     46
+    ],
+    [
+     "Cape",
+     39
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    113,
+    154
+   ],
+   "daysNeverAboveFreezing": 28,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

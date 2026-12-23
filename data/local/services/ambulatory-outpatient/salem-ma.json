@@ -1,0 +1,54 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Salem, MA: nightly terminal cleans of procedure rooms and recovery bays, with the records CMS surveyors ask for.",
+ "answer": "Outpatient procedure suites in Salem get a nightly terminal clean from Dory's Cleaning Services after the last case: procedure rooms high to low, recovery bays, and sterile processing clean side first. Each room ends the night with a signed completion record your facilities director can hand to a surveyor.",
+ "sections": [
+  {
+   "heading": "Older walls, newer procedures",
+   "paragraphs": [
+    "Salem's building stock is old. Census data place 51% of the city's homes before 1940, and the state historic inventory records 4,251 structures, the oldest dated to 1637. Clinical tenancy in town mixes renovated older buildings with newer construction, and Mass General Brigham's specialty practice at 55 Highland shows how much outpatient care now sits outside the hospital itself.",
+    "If your suite occupies an older or converted building, age shows up in the details a surveyor checks: cove base pulling away, open seams in sheet flooring, casework with chipped laminate. Those surfaces cannot be disinfected reliably no matter who cleans them. We list them in a dated condition note so the repair request has evidence behind it."
+   ]
+  },
+  {
+   "heading": "Between-case turnover is yours; the night clean is ours",
+   "paragraphs": [
+    "CMS splits the two on its surgery-center worksheet: cleaning and disinfecting after each procedure is one item, a daily terminal clean is another, and a 'no' on either counts as a deficient practice. Most centers keep between-case turnover with perioperative staff. Our crew arrives after the last case and works the whole room: lights and booms with finish-safe products, anesthesia cart and machine exteriors, table and positioning gear, kick buckets, step stools, walls where soiled, then the entire floor including under fixed equipment.",
+    "Sterile processing runs one direction. Dedicated cloths and a dedicated mop serve the decontamination side, the clean side is done first, and nobody walks back. Instruments, trays and sterile packs stay exactly where your technicians left them."
+   ]
+  },
+  {
+   "heading": "A 35-mile drive and a case that runs late",
+   "paragraphs": [
+    "Our base in Marlborough is 35 miles west of Salem, and a terminal clean cannot begin until the last patient leaves recovery. Centers with variable end times should tell us how late a list can run, so the crew start follows your case board and the room is ready for the morning. Ask any vendor how they handle an end time that slips; it is the usual point where a night clean quietly gets shortened."
+   ]
+  },
+  {
+   "heading": "What the surveyor will ask to see",
+   "paragraphs": [
+    [
+     "A terminal-cleaning checklist per procedure room, signed each night.",
+     "The product list with EPA registration numbers and label contact times.",
+     "Safety Data Sheets for everything on the cart.",
+     "Training records naming each cleaner, since the CMS worksheet lists cleaning staff as a training category.",
+     "Fluorescent-marker or ATP results, when you want an objective check."
+    ],
+    "The full terminal-clean protocol is on our [ambulatory and outpatient page](/services/ambulatory-outpatient). For dental, urgent care and other settings in the city, see [Salem locations](/locations/salem-ma); suites in [Peabody](/services/ambulatory-outpatient/peabody-ma) are on the same run."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Salem Hospital belongs to Mass General Brigham. Does a system-affiliated suite need a different scope?",
+   "a": "The room-level work stays the same; your accreditor and licensure shape the paperwork. Salem Hospital, the former North Shore Medical Center, has been a Mass General Brigham member since 1996. If your suite follows a system infection-prevention policy, we work from the products it approves."
+  },
+  {
+   "q": "What does your gross blood spill procedure look like?",
+   "a": "It is written, because CMS asks for it by name. Restrict the area, put on PPE with eye protection, absorb the bulk, bag it as regulated waste under your policy, clean, then disinfect with a product carrying a bloodborne pathogen claim for its full label time. Sharps are never picked up by hand."
+  },
+  {
+   "q": "Are scrub sinks and recovery bay call devices on the list?",
+   "a": "Yes. Scrub sink handles and basin exteriors, pre-op and recovery bay rails, call devices, monitors, cables and IV poles are all part of the terminal pass. Privacy curtains are changed on the schedule your team sets."
+  }
+ ],
+ "sources": "ACS 2020-2024 (housing age); Massachusetts Historical Commission MACRIS inventory; Salem Hospital and Mass General Brigham public profiles; CMS Exhibit 351 ASC surveyor worksheet; facility names are market context, not clients."
+}

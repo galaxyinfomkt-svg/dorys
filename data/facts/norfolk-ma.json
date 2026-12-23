@@ -1,0 +1,223 @@
+{
+ "slug": "norfolk-ma",
+ "name": "Norfolk",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02056"
+ ],
+ "population2020": 11662,
+ "landSqMi": 14.9,
+ "waterSqMi": 0.5,
+ "fromMarlborough": {
+  "miles": 19.5,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 4.3
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 4.3
+  },
+  {
+   "slug": "wrentham-ma",
+   "name": "Wrentham",
+   "miles": 4.6
+  },
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 4.7
+  },
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 4.9
+  },
+  {
+   "slug": "foxborough-ma",
+   "name": "Foxborough",
+   "miles": 5.7
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 5.9
+  },
+  {
+   "slug": "sharon-ma",
+   "name": "Sharon",
+   "miles": 7.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Atrius Health Norfolk",
+    "type": "primary care and internal medicine office"
+   },
+   {
+    "name": "Norfolk County Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Norfolk Family & Pediatric Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Physical Therapy and Sports Rehab - Norfolk Center Clinic",
+    "type": "sports medicine and rehabilitation clinic"
+   },
+   {
+    "name": "Platinum Physical Therapy - Norfolk",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Atrius Health / Optum"
+  ],
+  "dominantFacilityType": "one medical office building",
+  "medicalCorridors": [],
+  "note": "No assisted living, memory care, dialysis or urgent care in Norfolk.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Norfolk Board of Health",
+  "boardOfHealthUrl": "https://www.norfolkmass.gov/government/boards___committees/board_of_health/index.php"
+ },
+ "measured": {
+  "elevationFt": 211,
+  "milesFromCoast": 23,
+  "housing": {
+   "homes": 3557,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 8,
+   "pctBuiltBefore1960": 17,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 95,
+   "pctSingleFamily": 91,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 8,
+    "1940s": 4,
+    "1950s": 6,
+    "1960s": 7,
+    "1970s": 17,
+    "1980s": 23,
+    "1990s": 12,
+    "2000s": 6,
+    "2010s": 16,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3231,
+   "attached": 198,
+   "two": 62,
+   "threeFour": 32,
+   "fivePlus": 34,
+   "mobile": 0,
+   "total": 3557
+  },
+  "heating": {
+   "occupiedHomes": 3453,
+   "homes": {
+    "gas": 648,
+    "bottled": 368,
+    "electric": 177,
+    "oil": 2177,
+    "wood": 22,
+    "solar": 11,
+    "other": 50
+   },
+   "pct": {
+    "gas": 19,
+    "bottled": 11,
+    "electric": 5,
+    "oil": 63,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 725200,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 319,
+   "datedBefore1800": 65,
+   "dated1800s": 136,
+   "dated1900to1949": 71,
+   "oldestDatedYear": 1680,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     26
+    ],
+    [
+     "Colonial Revival",
+     24
+    ],
+    [
+     "Greek Revival",
+     20
+    ],
+    [
+     "Federal",
+     11
+    ],
+    [
+     "Colonial",
+     9
+    ],
+    [
+     "Four-square",
+     5
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Rockwood Road Historic District",
+    "Sullivan's Corner Historic District",
+    "Wrentham State School"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    118,
+    155
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

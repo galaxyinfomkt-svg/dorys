@@ -1,0 +1,229 @@
+{
+ "slug": "melrose-ma",
+ "name": "Melrose",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "city",
+ "zipCodes": [
+  "02176"
+ ],
+ "population2020": 29817,
+ "landSqMi": 4.7,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 26.3,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 1.8
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 2.3
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 2.5
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 3.4
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 3.4
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 4.4
+  },
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 5.0
+  },
+  {
+   "slug": "lynn-ma",
+   "name": "Lynn",
+   "miles": 5.1
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Tufts Medicine MelroseWakefield Hospital",
+    "type": "acute care general hospital, Level III trauma center"
+   },
+   {
+    "name": "Pan Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Melrose Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Melrose",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Connected Pelvic Floor Physical Therapy",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "The Residence at Melrose Station",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [
+   "Tufts Medicine"
+  ],
+  "dominantFacilityType": "community teaching hospital campus",
+  "medicalCorridors": [],
+  "note": "Open and expanding — designated a Level III Trauma Center in January 2024. Despite the name, the hospital is physically in Melrose, not Wakefield.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Melrose Health & Human Services",
+  "boardOfHealthUrl": "https://www.cityofmelrose.org/201/Health-Human-Services"
+ },
+ "measured": {
+  "elevationFt": 54,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 12771,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 52,
+   "pctBuiltBefore1960": 70,
+   "pctBuiltBefore1980": 84,
+   "pctOwnerOccupied": 67,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 52,
+    "1940s": 6,
+    "1950s": 12,
+    "1960s": 7,
+    "1970s": 7,
+    "1980s": 5,
+    "1990s": 2,
+    "2000s": 3,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6772,
+   "attached": 462,
+   "two": 1316,
+   "threeFour": 494,
+   "fivePlus": 3526,
+   "mobile": 151,
+   "total": 12771
+  },
+  "heating": {
+   "occupiedHomes": 12401,
+   "homes": {
+    "gas": 7832,
+    "bottled": 118,
+    "electric": 1755,
+    "oil": 2487,
+    "wood": 10,
+    "other": 93,
+    "none": 106
+   },
+   "pct": {
+    "gas": 63,
+    "bottled": 1,
+    "electric": 14,
+    "oil": 20,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 822900,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 681,
+   "datedBefore1800": 10,
+   "dated1800s": 528,
+   "dated1900to1949": 129,
+   "oldestDatedYear": 1640,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     162
+    ],
+    [
+     "Victorian Eclectic",
+     104
+    ],
+    [
+     "Colonial Revival",
+     99
+    ],
+    [
+     "Italianate",
+     50
+    ],
+    [
+     "Second Empire",
+     48
+    ],
+    [
+     "Greek Revival",
+     28
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Melrose Town Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Lynn Fells Parkway",
+    "Melrose Town Center Historic District",
+    "Middlesex Fells Reservation Parkways"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 114,
+   "frostNightsRange": [
+    89,
+    130
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

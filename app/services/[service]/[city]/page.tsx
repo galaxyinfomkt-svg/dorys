@@ -15,6 +15,7 @@ import fs from "node:fs/promises"
 import path from "node:path"
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
+import { loadRendered } from "@/lib/render"
 import cityIndex from "@/data/services-cities.json" assert { type: "json" }
 
 type Data = {
@@ -71,6 +72,12 @@ export async function generateMetadata(
   const { service, city } = await params
   const d = await load(service, city)
   if (!d) return { title: "Page Not Found" }
+  const r = await loadRendered(`services/${service}/${city}`)
+  if (r?.description) {
+    d.description = r.description
+    d.ogDescription = r.description
+    d.twitterDescription = r.description
+  }
   const indexable = !d.robots.toLowerCase().includes("noindex")
   return {
     title: d.title,
@@ -102,10 +109,12 @@ export default async function ServiceCityPage(
   const { service, city } = await params
   const d = await load(service, city)
   if (!d) notFound()
+  const r = await loadRendered(`services/${service}/${city}`)
+  const schemas = r?.schemas ?? d.schemas
   return (
     <>
       <Header />
-      {d.schemas.map((schema, i) => (
+      {schemas.map((schema, i) => (
         <script
           key={`ld-${i}`}
           id={`ld-${d.category}-${d.slug}-${i}`}
@@ -113,7 +122,10 @@ export default async function ServiceCityPage(
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: d.mainHtml }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: r?.mainHtml ?? d.mainHtml }} />
+      {r?.asideHtml ? (
+        <aside className="page-aside" dangerouslySetInnerHTML={{ __html: r.asideHtml }} />
+      ) : null}
       <Footer />
     </>
   )

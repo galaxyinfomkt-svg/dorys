@@ -1,0 +1,239 @@
+{
+ "slug": "dedham-ma",
+ "name": "Dedham",
+ "county": "Norfolk County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "02026",
+  "02027"
+ ],
+ "population2020": 25364,
+ "landSqMi": 10.3,
+ "waterSqMi": 0.4,
+ "fromMarlborough": {
+  "miles": 20.2,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "needham-ma",
+   "name": "Needham",
+   "miles": 4.0
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 4.2
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 5.0
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 5.6
+  },
+  {
+   "slug": "brookline-ma",
+   "name": "Brookline",
+   "miles": 5.7
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 5.8
+  },
+  {
+   "slug": "newton-ma",
+   "name": "Newton",
+   "miles": 6.1
+  },
+  {
+   "slug": "wellesley-ma",
+   "name": "Wellesley",
+   "miles": 6.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Beth Israel Lahey Health Primary Care — Dedham/Westwood Family Medicine",
+    "type": "family medicine practice"
+   },
+   {
+    "name": "Dedham Family Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Dental Park",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Dedham",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Physical Therapy at Dedham Health",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Hebrew Rehabilitation Center at NewBridge on the Charles",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Charter Senior Living of Dedham",
+    "type": "memory care residence"
+   },
+   {
+    "name": "Traditions of Dedham",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "hospital-affiliated primary care and independent practices",
+  "medicalCorridors": [],
+  "note": "No hospital or ambulatory surgery centre confirmed in Dedham. Dedham's nearest hospital was Norwood Hospital, closed since 2020, so residents now route to Needham, Boston or Milton.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Dedham Board of Health / Health Department",
+  "boardOfHealthUrl": "https://www.dedham-ma.gov/your-government/board-of-health"
+ },
+ "measured": {
+  "elevationFt": 108,
+  "milesFromCoast": 13,
+  "housing": {
+   "homes": 10828,
+   "typicalYearBuilt": 1956,
+   "pctBuiltBefore1940": 30,
+   "pctBuiltBefore1960": 58,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 73,
+   "pctSingleFamily": 65,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 30,
+    "1940s": 8,
+    "1950s": 20,
+    "1960s": 13,
+    "1970s": 5,
+    "1980s": 4,
+    "1990s": 3,
+    "2000s": 8,
+    "2010s": 9,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7075,
+   "attached": 578,
+   "two": 786,
+   "threeFour": 323,
+   "fivePlus": 2002,
+   "mobile": 64,
+   "total": 10828
+  },
+  "heating": {
+   "occupiedHomes": 10530,
+   "homes": {
+    "gas": 7184,
+    "bottled": 257,
+    "electric": 1614,
+    "oil": 1390,
+    "coal": 29,
+    "wood": 30,
+    "other": 20,
+    "none": 6
+   },
+   "pct": {
+    "gas": 68,
+    "bottled": 2,
+    "electric": 15,
+    "oil": 13
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 661800,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 732,
+   "datedBefore1800": 45,
+   "dated1800s": 350,
+   "dated1900to1949": 261,
+   "oldestDatedYear": 1637,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     179
+    ],
+    [
+     "Greek Revival",
+     106
+    ],
+    [
+     "Federal",
+     67
+    ],
+    [
+     "Italianate",
+     47
+    ],
+    [
+     "Queen Anne",
+     27
+    ],
+    [
+     "Craftsman",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Connecticut Corner Historic District",
+    "Federal Hill Historic District",
+    "Franklin Square - Court Street Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Dedham Village Historic District",
+    "Mother Brook Lower Mill Pond Historic District",
+    "Stony Brook Reservation Parkways"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    103,
+    146
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

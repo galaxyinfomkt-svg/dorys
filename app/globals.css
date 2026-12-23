@@ -76,6 +76,12 @@ body {
 #main-content h2 { font-size: clamp(1.5rem, 3.5vw, 2.25rem); margin-bottom: 0.5em; line-height: 1.25; }
 #main-content h3 { font-size: 1.25rem; margin-bottom: 0.5em; line-height: 1.3; }
 #main-content a { color: inherit; }
+/* Fase 2: blocos fixos que sairam do <main> para o <aside> mantem o mesmo ritmo visual. */
+.page-aside p { margin-bottom: 1em; line-height: 1.6; }
+.page-aside ul, .page-aside ol { padding-left: 1.5em; margin-bottom: 1em; }
+.page-aside h2 { font-size: clamp(1.5rem, 3.5vw, 2.25rem); margin-bottom: 0.5em; line-height: 1.25; }
+.page-aside h3 { font-size: 1.25rem; margin-bottom: 0.5em; line-height: 1.3; }
+.page-aside a { color: inherit; }
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   letter-spacing: -0.01em;

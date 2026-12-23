@@ -1,0 +1,215 @@
+{
+ "slug": "ashland-ma",
+ "name": "Ashland",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01721"
+ ],
+ "population2020": 18832,
+ "landSqMi": 12.3,
+ "waterSqMi": 0.5,
+ "fromMarlborough": {
+  "miles": 7.3,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "framingham-ma",
+   "name": "Framingham",
+   "miles": 4.0
+  },
+  {
+   "slug": "southborough-ma",
+   "name": "Southborough",
+   "miles": 4.0
+  },
+  {
+   "slug": "hopkinton-ma",
+   "name": "Hopkinton",
+   "miles": 4.1
+  },
+  {
+   "slug": "holliston-ma",
+   "name": "Holliston",
+   "miles": 4.4
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 5.4
+  },
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 6.6
+  },
+  {
+   "slug": "westborough-ma",
+   "name": "Westborough",
+   "miles": 7.2
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 7.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Ashland Family and Implant Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Ashland Elite Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Platinum Physical Therapy - Ashland",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Waterview Lodge Rehabilitation & Healthcare",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "The Residence at Valley Farm",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "small independent medical and dental practices",
+  "medicalCorridors": [],
+  "note": "No hospital, surgery centre, dialysis centre or hospital-affiliated campus physically in Ashland. Ashland sits inside MetroWest Medical Center's service area but the facilities are in Framingham and Natick.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Ashland Board of Health / Health Department",
+  "boardOfHealthUrl": "https://www.ashlandmass.com/178/Health"
+ },
+ "measured": {
+  "elevationFt": 181,
+  "milesFromCoast": 26,
+  "housing": {
+   "homes": 8094,
+   "typicalYearBuilt": 1984,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 29,
+   "pctBuiltBefore1980": 42,
+   "pctOwnerOccupied": 75,
+   "pctSingleFamily": 56,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 3,
+    "1950s": 13,
+    "1960s": 6,
+    "1970s": 8,
+    "1980s": 20,
+    "1990s": 13,
+    "2000s": 15,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4500,
+   "attached": 1204,
+   "two": 212,
+   "threeFour": 847,
+   "fivePlus": 1331,
+   "mobile": 0,
+   "total": 8094
+  },
+  "heating": {
+   "occupiedHomes": 7643,
+   "homes": {
+    "gas": 4935,
+    "bottled": 313,
+    "electric": 801,
+    "oil": 1520,
+    "wood": 52,
+    "none": 22
+   },
+   "pct": {
+    "gas": 65,
+    "bottled": 4,
+    "electric": 10,
+    "oil": 20,
+    "wood": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 611700,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2013-01-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 220,
+   "datedBefore1800": 15,
+   "dated1800s": 109,
+   "dated1900to1949": 70,
+   "oldestDatedYear": 1740,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     34
+    ],
+    [
+     "Greek Revival",
+     25
+    ],
+    [
+     "Victorian Eclectic",
+     21
+    ],
+    [
+     "Second Empire",
+     14
+    ],
+    [
+     "Altered beyond recognition",
+     11
+    ],
+    [
+     "Bungalow",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 138,
+   "frostNightsRange": [
+    120,
+    158
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

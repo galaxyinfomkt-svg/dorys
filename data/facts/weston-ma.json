@@ -1,0 +1,224 @@
+{
+ "slug": "weston-ma",
+ "name": "Weston",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02493"
+ ],
+ "population2020": 11851,
+ "landSqMi": 16.8,
+ "waterSqMi": 0.5,
+ "fromMarlborough": {
+  "miles": 12.7,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "wayland-ma",
+   "name": "Wayland",
+   "miles": 2.9
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 3.7
+  },
+  {
+   "slug": "wellesley-ma",
+   "name": "Wellesley",
+   "miles": 3.9
+  },
+  {
+   "slug": "lincoln-ma",
+   "name": "Lincoln",
+   "miles": 4.5
+  },
+  {
+   "slug": "newton-ma",
+   "name": "Newton",
+   "miles": 5.2
+  },
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 5.7
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 6.2
+  },
+  {
+   "slug": "needham-ma",
+   "name": "Needham",
+   "miles": 6.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Maplewood at Weston",
+    "type": "independent living, assisted living and memory care"
+   },
+   {
+    "name": "Campion Health Center",
+    "type": "licensed nursing center"
+   },
+   {
+    "name": "Dillaway Family Dentistry PC",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Weston Dental Group",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Maplewood Senior Living"
+  ],
+  "dominantFacilityType": "senior living communities",
+  "medicalCorridors": [],
+  "note": "No urgent care, dialysis or health-system outpatient site confirmed in Weston.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Weston Board of Health",
+  "boardOfHealthUrl": "https://www.westonma.gov/400/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 182,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 3969,
+   "typicalYearBuilt": 1964,
+   "pctBuiltBefore1940": 23,
+   "pctBuiltBefore1960": 45,
+   "pctBuiltBefore1980": 65,
+   "pctOwnerOccupied": 88,
+   "pctSingleFamily": 88,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 23,
+    "1940s": 6,
+    "1950s": 16,
+    "1960s": 12,
+    "1970s": 8,
+    "1980s": 8,
+    "1990s": 9,
+    "2000s": 11,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3510,
+   "attached": 70,
+   "two": 69,
+   "threeFour": 31,
+   "fivePlus": 289,
+   "mobile": 0,
+   "total": 3969
+  },
+  "heating": {
+   "occupiedHomes": 3776,
+   "homes": {
+    "gas": 2570,
+    "bottled": 47,
+    "electric": 394,
+    "oil": 741,
+    "other": 15,
+    "none": 9
+   },
+   "pct": {
+    "gas": 68,
+    "bottled": 1,
+    "electric": 10,
+    "oil": 20
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1694400,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1411,
+   "datedBefore1800": 63,
+   "dated1800s": 286,
+   "dated1900to1949": 697,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     486
+    ],
+    [
+     "Contemporary",
+     134
+    ],
+    [
+     "Postwar Traditional",
+     79
+    ],
+    [
+     "Queen Anne",
+     69
+    ],
+    [
+     "Cape",
+     62
+    ],
+    [
+     "Ranch",
+     56
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Crescent Street Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Boston Post Road Historic District",
+    "Case's Corner Historic District",
+    "Charles River Reservation Parkways",
+    "Crescent Street Historic District",
+    "Glen Road Historic District",
+    "Kendal Green Historic District",
+    "Silver Hill Historic District",
+    "Wellington Farm Historic District",
+    "Weston Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    107,
+    152
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

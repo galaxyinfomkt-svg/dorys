@@ -1,0 +1,272 @@
+{
+ "slug": "cambridge-ma",
+ "name": "Cambridge",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "city",
+ "zipCodes": [
+  "02138",
+  "02139",
+  "02140",
+  "02141",
+  "02142",
+  "02238",
+  "02239"
+ ],
+ "population2020": 118403,
+ "landSqMi": 6.4,
+ "waterSqMi": 0.7,
+ "fromMarlborough": {
+  "miles": 22.2,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 1.3
+  },
+  {
+   "slug": "watertown-ma",
+   "name": "Watertown",
+   "miles": 3.1
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 3.3
+  },
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 3.4
+  },
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 3.7
+  },
+  {
+   "slug": "brookline-ma",
+   "name": "Brookline",
+   "miles": 3.8
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 4.8
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 5.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Mount Auburn Hospital",
+    "type": "community teaching hospital"
+   },
+   {
+    "name": "CHA Cambridge Hospital",
+    "type": "acute care teaching hospital"
+   },
+   {
+    "name": "Spaulding Hospital for Continuing Medical Care Cambridge",
+    "type": "long-term acute care and rehabilitation hospital"
+   },
+   {
+    "name": "Cambridge Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Cambridge Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Cambridge",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Central Square",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Sancta Maria Nursing Facility",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Cambridge Rehabilitation & Nursing Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Cadbury Commons",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health",
+   "Cambridge Health Alliance",
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "teaching hospitals and academically affiliated outpatient clinics",
+  "medicalCorridors": [],
+  "note": "Kendall Square is a real district name but denotes a biotech and life-sciences R&D cluster, not clinical medical offices — using it as a medical corridor would misrepresent it.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Cambridge Public Health Department",
+  "boardOfHealthUrl": "https://www.cambridgema.gov/citydirectory"
+ },
+ "measured": {
+  "elevationFt": 22,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 54840,
+   "typicalYearBuilt": 1950,
+   "pctBuiltBefore1940": 47,
+   "pctBuiltBefore1960": 54,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 33,
+   "pctSingleFamily": 10,
+   "pctIn2to4FamilyBuildings": 29,
+   "pctByDecade": {
+    "pre1940": 47,
+    "1940s": 3,
+    "1950s": 4,
+    "1960s": 5,
+    "1970s": 9,
+    "1980s": 7,
+    "1990s": 5,
+    "2000s": 8,
+    "2010s": 10,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5416,
+   "attached": 3549,
+   "two": 6590,
+   "threeFour": 9347,
+   "fivePlus": 29910,
+   "mobile": 28,
+   "total": 54840
+  },
+  "heating": {
+   "occupiedHomes": 49444,
+   "homes": {
+    "gas": 31452,
+    "bottled": 1110,
+    "electric": 13765,
+    "oil": 1786,
+    "coal": 10,
+    "solar": 126,
+    "other": 289,
+    "none": 906
+   },
+   "pct": {
+    "gas": 64,
+    "bottled": 2,
+    "electric": 28,
+    "oil": 4,
+    "other": 1,
+    "none": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1092100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2010-07-01",
+   "specialized": "2023-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1325,
+   "datedBefore1800": 37,
+   "dated1800s": 677,
+   "dated1900to1949": 385,
+   "oldestDatedYear": 1630,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     257
+    ],
+    [
+     "Greek Revival",
+     152
+    ],
+    [
+     "Queen Anne",
+     123
+    ],
+    [
+     "Second Empire",
+     122
+    ],
+    [
+     "Italianate",
+     99
+    ],
+    [
+     "Row House",
+     56
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Berkeley Street Historic District",
+    "Cambridge Common Historic District",
+    "Christ Church",
+    "Elmwood (James Russell Lowell House)",
+    "Follen Street Historic District",
+    "Fort Washington Historic District",
+    "Harvard Yard Historic District",
+    "Longfellow House - Washington's Headquarters National Historic Site",
+    "Old Cambridge Historic District",
+    "Old Harvard Yard"
+   ],
+   "nationalRegisterDistricts": [
+    "Alewife Brook Parkway",
+    "Ash Street Historic District",
+    "Avon Hill Historic District",
+    "Bennink - Douglas Cottages",
+    "Berkeley Street Historic District",
+    "Bigelow Street Historic District",
+    "Blake and Knowles Steam Pump Company",
+    "Cambridge Common Historic District",
+    "Central Square Historic District",
+    "Charles River Basin Historic District",
+    "Christ Church",
+    "City Hall Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 109,
+   "frostNightsRange": [
+    84,
+    126
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,213 @@
+{
+ "slug": "bellingham-ma",
+ "name": "Bellingham",
+ "county": "Norfolk County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "02019"
+ ],
+ "population2020": 16945,
+ "landSqMi": 18.3,
+ "waterSqMi": 0.5,
+ "fromMarlborough": {
+  "miles": 19.0,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 3.3
+  },
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 3.8
+  },
+  {
+   "slug": "blackstone-ma",
+   "name": "Blackstone",
+   "miles": 3.9
+  },
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 4.3
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 5.9
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 6.2
+  },
+  {
+   "slug": "wrentham-ma",
+   "name": "Wrentham",
+   "miles": 6.3
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 7.9
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Bellingham Medical Associates",
+    "type": "primary care and internal medicine practice"
+   },
+   {
+    "name": "Bellingham Dental Arts",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bellingham Family Dental",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health (Milford Regional Medical Center)"
+  ],
+  "dominantFacilityType": "primary care physician offices",
+  "medicalCorridors": [],
+  "note": "No hospital, surgery centre or dialysis centre confirmed in Bellingham.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Bellingham Board of Health",
+  "boardOfHealthUrl": "https://www.bellinghamma.org/416/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 300,
+  "milesFromCoast": 31,
+  "housing": {
+   "homes": 6691,
+   "typicalYearBuilt": 1973,
+   "pctBuiltBefore1940": 12,
+   "pctBuiltBefore1960": 25,
+   "pctBuiltBefore1980": 62,
+   "pctOwnerOccupied": 79,
+   "pctSingleFamily": 74,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 12,
+    "1940s": 3,
+    "1950s": 11,
+    "1960s": 20,
+    "1970s": 17,
+    "1980s": 12,
+    "1990s": 8,
+    "2000s": 8,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4946,
+   "attached": 557,
+   "two": 296,
+   "threeFour": 204,
+   "fivePlus": 635,
+   "mobile": 53,
+   "total": 6691
+  },
+  "heating": {
+   "occupiedHomes": 6346,
+   "homes": {
+    "gas": 2347,
+    "bottled": 289,
+    "electric": 846,
+    "oil": 2713,
+    "wood": 45,
+    "solar": 33,
+    "other": 58,
+    "none": 15
+   },
+   "pct": {
+    "gas": 37,
+    "bottled": 5,
+    "electric": 13,
+    "oil": 43,
+    "wood": 1,
+    "solar": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 450700,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric), National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA), Liberty Utilities",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2020-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 124,
+   "datedBefore1800": 15,
+   "dated1800s": 73,
+   "dated1900to1949": 30,
+   "oldestDatedYear": 1702,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     23
+    ],
+    [
+     "Greek Revival",
+     17
+    ],
+    [
+     "Federal",
+     11
+    ],
+    [
+     "Queen Anne",
+     7
+    ],
+    [
+     "Italianate",
+     5
+    ],
+    [
+     "Victorian Eclectic",
+     3
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 133,
+   "frostNightsRange": [
+    117,
+    153
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,210 @@
+{
+ "slug": "sherborn-ma",
+ "name": "Sherborn",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01770"
+ ],
+ "population2020": 4401,
+ "landSqMi": 15.8,
+ "waterSqMi": 0.4,
+ "fromMarlborough": {
+  "miles": 12.1,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 3.9
+  },
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 4.1
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 4.2
+  },
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 4.8
+  },
+  {
+   "slug": "holliston-ma",
+   "name": "Holliston",
+   "miles": 4.8
+  },
+  {
+   "slug": "ashland-ma",
+   "name": "Ashland",
+   "miles": 5.4
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 6.0
+  },
+  {
+   "slug": "framingham-ma",
+   "name": "Framingham",
+   "miles": 6.2
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Sherborn Family Dental, PC",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Back to You Physical Therapy and Sports Medicine",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "Mill Pond Rest Home is listed by several directories at a Sherborn address; it is actually in ASHLAND. The Sherborn address belongs to a home-care agency, not a residential facility.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Sherborn Board of Health",
+  "boardOfHealthUrl": "https://www.sherbornma.org/board-health"
+ },
+ "measured": {
+  "elevationFt": 204,
+  "milesFromCoast": 22,
+  "housing": {
+   "homes": 1588,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 73,
+   "pctOwnerOccupied": 89,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 1,
+    "1950s": 14,
+    "1960s": 18,
+    "1970s": 20,
+    "1980s": 9,
+    "1990s": 10,
+    "2000s": 3,
+    "2010s": 3,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1417,
+   "attached": 73,
+   "two": 10,
+   "threeFour": 46,
+   "fivePlus": 42,
+   "mobile": 0,
+   "total": 1588
+  },
+  "heating": {
+   "occupiedHomes": 1532,
+   "homes": {
+    "gas": 393,
+    "bottled": 60,
+    "electric": 131,
+    "oil": 910,
+    "wood": 28,
+    "other": 10
+   },
+   "pct": {
+    "gas": 26,
+    "bottled": 4,
+    "electric": 9,
+    "oil": 59,
+    "wood": 2,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1026800,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 389,
+   "datedBefore1800": 59,
+   "dated1800s": 140,
+   "dated1900to1949": 123,
+   "oldestDatedYear": 1655,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     51
+    ],
+    [
+     "Colonial Revival",
+     38
+    ],
+    [
+     "Federal",
+     35
+    ],
+    [
+     "Victorian Eclectic",
+     26
+    ],
+    [
+     "Postwar Traditional",
+     23
+    ],
+    [
+     "Georgian",
+     20
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Sherborn Center Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Edward's Plain - Dowse's Corner Historic District",
+    "Sherborn Center Historic District",
+    "Sudbury Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 134,
+   "frostNightsRange": [
+    114,
+    155
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

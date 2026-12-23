@@ -1,0 +1,220 @@
+{
+ "slug": "spencer-ma",
+ "name": "Spencer",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01562"
+ ],
+ "population2020": 11992,
+ "landSqMi": 32.8,
+ "waterSqMi": 1.2,
+ "fromMarlborough": {
+  "miles": 23.5,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 4.1
+  },
+  {
+   "slug": "paxton-ma",
+   "name": "Paxton",
+   "miles": 5.2
+  },
+  {
+   "slug": "charlton-ma",
+   "name": "Charlton",
+   "miles": 7.9
+  },
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 8.2
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 9.5
+  },
+  {
+   "slug": "rutland-ma",
+   "name": "Rutland",
+   "miles": 9.8
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 10.0
+  },
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 10.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Lincoln Hill Manor Rest Home",
+    "type": "rest home for ambulatory residents"
+   },
+   {
+    "name": "UMass Memorial Medical Group — Spencer Internal Medicine",
+    "type": "primary care office"
+   },
+   {
+    "name": "A. Shanahan, D.M.D. PC",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Spencer Family Dental",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "rest home and a UMass Memorial outpatient cluster",
+  "medicalCorridors": [],
+  "note": "UMass Memorial runs cardiology, gynecology and internal medicine offices on West Main Street.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Spencer Board of Health",
+  "boardOfHealthUrl": "https://www.spencerma.gov/board-health"
+ },
+ "measured": {
+  "elevationFt": 864,
+  "milesFromCoast": 53,
+  "housing": {
+   "homes": 5695,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 29,
+   "pctBuiltBefore1960": 42,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 63,
+   "pctSingleFamily": 59,
+   "pctIn2to4FamilyBuildings": 25,
+   "pctByDecade": {
+    "pre1940": 29,
+    "1940s": 3,
+    "1950s": 10,
+    "1960s": 10,
+    "1970s": 17,
+    "1980s": 11,
+    "1990s": 8,
+    "2000s": 7,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3345,
+   "attached": 111,
+   "two": 792,
+   "threeFour": 640,
+   "fivePlus": 798,
+   "mobile": 0,
+   "total": 5695
+  },
+  "heating": {
+   "occupiedHomes": 5201,
+   "homes": {
+    "gas": 976,
+    "bottled": 355,
+    "electric": 1486,
+    "oil": 2110,
+    "wood": 113,
+    "solar": 12,
+    "other": 42,
+    "none": 107
+   },
+   "pct": {
+    "gas": 19,
+    "bottled": 7,
+    "electric": 29,
+    "oil": 41,
+    "wood": 2,
+    "other": 1,
+    "none": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 382000,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2019-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 386,
+   "datedBefore1800": 20,
+   "dated1800s": 291,
+   "dated1900to1949": 42,
+   "oldestDatedYear": 1742,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     78
+    ],
+    [
+     "Greek Revival",
+     67
+    ],
+    [
+     "Victorian Eclectic",
+     52
+    ],
+    [
+     "Queen Anne",
+     37
+    ],
+    [
+     "Second Empire",
+     17
+    ],
+    [
+     "Colonial Revival",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "East Main Street - Cherry Street Historic District",
+    "Spencer Town Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 141,
+   "frostNightsRange": [
+    119,
+    160
+   ],
+   "daysNeverAboveFreezing": 38,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,218 @@
+{
+ "slug": "ayer-ma",
+ "name": "Ayer",
+ "county": "Middlesex County",
+ "region": "Nashoba Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01432"
+ ],
+ "population2020": 8479,
+ "landSqMi": 8.9,
+ "waterSqMi": 0.6,
+ "fromMarlborough": {
+  "miles": 15.3,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 3.2
+  },
+  {
+   "slug": "shirley-ma",
+   "name": "Shirley",
+   "miles": 3.4
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 4.4
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 4.8
+  },
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 6.2
+  },
+  {
+   "slug": "westford-ma",
+   "name": "Westford",
+   "miles": 7.0
+  },
+  {
+   "slug": "lunenburg-ma",
+   "name": "Lunenburg",
+   "miles": 7.5
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 7.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Nashoba Park Assisted Living",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "Central Mass Nephrology — Ayer",
+    "type": "nephrology clinic"
+   },
+   {
+    "name": "Kevin M. Brown, DMD & Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Ayer Valley Rehab and Nursing",
+    "type": "skilled nursing and rehabilitation center"
+   }
+  ],
+  "healthSystems": [
+   "Volunteers of America Massachusetts"
+  ],
+  "dominantFacilityType": "assisted living and a surviving medical office building",
+  "medicalCorridors": [],
+  "note": "CRITICAL: Nashoba Valley Medical Center closed permanently on 31 August 2024 in the Steward Health Care collapse, and must never appear as operating. There is no replacement hospital or emergency department in Ayer; UMass Memorial is building a satellite emergency facility in GROTON, not Ayer, opening in 2027. The Groton Road medical office building survived the closure and is the only remaining clinical cluster.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Ayer Board of Health",
+  "boardOfHealthUrl": "https://www.ayer.ma.us/440/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 236,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 3891,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 69,
+   "pctSingleFamily": 51,
+   "pctIn2to4FamilyBuildings": 20,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 7,
+    "1950s": 8,
+    "1960s": 7,
+    "1970s": 12,
+    "1980s": 11,
+    "1990s": 12,
+    "2000s": 11,
+    "2010s": 11,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1990,
+   "attached": 405,
+   "two": 368,
+   "threeFour": 409,
+   "fivePlus": 675,
+   "mobile": 44,
+   "total": 3891
+  },
+  "heating": {
+   "occupiedHomes": 3654,
+   "homes": {
+    "gas": 2120,
+    "bottled": 162,
+    "electric": 675,
+    "oil": 643,
+    "wood": 9,
+    "other": 45
+   },
+   "pct": {
+    "gas": 58,
+    "bottled": 4,
+    "electric": 18,
+    "oil": 18,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 463800,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 345,
+   "datedBefore1800": 8,
+   "dated1800s": 114,
+   "dated1900to1949": 184,
+   "oldestDatedYear": 1729,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     62
+    ],
+    [
+     "Victorian Eclectic",
+     27
+    ],
+    [
+     "Italianate",
+     19
+    ],
+    [
+     "Greek Revival",
+     16
+    ],
+    [
+     "Craftsman",
+     13
+    ],
+    [
+     "Queen Anne",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fort Devens Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Ayer Main Street Historic District",
+    "Fort Devens Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    158
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,222 @@
+{
+ "slug": "lancaster-ma",
+ "name": "Lancaster",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01523"
+ ],
+ "population2020": 8441,
+ "landSqMi": 27.5,
+ "waterSqMi": 0.5,
+ "fromMarlborough": {
+  "miles": 11.4,
+  "direction": "northwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 4.7
+  },
+  {
+   "slug": "bolton-ma",
+   "name": "Bolton",
+   "miles": 4.8
+  },
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 5.0
+  },
+  {
+   "slug": "leominster-ma",
+   "name": "Leominster",
+   "miles": 5.5
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 5.7
+  },
+  {
+   "slug": "shirley-ma",
+   "name": "Shirley",
+   "miles": 6.5
+  },
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 7.1
+  },
+  {
+   "slug": "lunenburg-ma",
+   "name": "Lunenburg",
+   "miles": 7.2
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Davis Manor",
+    "type": "residential care home with dementia care"
+   },
+   {
+    "name": "River Terrace Rehabilitation & Healthcare Center",
+    "type": "skilled nursing facility"
+   },
+   {
+    "name": "Lancaster Dental (Cosmetic & Family Dental)",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Dr. Heffernan & Dr. Bruneau Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Central Mass Physical Therapy & Wellness - Lancaster",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "residential care and skilled nursing",
+  "medicalCorridors": [],
+  "note": "'Regional Dialysis Center of Lancaster' results refer to Lancaster, TEXAS — not Lancaster, Massachusetts.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Lancaster Board of Health",
+  "boardOfHealthUrl": "https://www.ci.lancaster.ma.us/346/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 300,
+  "milesFromCoast": 37,
+  "housing": {
+   "homes": 3025,
+   "typicalYearBuilt": 1971,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 55,
+   "pctOwnerOccupied": 85,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 9,
+    "1950s": 7,
+    "1960s": 14,
+    "1970s": 5,
+    "1980s": 8,
+    "1990s": 10,
+    "2000s": 19,
+    "2010s": 7,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2478,
+   "attached": 245,
+   "two": 81,
+   "threeFour": 138,
+   "fivePlus": 83,
+   "mobile": 0,
+   "total": 3025
+  },
+  "heating": {
+   "occupiedHomes": 2960,
+   "homes": {
+    "gas": 375,
+    "bottled": 471,
+    "electric": 275,
+    "oil": 1737,
+    "wood": 39,
+    "other": 63
+   },
+   "pct": {
+    "gas": 13,
+    "bottled": 16,
+    "electric": 9,
+    "oil": 59,
+    "wood": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 519100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 516,
+   "datedBefore1800": 105,
+   "dated1800s": 295,
+   "dated1900to1949": 77,
+   "oldestDatedYear": 1653,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     46
+    ],
+    [
+     "Colonial Revival",
+     38
+    ],
+    [
+     "Greek Revival",
+     37
+    ],
+    [
+     "Victorian Eclectic",
+     25
+    ],
+    [
+     "Colonial",
+     13
+    ],
+    [
+     "Italianate",
+     9
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Center Village Historic District",
+    "Eastwood Cemetery",
+    "Lancaster Industrial School for Girls",
+    "North Village Historic District",
+    "Shirley Shaker Village"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    114,
+    159
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

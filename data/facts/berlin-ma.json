@@ -1,0 +1,199 @@
+{
+ "slug": "berlin-ma",
+ "name": "Berlin",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01503"
+ ],
+ "population2020": 3158,
+ "landSqMi": 13.0,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 5.0,
+  "direction": "northwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 3.4
+  },
+  {
+   "slug": "bolton-ma",
+   "name": "Bolton",
+   "miles": 4.1
+  },
+  {
+   "slug": "northborough-ma",
+   "name": "Northborough",
+   "miles": 4.3
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 4.5
+  },
+  {
+   "slug": "boylston-ma",
+   "name": "Boylston",
+   "miles": 4.7
+  },
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 5.1
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 6.9
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 7.1
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "No assisted living or memory care in Berlin. The Emerson urgent care at Highland Common East is branded Hudson; Highland Commons straddles the Berlin/Hudson line.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Berlin Board of Health",
+  "boardOfHealthUrl": "https://www.townofberlin.com/board-health"
+ },
+ "measured": {
+  "elevationFt": 322,
+  "milesFromCoast": 35,
+  "housing": {
+   "homes": 1495,
+   "typicalYearBuilt": 1992,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 43,
+   "pctOwnerOccupied": 77,
+   "pctSingleFamily": 53,
+   "pctIn2to4FamilyBuildings": 13,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 3,
+    "1970s": 8,
+    "1980s": 5,
+    "1990s": 10,
+    "2000s": 19,
+    "2010s": 17,
+    "2020s": 6
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 787,
+   "attached": 300,
+   "two": 163,
+   "threeFour": 25,
+   "fivePlus": 215,
+   "mobile": 5,
+   "total": 1495
+  },
+  "heating": {
+   "occupiedHomes": 1447,
+   "homes": {
+    "gas": 402,
+    "bottled": 103,
+    "electric": 188,
+    "oil": 674,
+    "wood": 36,
+    "solar": 17,
+    "other": 27
+   },
+   "pct": {
+    "gas": 28,
+    "bottled": 7,
+    "electric": 13,
+    "oil": 47,
+    "wood": 2,
+    "solar": 1,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 616600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 110,
+   "datedBefore1800": 21,
+   "dated1800s": 83,
+   "dated1900to1949": 4,
+   "oldestDatedYear": 1740,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Federal",
+     40
+    ],
+    [
+     "Italianate",
+     10
+    ],
+    [
+     "Victorian Eclectic",
+     10
+    ],
+    [
+     "Colonial",
+     10
+    ],
+    [
+     "Altered beyond recognition",
+     1
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Wachusett Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    113,
+    157
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

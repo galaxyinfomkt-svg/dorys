@@ -1,0 +1,250 @@
+{
+ "slug": "framingham-ma",
+ "name": "Framingham",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "city",
+ "zipCodes": [
+  "01701",
+  "01702",
+  "01703",
+  "01704",
+  "01705"
+ ],
+ "population2020": 72362,
+ "landSqMi": 25.0,
+ "waterSqMi": 1.5,
+ "fromMarlborough": {
+  "miles": 6.5,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "ashland-ma",
+   "name": "Ashland",
+   "miles": 4.0
+  },
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 4.7
+  },
+  {
+   "slug": "southborough-ma",
+   "name": "Southborough",
+   "miles": 4.7
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 5.3
+  },
+  {
+   "slug": "wayland-ma",
+   "name": "Wayland",
+   "miles": 5.3
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 6.2
+  },
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 6.4
+  },
+  {
+   "slug": "weston-ma",
+   "name": "Weston",
+   "miles": 7.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Framingham Union Hospital (MetroWest Medical Center)",
+    "type": "acute care community hospital"
+   },
+   {
+    "name": "Framingham Family Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "JNL Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Framingham",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Spaulding Outpatient Center Framingham",
+    "type": "rehabilitation clinic"
+   },
+   {
+    "name": "Casa de Ramana Rehabilitation and Nursing Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "St. Patrick's Manor",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "The Branches of Framingham",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "Tenet Healthcare"
+  ],
+  "dominantFacilityType": "community hospital plus a dense band of outpatient medical offices",
+  "medicalCorridors": [],
+  "note": "Leonard Morse Hospital, the other MetroWest campus, is in NATICK — do not attribute it to Framingham. SERVICE REDUCTION 2025: Tenet moved to close the Level IIB special care nursery; verify current maternity status before publishing anything about obstetrics. Route 9 genuinely concentrates medical offices but 'Route 9 medical corridor' is not an established proper name — say 'the medical offices along Route 9'.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Framingham Public Health",
+  "boardOfHealthUrl": "https://www.framinghamma.gov/290/Public-Health"
+ },
+ "measured": {
+  "elevationFt": 163,
+  "milesFromCoast": 24,
+  "housing": {
+   "homes": 27918,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 17,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 73,
+   "pctOwnerOccupied": 55,
+   "pctSingleFamily": 52,
+   "pctIn2to4FamilyBuildings": 11,
+   "pctByDecade": {
+    "pre1940": 17,
+    "1940s": 3,
+    "1950s": 19,
+    "1960s": 18,
+    "1970s": 15,
+    "1980s": 9,
+    "1990s": 8,
+    "2000s": 2,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 14534,
+   "attached": 1369,
+   "two": 1154,
+   "threeFour": 2016,
+   "fivePlus": 8845,
+   "mobile": 0,
+   "total": 27918
+  },
+  "heating": {
+   "occupiedHomes": 26803,
+   "homes": {
+    "gas": 12270,
+    "bottled": 581,
+    "electric": 7677,
+    "oil": 5678,
+    "coal": 33,
+    "wood": 162,
+    "solar": 75,
+    "other": 273,
+    "none": 54
+   },
+   "pct": {
+    "gas": 46,
+    "bottled": 2,
+    "electric": 29,
+    "oil": 21,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 627300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2014-01-01",
+   "specialized": "2026-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 953,
+   "datedBefore1800": 56,
+   "dated1800s": 457,
+   "dated1900to1949": 271,
+   "oldestDatedYear": 1662,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     121
+    ],
+    [
+     "Italianate",
+     80
+    ],
+    [
+     "Greek Revival",
+     78
+    ],
+    [
+     "Queen Anne",
+     69
+    ],
+    [
+     "Federal",
+     57
+    ],
+    [
+     "Classical Revival",
+     41
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Brewer, Col. David House",
+    "Framingham Centre Common Historic District",
+    "H. H. Richardson Depot Historic District",
+    "Maynard, Jonathan Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Concord Square Historic District",
+    "Framingham Centre Common Historic District",
+    "Irving Square Historic District",
+    "Saxonville Historic District",
+    "Sudbury Aqueduct Linear District",
+    "Sudbury Dam Historic District",
+    "Weston Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    117,
+    157
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

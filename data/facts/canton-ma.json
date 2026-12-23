@@ -1,0 +1,234 @@
+{
+ "slug": "canton-ma",
+ "name": "Canton",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "02021"
+ ],
+ "population2020": 24370,
+ "landSqMi": 18.7,
+ "waterSqMi": 0.8,
+ "fromMarlborough": {
+  "miles": 24.8,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 3.7
+  },
+  {
+   "slug": "randolph-ma",
+   "name": "Randolph",
+   "miles": 3.8
+  },
+  {
+   "slug": "stoughton-ma",
+   "name": "Stoughton",
+   "miles": 4.1
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 5.1
+  },
+  {
+   "slug": "sharon-ma",
+   "name": "Sharon",
+   "miles": 5.6
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 5.6
+  },
+  {
+   "slug": "braintree-ma",
+   "name": "Braintree",
+   "miles": 6.6
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 7.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Beth Israel Lahey Health Primary Care — Canton",
+    "type": "primary care office"
+   },
+   {
+    "name": "Dream Smile Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Canton Dental Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Canton",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Marathon Physical Therapy - Canton",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Hellenic Nursing and Rehabilitation Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Brightview Canton",
+    "type": "senior living community with assisted living"
+   },
+   {
+    "name": "Cornerstone at Canton",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health"
+  ],
+  "dominantFacilityType": "primary care offices",
+  "medicalCorridors": [],
+  "note": "Pappas Rehabilitation Hospital for Children is in Canton but was slated for closure in the FY26 state budget; the closure is paused pending a legislative commission reporting by December 2026. Deliberately excluded from the facility list because its status is publicly contested.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Canton Board of Health",
+  "boardOfHealthUrl": "https://www.town.canton.ma.us/139/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 115,
+  "milesFromCoast": 13,
+  "housing": {
+   "homes": 9866,
+   "typicalYearBuilt": 1980,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 50,
+   "pctOwnerOccupied": 74,
+   "pctSingleFamily": 56,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 4,
+    "1950s": 12,
+    "1960s": 12,
+    "1970s": 12,
+    "1980s": 12,
+    "1990s": 13,
+    "2000s": 13,
+    "2010s": 11,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5516,
+   "attached": 651,
+   "two": 401,
+   "threeFour": 178,
+   "fivePlus": 3110,
+   "mobile": 0,
+   "total": 9866
+  },
+  "heating": {
+   "occupiedHomes": 9630,
+   "homes": {
+    "gas": 5754,
+    "bottled": 239,
+    "electric": 1859,
+    "oil": 1574,
+    "wood": 18,
+    "other": 61,
+    "none": 125
+   },
+   "pct": {
+    "gas": 60,
+    "bottled": 2,
+    "electric": 19,
+    "oil": 16,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 710600,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": "2027-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 421,
+   "datedBefore1800": 20,
+   "dated1800s": 284,
+   "dated1900to1949": 94,
+   "oldestDatedYear": 1700,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     59
+    ],
+    [
+     "Colonial Revival",
+     45
+    ],
+    [
+     "Federal",
+     35
+    ],
+    [
+     "Greek Revival",
+     33
+    ],
+    [
+     "Queen Anne",
+     26
+    ],
+    [
+     "Victorian Eclectic",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blue Hills Reservation Parkways",
+    "Canton Corner Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 123,
+   "frostNightsRange": [
+    102,
+    141
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

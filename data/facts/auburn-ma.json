@@ -1,0 +1,239 @@
+{
+ "slug": "auburn-ma",
+ "name": "Auburn",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01501"
+ ],
+ "population2020": 16889,
+ "landSqMi": 15.5,
+ "waterSqMi": 0.9,
+ "fromMarlborough": {
+  "miles": 18.1,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 3.5
+  },
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 4.4
+  },
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 5.0
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 5.3
+  },
+  {
+   "slug": "sutton-ma",
+   "name": "Sutton",
+   "miles": 6.7
+  },
+  {
+   "slug": "charlton-ma",
+   "name": "Charlton",
+   "miles": 7.7
+  },
+  {
+   "slug": "spencer-ma",
+   "name": "Spencer",
+   "miles": 8.2
+  },
+  {
+   "slug": "grafton-ma",
+   "name": "Grafton",
+   "miles": 8.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "The Endoscopy Center",
+    "type": "ambulatory endoscopy and surgery center"
+   },
+   {
+    "name": "Reliant Medical Group Auburn",
+    "type": "large multi-specialty medical office building"
+   },
+   {
+    "name": "ReadyMED — Auburn",
+    "type": "urgent care center"
+   },
+   {
+    "name": "Auburn Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Balian Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Select Physical Therapy - Auburn",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Physical Therapy Innovations - Auburn",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Life Care Center of Auburn",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Brookdale Eddy Pond",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [
+   "Optum (Reliant Medical Group)",
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "multi-specialty medical office buildings and an ambulatory endoscopy center",
+  "medicalCorridors": [],
+  "note": "No hospital in Auburn. One Reliant site on Millbury Street is listed as closed and is not referenced.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Auburn Board of Health (Public Health Division)",
+  "boardOfHealthUrl": "https://www.auburnma.gov/174/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 610,
+  "milesFromCoast": 46,
+  "housing": {
+   "homes": 7029,
+   "typicalYearBuilt": 1963,
+   "pctBuiltBefore1940": 20,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 70,
+   "pctOwnerOccupied": 80,
+   "pctSingleFamily": 73,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 20,
+    "1940s": 6,
+    "1950s": 21,
+    "1960s": 9,
+    "1970s": 14,
+    "1980s": 12,
+    "1990s": 9,
+    "2000s": 5,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5149,
+   "attached": 300,
+   "two": 238,
+   "threeFour": 409,
+   "fivePlus": 622,
+   "mobile": 311,
+   "total": 7029
+  },
+  "heating": {
+   "occupiedHomes": 6829,
+   "homes": {
+    "gas": 1124,
+    "bottled": 416,
+    "electric": 1160,
+    "oil": 3805,
+    "coal": 27,
+    "wood": 62,
+    "solar": 14,
+    "other": 148,
+    "none": 73
+   },
+   "pct": {
+    "gas": 16,
+    "bottled": 6,
+    "electric": 17,
+    "oil": 56,
+    "wood": 1,
+    "other": 2,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 400000,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2013-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 207,
+   "datedBefore1800": 25,
+   "dated1800s": 156,
+   "dated1900to1949": 13,
+   "oldestDatedYear": 1729,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     40
+    ],
+    [
+     "Greek Revival",
+     19
+    ],
+    [
+     "Federal",
+     17
+    ],
+    [
+     "Altered beyond recognition",
+     9
+    ],
+    [
+     "Queen Anne",
+     8
+    ],
+    [
+     "Colonial Revival",
+     7
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 140,
+   "frostNightsRange": [
+    114,
+    164
+   ],
+   "daysNeverAboveFreezing": 33,
+   "nightsAtOrBelowZeroF": 6,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

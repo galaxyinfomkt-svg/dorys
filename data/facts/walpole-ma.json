@@ -1,0 +1,208 @@
+{
+ "slug": "walpole-ma",
+ "name": "Walpole",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "town",
+ "zipCodes": [
+  "02081"
+ ],
+ "population2020": 26383,
+ "landSqMi": 20.4,
+ "waterSqMi": 0.6,
+ "fromMarlborough": {
+  "miles": 20.5,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 3.7
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 4.2
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 4.3
+  },
+  {
+   "slug": "sharon-ma",
+   "name": "Sharon",
+   "miles": 4.5
+  },
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 5.8
+  },
+  {
+   "slug": "foxborough-ma",
+   "name": "Foxborough",
+   "miles": 5.9
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 6.3
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 7.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Mass General Brigham — Walpole, Family Medicine",
+    "type": "primary care office"
+   },
+   {
+    "name": "Dental Associates of Walpole",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Kevin Mischley, DMD",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "primary care and independent private practices",
+  "medicalCorridors": [],
+  "note": "Genuinely low. Walpole's hospital access worsened when Norwood Hospital, its closest, shut in 2020 and has not reopened.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Walpole Board of Health",
+  "boardOfHealthUrl": "https://walpole-ma.gov/517/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 148,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 9801,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 31,
+   "pctBuiltBefore1980": 53,
+   "pctOwnerOccupied": 84,
+   "pctSingleFamily": 72,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 4,
+    "1950s": 13,
+    "1960s": 14,
+    "1970s": 8,
+    "1980s": 17,
+    "1990s": 14,
+    "2000s": 8,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7072,
+   "attached": 817,
+   "two": 271,
+   "threeFour": 282,
+   "fivePlus": 1304,
+   "mobile": 55,
+   "total": 9801
+  },
+  "heating": {
+   "occupiedHomes": 9372,
+   "homes": {
+    "gas": 5081,
+    "bottled": 279,
+    "electric": 1038,
+    "oil": 2932,
+    "other": 16,
+    "none": 26
+   },
+   "pct": {
+    "gas": 54,
+    "bottled": 3,
+    "electric": 11,
+    "oil": 31
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 687100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 389,
+   "datedBefore1800": 34,
+   "dated1800s": 139,
+   "dated1900to1949": 160,
+   "oldestDatedYear": 1685,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     74
+    ],
+    [
+     "Victorian Eclectic",
+     43
+    ],
+    [
+     "Federal",
+     24
+    ],
+    [
+     "Greek Revival",
+     24
+    ],
+    [
+     "Postwar Traditional",
+     18
+    ],
+    [
+     "Italianate",
+     17
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    109,
+    147
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,28 @@
+{
+ "allowed": {
+  "name": "Dory's Cleaning Services",
+  "founder": "Jeneva Thomas",
+  "founderTitle": "Founder & CEO",
+  "founderClinicalYears": 22,
+  "base": "Marlborough, MA",
+  "phone": "(978) 307-8107",
+  "hours": "Mon–Sat: 5:00 AM – 7:00 PM",
+  "citiesServed": 109,
+  "freeOnSiteAssessment": true,
+  "ownership": "Black-owned and women-owned business (never MBE/WBE)"
+ },
+ "forbidden": [
+  "prices or rates",
+  "guarantees",
+  "best / #1 / top-rated",
+  "star ratings or review counts",
+  "number of jobs/facilities/clients",
+  "licensed / certified / insured claims about the company",
+  "MBE / WBE / CIMS",
+  "naming any facility as a client",
+  "testimonials",
+  "GHL / GoHighLevel",
+  "response-time promises"
+ ],
+ "note": "Massachusetts does not license cleaning companies. Insurance figures stay out of the written text."
+}

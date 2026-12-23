@@ -1,0 +1,212 @@
+{
+ "slug": "leicester-ma",
+ "name": "Leicester",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01524"
+ ],
+ "population2020": 11087,
+ "landSqMi": 23.3,
+ "waterSqMi": 1.4,
+ "fromMarlborough": {
+  "miles": 19.8,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "spencer-ma",
+   "name": "Spencer",
+   "miles": 4.1
+  },
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 4.4
+  },
+  {
+   "slug": "paxton-ma",
+   "name": "Paxton",
+   "miles": 5.3
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 5.8
+  },
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 7.6
+  },
+  {
+   "slug": "charlton-ma",
+   "name": "Charlton",
+   "miles": 7.8
+  },
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 8.0
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 8.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Vibra Hospital of Western Massachusetts — Central Campus",
+    "type": "long-term acute care hospital"
+   },
+   {
+    "name": "Innovate Dental (Leicester)",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Bay State Physical Therapy - Leicester",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Vibra Healthcare"
+  ],
+  "dominantFacilityType": "long-term acute care hospital campus",
+  "medicalCorridors": [],
+  "note": "No assisted living, dialysis or urgent care. Lincoln Hill Manor Rest Home, which appears in Leicester searches, is actually in Spencer.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Leicester Health Department",
+  "boardOfHealthUrl": "https://www.leicesterma.org/221/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 980,
+  "milesFromCoast": 49,
+  "housing": {
+   "homes": 4296,
+   "typicalYearBuilt": 1965,
+   "pctBuiltBefore1940": 26,
+   "pctBuiltBefore1960": 47,
+   "pctBuiltBefore1980": 67,
+   "pctOwnerOccupied": 89,
+   "pctSingleFamily": 85,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 26,
+    "1940s": 4,
+    "1950s": 17,
+    "1960s": 6,
+    "1970s": 14,
+    "1980s": 9,
+    "1990s": 6,
+    "2000s": 12,
+    "2010s": 6,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3632,
+   "attached": 147,
+   "two": 133,
+   "threeFour": 143,
+   "fivePlus": 241,
+   "mobile": 0,
+   "total": 4296
+  },
+  "heating": {
+   "occupiedHomes": 4058,
+   "homes": {
+    "gas": 259,
+    "bottled": 390,
+    "electric": 703,
+    "oil": 2377,
+    "wood": 203,
+    "other": 126
+   },
+   "pct": {
+    "gas": 6,
+    "bottled": 10,
+    "electric": 17,
+    "oil": 59,
+    "wood": 5,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 413100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 285,
+   "datedBefore1800": 12,
+   "dated1800s": 162,
+   "dated1900to1949": 55,
+   "oldestDatedYear": 1719,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     83
+    ],
+    [
+     "Federal",
+     30
+    ],
+    [
+     "Colonial Revival",
+     23
+    ],
+    [
+     "Italianate",
+     16
+    ],
+    [
+     "Craftsman",
+     14
+    ],
+    [
+     "Queen Anne",
+     11
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Washburn Square - Leicester Common"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 124,
+   "frostNightsRange": [
+    100,
+    143
+   ],
+   "daysNeverAboveFreezing": 44,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

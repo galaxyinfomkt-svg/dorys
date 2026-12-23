@@ -1,0 +1,240 @@
+{
+ "slug": "peabody-ma",
+ "name": "Peabody",
+ "county": "Essex County",
+ "region": "North Shore",
+ "municipalType": "city",
+ "zipCodes": [
+  "01960",
+  "01961"
+ ],
+ "population2020": 54481,
+ "landSqMi": 16.2,
+ "waterSqMi": 0.6,
+ "fromMarlborough": {
+  "miles": 32.4,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "danvers-ma",
+   "name": "Danvers",
+   "miles": 2.9
+  },
+  {
+   "slug": "lynn-ma",
+   "name": "Lynn",
+   "miles": 4.1
+  },
+  {
+   "slug": "salem-ma",
+   "name": "Salem",
+   "miles": 4.4
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 5.1
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 5.2
+  },
+  {
+   "slug": "beverly-ma",
+   "name": "Beverly",
+   "miles": 6.6
+  },
+  {
+   "slug": "reading-ma",
+   "name": "Reading",
+   "miles": 6.9
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 7.1
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Lahey Medical Center, Peabody",
+    "type": "community hospital with 24/7 emergency department"
+   },
+   {
+    "name": "Sophia Gordon Cancer Center",
+    "type": "cancer center"
+   },
+   {
+    "name": "North Shore Physicians Group – Peabody",
+    "type": "multispecialty medical offices"
+   },
+   {
+    "name": "Salem Hospital Primary and Specialty Care – Peabody",
+    "type": "primary and specialty care offices"
+   },
+   {
+    "name": "Cross Street Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Navid Family Dental & Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Peabody",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Spaulding Outpatient Center Peabody",
+    "type": "rehabilitation clinic"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health",
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "community hospital with a 24/7 ED plus a large suburban medical office cluster",
+  "medicalCorridors": [
+   "Centennial Drive",
+   "Essex Center Drive"
+  ],
+  "note": "Lahey Medical Center, Peabody is the only hospital and only emergency room in Peabody. The city is genuinely two-system: BILH at Essex Center Drive, Mass General Brigham at Centennial Drive and Corporate Way.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Peabody Health Department",
+  "boardOfHealthUrl": "https://www.peabody-ma.gov/health.html"
+ },
+ "measured": {
+  "elevationFt": 26,
+  "milesFromCoast": 3,
+  "housing": {
+   "homes": 23081,
+   "typicalYearBuilt": 1966,
+   "pctBuiltBefore1940": 22,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 66,
+   "pctSingleFamily": 51,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 22,
+    "1940s": 4,
+    "1950s": 13,
+    "1960s": 18,
+    "1970s": 7,
+    "1980s": 12,
+    "1990s": 7,
+    "2000s": 13,
+    "2010s": 3,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 11700,
+   "attached": 1120,
+   "two": 2055,
+   "threeFour": 1135,
+   "fivePlus": 6526,
+   "mobile": 545,
+   "total": 23081
+  },
+  "heating": {
+   "occupiedHomes": 22390,
+   "homes": {
+    "gas": 11333,
+    "bottled": 732,
+    "electric": 4370,
+    "oil": 5377,
+    "wood": 114,
+    "other": 201,
+    "none": 263
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 3,
+    "electric": 20,
+    "oil": 24,
+    "wood": 1,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 596200,
+  "utilities": {
+   "electric": "Peabody Municipal Light Plant",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2024-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 334,
+   "datedBefore1800": 21,
+   "dated1800s": 238,
+   "dated1900to1949": 65,
+   "oldestDatedYear": 1644,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     67
+    ],
+    [
+     "Italianate",
+     50
+    ],
+    [
+     "Colonial Revival",
+     27
+    ],
+    [
+     "Federal",
+     23
+    ],
+    [
+     "Second Empire",
+     15
+    ],
+    [
+     "Colonial",
+     14
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Peabody Civic Center",
+    "Washington Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 110,
+   "frostNightsRange": [
+    81,
+    127
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

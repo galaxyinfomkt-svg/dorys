@@ -1,0 +1,217 @@
+{
+ "slug": "hopedale-ma",
+ "name": "Hopedale",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01747"
+ ],
+ "population2020": 6017,
+ "landSqMi": 5.2,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 15.4,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 2.1
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 2.5
+  },
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 4.3
+  },
+  {
+   "slug": "upton-ma",
+   "name": "Upton",
+   "miles": 5.2
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 5.7
+  },
+  {
+   "slug": "blackstone-ma",
+   "name": "Blackstone",
+   "miles": 5.7
+  },
+  {
+   "slug": "holliston-ma",
+   "name": "Holliston",
+   "miles": 6.4
+  },
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 6.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Atria Draper Place",
+    "type": "assisted living, memory care and independent living"
+   },
+   {
+    "name": "Hopedale Dental Center",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Park Place Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Hopedale Commons West (Hopedale Senior Living)",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "Atria Senior Living"
+  ],
+  "dominantFacilityType": "senior living",
+  "medicalCorridors": [],
+  "note": "Nothing else confirmed in Hopedale.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Hopedale Board of Health",
+  "boardOfHealthUrl": "https://www.hopedale-ma.gov/1220/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 288,
+  "milesFromCoast": 33,
+  "housing": {
+   "homes": 2336,
+   "typicalYearBuilt": 1959,
+   "pctBuiltBefore1940": 35,
+   "pctBuiltBefore1960": 51,
+   "pctBuiltBefore1980": 59,
+   "pctOwnerOccupied": 80,
+   "pctSingleFamily": 55,
+   "pctIn2to4FamilyBuildings": 8,
+   "pctByDecade": {
+    "pre1940": 35,
+    "1940s": 9,
+    "1950s": 6,
+    "1960s": 8,
+    "1970s": 1,
+    "1980s": 26,
+    "1990s": 5,
+    "2000s": 7,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1283,
+   "attached": 602,
+   "two": 154,
+   "threeFour": 33,
+   "fivePlus": 264,
+   "mobile": 0,
+   "total": 2336
+  },
+  "heating": {
+   "occupiedHomes": 2194,
+   "homes": {
+    "gas": 367,
+    "bottled": 32,
+    "electric": 338,
+    "oil": 1430,
+    "wood": 11,
+    "solar": 16
+   },
+   "pct": {
+    "gas": 17,
+    "bottled": 1,
+    "electric": 15,
+    "oil": 65,
+    "wood": 1,
+    "solar": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 466100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 630,
+   "datedBefore1800": 1,
+   "dated1800s": 225,
+   "dated1900to1949": 331,
+   "oldestDatedYear": 1791,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     187
+    ],
+    [
+     "English Revival",
+     63
+    ],
+    [
+     "Victorian Eclectic",
+     60
+    ],
+    [
+     "Bungalow",
+     59
+    ],
+    [
+     "Greek Revival",
+     32
+    ],
+    [
+     "Postwar Traditional",
+     28
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Bancroft Memorial Library",
+    "Hopedale Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    122,
+    158
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

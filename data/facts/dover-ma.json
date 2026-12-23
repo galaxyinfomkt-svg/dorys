@@ -1,0 +1,201 @@
+{
+ "slug": "dover-ma",
+ "name": "Dover",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02030"
+ ],
+ "population2020": 5923,
+ "landSqMi": 15.1,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 15.4,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 3.5
+  },
+  {
+   "slug": "needham-ma",
+   "name": "Needham",
+   "miles": 4.1
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 4.2
+  },
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 4.6
+  },
+  {
+   "slug": "wellesley-ma",
+   "name": "Wellesley",
+   "miles": 5.0
+  },
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 5.6
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 5.8
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 5.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Dover Dental - Mai Phan D.M.D.",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "All 'Dover' results are either surrounding towns or Dover, NEW HAMPSHIRE — Wentworth-Douglass and Dover Family Practice are in New Hampshire.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Dover Board of Health",
+  "boardOfHealthUrl": "https://www.doverma.gov/171/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 170,
+  "milesFromCoast": 18,
+  "housing": {
+   "homes": 1998,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 98,
+   "pctSingleFamily": 96,
+   "pctIn2to4FamilyBuildings": 1,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 3,
+    "1950s": 10,
+    "1960s": 27,
+    "1970s": 10,
+    "1980s": 13,
+    "1990s": 8,
+    "2000s": 6,
+    "2010s": 11,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1914,
+   "attached": 47,
+   "two": 0,
+   "threeFour": 10,
+   "fivePlus": 27,
+   "mobile": 0,
+   "total": 1998
+  },
+  "heating": {
+   "occupiedHomes": 1917,
+   "homes": {
+    "gas": 161,
+    "bottled": 181,
+    "electric": 141,
+    "oil": 1367,
+    "other": 67
+   },
+   "pct": {
+    "gas": 8,
+    "bottled": 9,
+    "electric": 7,
+    "oil": 71,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1340300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 160,
+   "datedBefore1800": 32,
+   "dated1800s": 55,
+   "dated1900to1949": 66,
+   "oldestDatedYear": 1685,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     33
+    ],
+    [
+     "Greek Revival",
+     17
+    ],
+    [
+     "Federal",
+     14
+    ],
+    [
+     "Colonial",
+     12
+    ],
+    [
+     "Victorian Eclectic",
+     8
+    ],
+    [
+     "Craftsman",
+     6
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Elm Bank",
+    "Medfield State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    111,
+    154
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,218 @@
+{
+ "slug": "paxton-ma",
+ "name": "Paxton",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01612"
+ ],
+ "population2020": 5004,
+ "landSqMi": 14.7,
+ "waterSqMi": 0.8,
+ "fromMarlborough": {
+  "miles": 20.0,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 5.0
+  },
+  {
+   "slug": "spencer-ma",
+   "name": "Spencer",
+   "miles": 5.2
+  },
+  {
+   "slug": "leicester-ma",
+   "name": "Leicester",
+   "miles": 5.3
+  },
+  {
+   "slug": "rutland-ma",
+   "name": "Rutland",
+   "miles": 5.5
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 7.4
+  },
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 8.9
+  },
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 9.2
+  },
+  {
+   "slug": "princeton-ma",
+   "name": "Princeton",
+   "miles": 10.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "The Hills at Paxton Village",
+    "type": "independent living and age-restricted senior community"
+   },
+   {
+    "name": "Paxton Dental Care",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Family Dental Group of Paxton",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Choice Physical Therapy - Paxton",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "age-restricted residential community",
+  "medicalCorridors": [],
+  "note": "An age-restricted residential community, not a care facility. No assisted living or memory care in Paxton.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Paxton Board of Health",
+  "boardOfHealthUrl": "https://www.paxtonma.gov/board-health"
+ },
+ "measured": {
+  "elevationFt": 1129,
+  "milesFromCoast": 50,
+  "housing": {
+   "homes": 1753,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 36,
+   "pctBuiltBefore1980": 67,
+   "pctOwnerOccupied": 92,
+   "pctSingleFamily": 89,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 8,
+    "1950s": 18,
+    "1960s": 21,
+    "1970s": 11,
+    "1980s": 8,
+    "1990s": 9,
+    "2000s": 10,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1560,
+   "attached": 50,
+   "two": 106,
+   "threeFour": 11,
+   "fivePlus": 26,
+   "mobile": 0,
+   "total": 1753
+  },
+  "heating": {
+   "occupiedHomes": 1720,
+   "homes": {
+    "gas": 72,
+    "bottled": 200,
+    "electric": 204,
+    "oil": 1173,
+    "coal": 15,
+    "wood": 27,
+    "other": 29
+   },
+   "pct": {
+    "gas": 4,
+    "bottled": 12,
+    "electric": 12,
+    "oil": 68,
+    "coal": 1,
+    "wood": 2,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 472300,
+  "utilities": {
+   "electric": "Paxton Municipal Light Department",
+   "gas": null,
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 123,
+   "datedBefore1800": 36,
+   "dated1800s": 52,
+   "dated1900to1949": 11,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     32
+    ],
+    [
+     "Federal",
+     12
+    ],
+    [
+     "Colonial Revival",
+     6
+    ],
+    [
+     "Postwar Traditional",
+     6
+    ],
+    [
+     "Georgian",
+     4
+    ],
+    [
+     "Colonial",
+     2
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Paxton Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Moore State Park Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 125,
+   "frostNightsRange": [
+    102,
+    146
+   ],
+   "daysNeverAboveFreezing": 48,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

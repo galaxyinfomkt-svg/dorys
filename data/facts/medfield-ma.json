@@ -1,0 +1,222 @@
+{
+ "slug": "medfield-ma",
+ "name": "Medfield",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02052"
+ ],
+ "population2020": 12799,
+ "landSqMi": 14.4,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 16.8,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 3.1
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 3.5
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 3.7
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 4.8
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 4.9
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 5.6
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 6.7
+  },
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 7.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Thomas Upham House",
+    "type": "post-surgery rehabilitation and skilled nursing facility"
+   },
+   {
+    "name": "Mary C. DeMello, DMD, PC",
+    "type": "general dental practice"
+   },
+   {
+    "name": "West Mill Smiles",
+    "type": "general dental practice"
+   },
+   {
+    "name": "ATI Physical Therapy - Medfield",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Medfield Orthopedic and Sports Therapy (Connections Physical Therapy)",
+    "type": "sports medicine and rehabilitation clinic"
+   }
+  ],
+  "healthSystems": [
+   "Rehabilitation Associates"
+  ],
+  "dominantFacilityType": "skilled nursing and rehabilitation",
+  "medicalCorridors": [],
+  "note": "Thomas Upham House is a skilled nursing facility, not an assisted living residence, despite aggregator claims. 'The Residence at Charles Meadow', which markets to Medfield, is in Millis.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Medfield Board of Health",
+  "boardOfHealthUrl": "https://www.town.medfield.net/269/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 186,
+  "milesFromCoast": 20,
+  "housing": {
+   "homes": 4820,
+   "typicalYearBuilt": 1970,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 5,
+    "1950s": 9,
+    "1960s": 23,
+    "1970s": 15,
+    "1980s": 10,
+    "1990s": 10,
+    "2000s": 9,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3912,
+   "attached": 246,
+   "two": 177,
+   "threeFour": 70,
+   "fivePlus": 415,
+   "mobile": 0,
+   "total": 4820
+  },
+  "heating": {
+   "occupiedHomes": 4680,
+   "homes": {
+    "gas": 2756,
+    "bottled": 228,
+    "electric": 489,
+    "oil": 1207
+   },
+   "pct": {
+    "gas": 59,
+    "bottled": 5,
+    "electric": 10,
+    "oil": 26
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 911100,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 478,
+   "datedBefore1800": 69,
+   "dated1800s": 231,
+   "dated1900to1949": 138,
+   "oldestDatedYear": 1650,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     48
+    ],
+    [
+     "Queen Anne",
+     44
+    ],
+    [
+     "Greek Revival",
+     42
+    ],
+    [
+     "Federal",
+     27
+    ],
+    [
+     "Italianate",
+     21
+    ],
+    [
+     "Victorian Eclectic",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Clark - Kingsbury Farm Historic District",
+    "Medfield State Hospital",
+    "Medfield Town Center Historic District",
+    "Metcalf, John Historic District",
+    "Vine Lake Cemetery"
+   ],
+   "nationalRegisterDistricts": [
+    "Medfield State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 129,
+   "frostNightsRange": [
+    109,
+    151
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

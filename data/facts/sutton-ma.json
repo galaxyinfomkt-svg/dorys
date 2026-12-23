@@ -1,0 +1,225 @@
+{
+ "slug": "sutton-ma",
+ "name": "Sutton",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01590"
+ ],
+ "population2020": 9357,
+ "landSqMi": 32.4,
+ "waterSqMi": 1.6,
+ "fromMarlborough": {
+  "miles": 17.9,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "millbury-ma",
+   "name": "Millbury",
+   "miles": 4.4
+  },
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 4.7
+  },
+  {
+   "slug": "douglas-ma",
+   "name": "Douglas",
+   "miles": 5.5
+  },
+  {
+   "slug": "oxford-ma",
+   "name": "Oxford",
+   "miles": 6.0
+  },
+  {
+   "slug": "grafton-ma",
+   "name": "Grafton",
+   "miles": 6.3
+  },
+  {
+   "slug": "auburn-ma",
+   "name": "Auburn",
+   "miles": 6.7
+  },
+  {
+   "slug": "uxbridge-ma",
+   "name": "Uxbridge",
+   "miles": 7.3
+  },
+  {
+   "slug": "webster-ma",
+   "name": "Webster",
+   "miles": 7.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Fresenius Kidney Care",
+    "type": "outpatient dialysis center"
+   },
+   {
+    "name": "ConvenientMD Urgent Care",
+    "type": "urgent care center"
+   },
+   {
+    "name": "UMass Memorial Medical Group — Sutton Internal Medicine",
+    "type": "primary care office"
+   },
+   {
+    "name": "Pleasant Valley Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Sutton Children's Dentistry and Orthodontics",
+    "type": "pediatric dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Fresenius Medical Care",
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "dialysis, urgent care and primary care",
+  "medicalCorridors": [],
+  "note": "The Fresenius facility is branded 'Oxford, MA' on the operator's site despite its Sutton address — a mailing-address trap. No assisted living or memory care in Sutton.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Sutton Board of Health / Health Department",
+  "boardOfHealthUrl": "https://www.suttonma.gov/463/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 668,
+  "milesFromCoast": 43,
+  "housing": {
+   "homes": 3600,
+   "typicalYearBuilt": 1981,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 47,
+   "pctOwnerOccupied": 90,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 3,
+    "1950s": 7,
+    "1960s": 10,
+    "1970s": 13,
+    "1980s": 22,
+    "1990s": 9,
+    "2000s": 17,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3017,
+   "attached": 253,
+   "two": 114,
+   "threeFour": 123,
+   "fivePlus": 93,
+   "mobile": 0,
+   "total": 3600
+  },
+  "heating": {
+   "occupiedHomes": 3411,
+   "homes": {
+    "gas": 370,
+    "bottled": 212,
+    "electric": 350,
+    "oil": 2230,
+    "wood": 202,
+    "other": 47
+   },
+   "pct": {
+    "gas": 11,
+    "bottled": 6,
+    "electric": 10,
+    "oil": 65,
+    "wood": 6,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 523100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 607,
+   "datedBefore1800": 67,
+   "dated1800s": 338,
+   "dated1900to1949": 98,
+   "oldestDatedYear": 1719,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     72
+    ],
+    [
+     "Federal",
+     31
+    ],
+    [
+     "Victorian Eclectic",
+     27
+    ],
+    [
+     "Ranch",
+     22
+    ],
+    [
+     "Postwar Traditional",
+     20
+    ],
+    [
+     "Colonial Revival",
+     15
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District",
+    "Manchaug Village Historic District",
+    "Marble, Freegrace Farm Historic District",
+    "Sutton Center Historic District",
+    "West Sutton Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    116,
+    157
+   ],
+   "daysNeverAboveFreezing": 32,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,224 @@
+{
+ "slug": "milford-ma",
+ "name": "Milford",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01757"
+ ],
+ "population2020": 30379,
+ "landSqMi": 14.8,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 13.0,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 2.5
+  },
+  {
+   "slug": "holliston-ma",
+   "name": "Holliston",
+   "miles": 4.3
+  },
+  {
+   "slug": "upton-ma",
+   "name": "Upton",
+   "miles": 4.4
+  },
+  {
+   "slug": "hopkinton-ma",
+   "name": "Hopkinton",
+   "miles": 4.6
+  },
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 4.6
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 4.7
+  },
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 6.2
+  },
+  {
+   "slug": "ashland-ma",
+   "name": "Ashland",
+   "miles": 7.3
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Health — Milford Regional Medical Center",
+    "type": "acute care community hospital"
+   },
+   {
+    "name": "Dana-Farber Brigham Cancer Center at Milford Regional",
+    "type": "outpatient cancer center"
+   },
+   {
+    "name": "Milford Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Milford Dental Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Highbar Physical Therapy - Milford",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Platinum Physical Therapy - Milford",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health",
+   "Dana-Farber Cancer Institute"
+  ],
+  "dominantFacilityType": "community hospital with a major affiliated cancer center",
+  "medicalCorridors": [],
+  "note": "RENAME: since the 1 October 2024 acquisition the hospital is formally 'UMass Memorial Health — Milford Regional Medical Center'.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Milford Health Department",
+  "boardOfHealthUrl": "https://www.milfordma.gov/168/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 259,
+  "milesFromCoast": 31,
+  "housing": {
+   "homes": 11627,
+   "typicalYearBuilt": 1971,
+   "pctBuiltBefore1940": 23,
+   "pctBuiltBefore1960": 35,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 65,
+   "pctSingleFamily": 56,
+   "pctIn2to4FamilyBuildings": 22,
+   "pctByDecade": {
+    "pre1940": 23,
+    "1940s": 4,
+    "1950s": 8,
+    "1960s": 13,
+    "1970s": 16,
+    "1980s": 12,
+    "1990s": 11,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6454,
+   "attached": 1005,
+   "two": 1161,
+   "threeFour": 1379,
+   "fivePlus": 1628,
+   "mobile": 0,
+   "total": 11627
+  },
+  "heating": {
+   "occupiedHomes": 11234,
+   "homes": {
+    "gas": 5403,
+    "bottled": 428,
+    "electric": 1409,
+    "oil": 3921,
+    "wood": 46,
+    "other": 27
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 4,
+    "electric": 13,
+    "oil": 35
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 476700,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 548,
+   "datedBefore1800": 17,
+   "dated1800s": 401,
+   "dated1900to1949": 122,
+   "oldestDatedYear": 1722,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     97
+    ],
+    [
+     "Victorian Eclectic",
+     60
+    ],
+    [
+     "Italianate",
+     58
+    ],
+    [
+     "Colonial Revival",
+     50
+    ],
+    [
+     "Queen Anne",
+     48
+    ],
+    [
+     "Second Empire",
+     27
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Hopedale Village Historic District",
+    "Prospect Heights Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    120,
+    158
+   ],
+   "daysNeverAboveFreezing": 23,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

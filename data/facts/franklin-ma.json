@@ -1,0 +1,233 @@
+{
+ "slug": "franklin-ma",
+ "name": "Franklin",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "city",
+ "zipCodes": [
+  "02038"
+ ],
+ "population2020": 33261,
+ "landSqMi": 26.6,
+ "waterSqMi": 0.4,
+ "fromMarlborough": {
+  "miles": 19.4,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 3.3
+  },
+  {
+   "slug": "wrentham-ma",
+   "name": "Wrentham",
+   "miles": 3.5
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 4.7
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 5.0
+  },
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 6.6
+  },
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 6.7
+  },
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 6.9
+  },
+  {
+   "slug": "blackstone-ma",
+   "name": "Blackstone",
+   "miles": 7.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Milford Regional Urgent Care — Franklin",
+    "type": "urgent care"
+   },
+   {
+    "name": "Milford Regional Diagnostic Imaging — Franklin",
+    "type": "outpatient imaging"
+   },
+   {
+    "name": "Mint Dental of Franklin",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Arcadia Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "FYZICAL Therapy & Balance Centers - Franklin Main Street",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Franklin",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Benchmark Senior Living at Forge Hill",
+    "type": "senior living community with assisted living"
+   },
+   {
+    "name": "The Enclave of Franklin",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health (Milford Regional Medical Center)"
+  ],
+  "dominantFacilityType": "hospital-affiliated urgent care and outpatient diagnostics",
+  "medicalCorridors": [],
+  "note": "No hospital in Franklin. Everything confirmed sits in a single satellite building on West Central Street. Milford Regional was acquired by UMass Memorial Health on 1 October 2024.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Franklin Board of Health",
+  "boardOfHealthUrl": "https://www.franklinma.gov/444/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 301,
+  "milesFromCoast": 27,
+  "housing": {
+   "homes": 13011,
+   "typicalYearBuilt": 1985,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 23,
+   "pctBuiltBefore1980": 41,
+   "pctOwnerOccupied": 78,
+   "pctSingleFamily": 62,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 2,
+    "1950s": 8,
+    "1960s": 11,
+    "1970s": 7,
+    "1980s": 17,
+    "1990s": 20,
+    "2000s": 11,
+    "2010s": 10,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 8129,
+   "attached": 1287,
+   "two": 554,
+   "threeFour": 663,
+   "fivePlus": 2341,
+   "mobile": 27,
+   "total": 13011
+  },
+  "heating": {
+   "occupiedHomes": 12370,
+   "homes": {
+    "gas": 7435,
+    "bottled": 402,
+    "electric": 1981,
+    "oil": 2425,
+    "wood": 58,
+    "solar": 15,
+    "other": 11,
+    "none": 43
+   },
+   "pct": {
+    "gas": 60,
+    "bottled": 3,
+    "electric": 16,
+    "oil": 20
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 611700,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 121,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 369,
+   "datedBefore1800": 21,
+   "dated1800s": 234,
+   "dated1900to1949": 100,
+   "oldestDatedYear": 1710,
+   "stylesMostRecorded": [
+    [
+     "Victorian Eclectic",
+     74
+    ],
+    [
+     "Italianate",
+     62
+    ],
+    [
+     "Colonial Revival",
+     38
+    ],
+    [
+     "Greek Revival",
+     34
+    ],
+    [
+     "Queen Anne",
+     26
+    ],
+    [
+     "Craftsman",
+     21
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Dean Junior College Historic District",
+    "Franklin Common Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    115,
+    152
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

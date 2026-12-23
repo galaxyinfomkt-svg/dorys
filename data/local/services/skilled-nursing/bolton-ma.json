@@ -1,0 +1,55 @@
+{
+ "meta": "Skilled nursing cleaning for Bolton, MA: daily resident-room and discharge cleans, winter outbreak surge plans and logs for long-term care surveys.",
+ "answer": "Dory's Cleaning Services is 7 miles south of Bolton in Marlborough, which puts the town among the shortest drives on our map for skilled nursing and long-term care work. The service covers daily resident rooms, discharge cleans and common areas, with a written plan for adding coverage when an outbreak starts.",
+ "sections": [
+  {
+   "heading": "Bolton's healthcare map, stated plainly",
+   "paragraphs": [
+    "Bolton is a town of 5,665 people on 19.9 square miles, and the healthcare sites on record here are the town's senior housing complex, Bolton Country Manor, and a general dental office. No nursing home or skilled nursing facility appears in that record. This page is for administrators and directors of nursing whose building is in town or just over the line in neighbors we also serve, and who want to see what a long-term care housekeeping contract should spell out."
+   ]
+  },
+  {
+   "heading": "Cold-season outbreaks in a rural town",
+   "paragraphs": [
+    "Bolton's town center sits at 378 feet, and NOAA normals count about 132 nights a year at or under freezing, 31 days when the thermometer never gets past it and roughly 5 nights at zero Fahrenheit or colder. Winter is when residents spend the most hours in dining rooms and activity spaces, and when stomach and respiratory outbreaks are most likely to move through a building.",
+    "An outbreak changes three things in our routine. High-touch rounds on that unit go to a fixed cycle several times a day. The product switches to one carrying a norovirus or C. difficile claim. Carts and mops are dedicated to the affected wing so nothing travels between units. Your infection preventionist sets the boundary and the end date; we follow it."
+   ]
+  },
+  {
+   "heading": "Where housekeeping sits inside F880",
+   "paragraphs": [
+    "Just over half of Massachusetts nursing homes, 152 out of 296, drew F880, the infection prevention tag, at their latest standard inspection. Our share of that tag is small and specific: the surfaces we are contracted for, how soiled linen leaves a room, the order we work inside an isolation room, and keeping carts and closets in line. Fingerstick meters, BP cuffs and handwashing from one resident to the next stay with your nurses. Lifts and shower chairs can be ours once we hold the maker's instructions and a written frequency.",
+    "A discharge clean on our list covers:",
+    [
+     "bed rails, bed controls and the mattress cover",
+     "over-bed and bedside tables, drawer pulls and the call button",
+     "wheelchair armrests and the resident's chair",
+     "grab bars, toilet seat, sink and faucet handles",
+     "a fresh privacy curtain and the floor beneath the bed frame"
+    ]
+   ]
+  },
+  {
+   "heading": "Paper a survey team can read",
+   "paragraphs": [
+    "Every room we touch gets a dated, initialed entry naming the product used. Discharge cleans and isolation rooms carry their own sign-off, and the binder holds each product's EPA number and label wet time, its SDS and the training sheet for every housekeeper on your building. Local questions go to the Bolton Board of Health, while the state applies 105 CMR 150 to long-term care facilities.",
+    "See the [skilled nursing service page](/services/skilled-nursing) for the full protocol and [our Bolton page](/locations/bolton-ma) for the rest of our work in town. Facilities in [Hudson](/services/skilled-nursing/hudson-ma) and [Clinton](/services/skilled-nursing/clinton-ma) sit on the same short loop."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does distance from Marlborough matter for a long-term care contract?",
+   "a": "Outbreak surge is a staffing commitment, and extra people are easier to add when the crew is not losing half the shift on the road. Even so, we put the surge staffing in the signed agreement instead of leaning on proximity, so the added coverage is defined before anyone needs it."
+  },
+  {
+   "q": "How is a C. difficile room handled differently?",
+   "a": "Spores shrug off the everyday quat, so the bottle changes to a List K sporicidal, mixed as the label says and left glistening until its stated time is up. Cloths and mop heads used in that room are thrown away, never rinsed. Toilet, bed rail, call bell and door hardware lead the order, and nobody moves back in until the sheet is signed."
+  },
+  {
+   "q": "Do you take the kitchen too?",
+   "a": "The environmental part: floors, walls, drains, cooler gaskets and dish-room surfaces. Food dating, temperature logs and dish-machine sanitizer stay with dietary. F812 was cited at 98 of 296 Massachusetts facilities, and a clear split keeps a sanitation finding from blurring into a food-practice one."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USGS (elevation); NOAA RCC-ACIS climate normals 1991-2020; CMS Health Deficiencies file, June 2026 refresh; Town of Bolton Board of Health page; facility names are market context, not clients."
+}

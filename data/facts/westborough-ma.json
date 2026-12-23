@@ -1,0 +1,232 @@
+{
+ "slug": "westborough-ma",
+ "name": "Westborough",
+ "county": "Worcester County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01580",
+  "01581",
+  "01582"
+ ],
+ "population2020": 21567,
+ "landSqMi": 20.6,
+ "waterSqMi": 0.9,
+ "fromMarlborough": {
+  "miles": 6.2,
+  "direction": "southwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "northborough-ma",
+   "name": "Northborough",
+   "miles": 4.2
+  },
+  {
+   "slug": "hopkinton-ma",
+   "name": "Hopkinton",
+   "miles": 4.8
+  },
+  {
+   "slug": "southborough-ma",
+   "name": "Southborough",
+   "miles": 4.8
+  },
+  {
+   "slug": "shrewsbury-ma",
+   "name": "Shrewsbury",
+   "miles": 5.3
+  },
+  {
+   "slug": "grafton-ma",
+   "name": "Grafton",
+   "miles": 5.5
+  },
+  {
+   "slug": "upton-ma",
+   "name": "Upton",
+   "miles": 6.4
+  },
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 6.5
+  },
+  {
+   "slug": "ashland-ma",
+   "name": "Ashland",
+   "miles": 7.2
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Whittier Rehabilitation Hospital Westborough",
+    "type": "acute rehabilitation hospital with long-term acute care unit"
+   },
+   {
+    "name": "Westborough Behavioral Healthcare Hospital",
+    "type": "psychiatric hospital"
+   },
+   {
+    "name": "Reliant Medical Group Westborough",
+    "type": "large multi-specialty medical office building"
+   },
+   {
+    "name": "Westborough Family Dentist",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Westborough Dentistree",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Central Mass Physical Therapy & Wellness - Westborough",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Whittier Health Network",
+   "Optum (Reliant Medical Group)",
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "specialty hospitals and large multi-specialty medical office buildings",
+  "medicalCorridors": [],
+  "note": "Westborough State Hospital is closed and is deliberately not referenced. The two operating hospitals are Whittier (rehabilitation and long-term acute care) and Westborough Behavioral.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Westborough Board of Health / Public Health Department",
+  "boardOfHealthUrl": "https://www.westboroughma.gov/393/Public-Health-Department"
+ },
+ "measured": {
+  "elevationFt": 304,
+  "milesFromCoast": 34,
+  "housing": {
+   "homes": 8342,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 62,
+   "pctSingleFamily": 50,
+   "pctIn2to4FamilyBuildings": 10,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 4,
+    "1950s": 9,
+    "1960s": 14,
+    "1970s": 17,
+    "1980s": 9,
+    "1990s": 15,
+    "2000s": 10,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 4200,
+   "attached": 591,
+   "two": 423,
+   "threeFour": 433,
+   "fivePlus": 2612,
+   "mobile": 83,
+   "total": 8342
+  },
+  "heating": {
+   "occupiedHomes": 7964,
+   "homes": {
+    "gas": 3904,
+    "bottled": 215,
+    "electric": 2048,
+    "oil": 1601,
+    "wood": 97,
+    "other": 68,
+    "none": 31
+   },
+   "pct": {
+    "gas": 49,
+    "bottled": 3,
+    "electric": 26,
+    "oil": 20,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 685300,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-07-01",
+   "specialized": "2027-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 721,
+   "datedBefore1800": 60,
+   "dated1800s": 496,
+   "dated1900to1949": 115,
+   "oldestDatedYear": 1699,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     153
+    ],
+    [
+     "Greek Revival",
+     118
+    ],
+    [
+     "Federal",
+     63
+    ],
+    [
+     "Queen Anne",
+     51
+    ],
+    [
+     "Colonial Revival",
+     41
+    ],
+    [
+     "Second Empire",
+     40
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Lyman School for Boys",
+    "Vintonville Historic District",
+    "West Main Street Historic District",
+    "Westborough State Hospital"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    156
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

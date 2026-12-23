@@ -1,0 +1,228 @@
+{
+ "slug": "southborough-ma",
+ "name": "Southborough",
+ "county": "Worcester County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01772"
+ ],
+ "population2020": 10450,
+ "landSqMi": 14.0,
+ "waterSqMi": 1.5,
+ "fromMarlborough": {
+  "miles": 3.4,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "marlborough-ma",
+   "name": "Marlborough",
+   "miles": 3.6
+  },
+  {
+   "slug": "ashland-ma",
+   "name": "Ashland",
+   "miles": 4.0
+  },
+  {
+   "slug": "framingham-ma",
+   "name": "Framingham",
+   "miles": 4.7
+  },
+  {
+   "slug": "westborough-ma",
+   "name": "Westborough",
+   "miles": 4.8
+  },
+  {
+   "slug": "hopkinton-ma",
+   "name": "Hopkinton",
+   "miles": 5.3
+  },
+  {
+   "slug": "northborough-ma",
+   "name": "Northborough",
+   "miles": 6.2
+  },
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 6.2
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 8.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Reliant Medical Group — Southborough",
+    "type": "large multi-specialty medical office building"
+   },
+   {
+    "name": "New England Imaging Center",
+    "type": "freestanding radiology and imaging center"
+   },
+   {
+    "name": "The New England Center for Children",
+    "type": "residential and day clinical program"
+   },
+   {
+    "name": "Southborough Dental Associates",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Southborough Dental Partners",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Concierge Physical Therapy - Southborough",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Optum (Reliant Medical Group)"
+  ],
+  "dominantFacilityType": "large multi-specialty medical office building and behavioral health cluster",
+  "medicalCorridors": [],
+  "note": "No hospital and no rehabilitation hospital. Harvard's New England Primate Research Center closed in 2015 and is deliberately not referenced. Note the Reliant page states there is NO urgent care at this site.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Southborough Board of Health",
+  "boardOfHealthUrl": "https://www.southboroughma.gov/406/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 295,
+  "milesFromCoast": 29,
+  "housing": {
+   "homes": 3908,
+   "typicalYearBuilt": 1981,
+   "pctBuiltBefore1940": 11,
+   "pctBuiltBefore1960": 27,
+   "pctBuiltBefore1980": 49,
+   "pctOwnerOccupied": 88,
+   "pctSingleFamily": 85,
+   "pctIn2to4FamilyBuildings": 5,
+   "pctByDecade": {
+    "pre1940": 11,
+    "1940s": 2,
+    "1950s": 13,
+    "1960s": 13,
+    "1970s": 9,
+    "1980s": 17,
+    "1990s": 17,
+    "2000s": 9,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3319,
+   "attached": 281,
+   "two": 103,
+   "threeFour": 69,
+   "fivePlus": 136,
+   "mobile": 0,
+   "total": 3908
+  },
+  "heating": {
+   "occupiedHomes": 3777,
+   "homes": {
+    "gas": 1131,
+    "bottled": 332,
+    "electric": 272,
+    "oil": 1963,
+    "coal": 12,
+    "solar": 10,
+    "other": 44,
+    "none": 13
+   },
+   "pct": {
+    "gas": 30,
+    "bottled": 9,
+    "electric": 7,
+    "oil": 52,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 821100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2017-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 770,
+   "datedBefore1800": 20,
+   "dated1800s": 391,
+   "dated1900to1949": 270,
+   "oldestDatedYear": 1710,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     107
+    ],
+    [
+     "Colonial Revival",
+     90
+    ],
+    [
+     "Victorian Eclectic",
+     44
+    ],
+    [
+     "Postwar Traditional",
+     38
+    ],
+    [
+     "Cape",
+     38
+    ],
+    [
+     "Craftsman",
+     31
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Southborough Center Historic District",
+    "Sudbury Dam Historic District",
+    "Wachusett Aqueduct Linear District",
+    "Weston Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    117,
+    157
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

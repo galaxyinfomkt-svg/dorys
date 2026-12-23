@@ -1,0 +1,203 @@
+{
+ "slug": "carlisle-ma",
+ "name": "Carlisle",
+ "county": "Middlesex County",
+ "region": "Nashoba Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01741"
+ ],
+ "population2020": 5237,
+ "landSqMi": 15.3,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 16.4,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "chelmsford-ma",
+   "name": "Chelmsford",
+   "miles": 4.2
+  },
+  {
+   "slug": "bedford-ma",
+   "name": "Bedford",
+   "miles": 4.8
+  },
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 5.1
+  },
+  {
+   "slug": "westford-ma",
+   "name": "Westford",
+   "miles": 5.2
+  },
+  {
+   "slug": "acton-ma",
+   "name": "Acton",
+   "miles": 5.3
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 6.6
+  },
+  {
+   "slug": "lincoln-ma",
+   "name": "Lincoln",
+   "miles": 8.1
+  },
+  {
+   "slug": "burlington-ma",
+   "name": "Burlington",
+   "miles": 8.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Carlisle Dental Associates",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "Nothing found in Carlisle.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Carlisle Board of Health",
+  "boardOfHealthUrl": "https://www.carlislema.gov/180/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 200,
+  "milesFromCoast": 23,
+  "housing": {
+   "homes": 1805,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 21,
+   "pctBuiltBefore1980": 58,
+   "pctOwnerOccupied": 94,
+   "pctSingleFamily": 93,
+   "pctIn2to4FamilyBuildings": 2,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 0,
+    "1950s": 7,
+    "1960s": 19,
+    "1970s": 17,
+    "1980s": 24,
+    "1990s": 9,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1682,
+   "attached": 13,
+   "two": 15,
+   "threeFour": 20,
+   "fivePlus": 75,
+   "mobile": 0,
+   "total": 1805
+  },
+  "heating": {
+   "occupiedHomes": 1776,
+   "homes": {
+    "gas": 585,
+    "bottled": 105,
+    "electric": 219,
+    "oil": 772,
+    "wood": 61,
+    "other": 7,
+    "none": 27
+   },
+   "pct": {
+    "gas": 33,
+    "bottled": 6,
+    "electric": 12,
+    "oil": 43,
+    "wood": 3,
+    "none": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1103900,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 428,
+   "datedBefore1800": 60,
+   "dated1800s": 135,
+   "dated1900to1949": 140,
+   "oldestDatedYear": 1685,
+   "stylesMostRecorded": [
+    [
+     "Postwar Traditional",
+     44
+    ],
+    [
+     "Colonial Revival",
+     35
+    ],
+    [
+     "Greek Revival",
+     23
+    ],
+    [
+     "Cape",
+     23
+    ],
+    [
+     "Federal",
+     21
+    ],
+    [
+     "Colonial",
+     21
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Carlisle Historic District"
+   ],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    114,
+    155
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,220 @@
+{
+ "slug": "millis-ma",
+ "name": "Millis",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02054"
+ ],
+ "population2020": 8460,
+ "landSqMi": 12.0,
+ "waterSqMi": 0.2,
+ "fromMarlborough": {
+  "miles": 15.3,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "medfield-ma",
+   "name": "Medfield",
+   "miles": 3.1
+  },
+  {
+   "slug": "medway-ma",
+   "name": "Medway",
+   "miles": 3.6
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 4.1
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 4.3
+  },
+  {
+   "slug": "holliston-ma",
+   "name": "Holliston",
+   "miles": 4.9
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 5.6
+  },
+  {
+   "slug": "walpole-ma",
+   "name": "Walpole",
+   "miles": 5.8
+  },
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 6.6
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "The Residence at Charles Meadow",
+    "type": "independent living, assisted living and memory care"
+   },
+   {
+    "name": "Willowbrook Manor Rest Home",
+    "type": "rest home"
+   },
+   {
+    "name": "Main Street Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Pleasant Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Connections Physical Therapy - Millis",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "LCB Senior Living"
+  ],
+  "dominantFacilityType": "senior living and residential care",
+  "medicalCorridors": [],
+  "note": "Formerly Anthology of Millis.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Millis Board of Health",
+  "boardOfHealthUrl": "https://www.millisma.gov/board-health"
+ },
+ "measured": {
+  "elevationFt": 176,
+  "milesFromCoast": 23,
+  "housing": {
+   "homes": 3471,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 13,
+   "pctBuiltBefore1960": 31,
+   "pctBuiltBefore1980": 61,
+   "pctOwnerOccupied": 83,
+   "pctSingleFamily": 68,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 13,
+    "1940s": 2,
+    "1950s": 16,
+    "1960s": 13,
+    "1970s": 16,
+    "1980s": 17,
+    "1990s": 7,
+    "2000s": 4,
+    "2010s": 5,
+    "2020s": 6
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2355,
+   "attached": 354,
+   "two": 87,
+   "threeFour": 402,
+   "fivePlus": 273,
+   "mobile": 0,
+   "total": 3471
+  },
+  "heating": {
+   "occupiedHomes": 3309,
+   "homes": {
+    "gas": 1449,
+    "bottled": 152,
+    "electric": 387,
+    "oil": 1281,
+    "wood": 10,
+    "solar": 22,
+    "other": 8
+   },
+   "pct": {
+    "gas": 44,
+    "bottled": 5,
+    "electric": 12,
+    "oil": 39,
+    "solar": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 603500,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 302,
+   "datedBefore1800": 35,
+   "dated1800s": 113,
+   "dated1900to1949": 113,
+   "oldestDatedYear": 1600,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     27
+    ],
+    [
+     "Greek Revival",
+     22
+    ],
+    [
+     "Georgian",
+     20
+    ],
+    [
+     "Victorian Eclectic",
+     18
+    ],
+    [
+     "Bungalow",
+     15
+    ],
+    [
+     "Italianate",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Millis Center Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    120,
+    158
+   ],
+   "daysNeverAboveFreezing": 21,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

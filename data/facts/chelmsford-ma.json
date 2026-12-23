@@ -1,0 +1,249 @@
+{
+ "slug": "chelmsford-ma",
+ "name": "Chelmsford",
+ "county": "Middlesex County",
+ "region": "Merrimack Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01824"
+ ],
+ "population2020": 36392,
+ "landSqMi": 22.4,
+ "waterSqMi": 0.7,
+ "fromMarlborough": {
+  "miles": 19.7,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "westford-ma",
+   "name": "Westford",
+   "miles": 3.7
+  },
+  {
+   "slug": "carlisle-ma",
+   "name": "Carlisle",
+   "miles": 4.2
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 7.5
+  },
+  {
+   "slug": "bedford-ma",
+   "name": "Bedford",
+   "miles": 8.1
+  },
+  {
+   "slug": "acton-ma",
+   "name": "Acton",
+   "miles": 8.6
+  },
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 9.3
+  },
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 10.0
+  },
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 10.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Lowell General Hospital — Chelmsford outpatient campus",
+    "type": "three-building hospital-affiliated outpatient campus"
+   },
+   {
+    "name": "Surgery Center of the Merrimack Valley",
+    "type": "ambulatory surgery center"
+   },
+   {
+    "name": "Tufts Medicine Pediatric Specialty Center Chelmsford",
+    "type": "pediatric specialty outpatient center"
+   },
+   {
+    "name": "Dr. Arthur Yee Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Chelmsford Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Select Physical Therapy - Chelmsford",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Chelmsford",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Sunny Acres Nursing & Rehabilitation Center",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Palm Springs Post Acute",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Benchmark Senior Living at Chelmsford Crossings",
+    "type": "assisted living residence"
+   }
+  ],
+  "healthSystems": [
+   "Tufts Medicine",
+   "Lowell General Hospital / Circle Health"
+  ],
+  "dominantFacilityType": "hospital-affiliated outpatient campus with ambulatory surgery",
+  "medicalCorridors": [
+   "Drum Hill"
+  ],
+  "note": "No hospital licensed in Chelmsford itself. Drum Hill is a genuine long-standing local district name, not coined.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Chelmsford Health Department",
+  "boardOfHealthUrl": "https://www.chelmsfordma.gov/156/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 244,
+  "milesFromCoast": 25,
+  "housing": {
+   "homes": 13942,
+   "typicalYearBuilt": 1967,
+   "pctBuiltBefore1940": 15,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 68,
+   "pctOwnerOccupied": 82,
+   "pctSingleFamily": 67,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 15,
+    "1940s": 3,
+    "1950s": 14,
+    "1960s": 25,
+    "1970s": 11,
+    "1980s": 13,
+    "1990s": 7,
+    "2000s": 6,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9302,
+   "attached": 1114,
+   "two": 376,
+   "threeFour": 219,
+   "fivePlus": 2652,
+   "mobile": 265,
+   "total": 13942
+  },
+  "heating": {
+   "occupiedHomes": 13450,
+   "homes": {
+    "gas": 10367,
+    "bottled": 304,
+    "electric": 1409,
+    "oil": 1062,
+    "wood": 37,
+    "solar": 20,
+    "other": 137,
+    "none": 114
+   },
+   "pct": {
+    "gas": 77,
+    "bottled": 2,
+    "electric": 10,
+    "oil": 8,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 593700,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 345,
+   "datedBefore1800": 34,
+   "dated1800s": 223,
+   "dated1900to1949": 50,
+   "oldestDatedYear": 1664,
+   "stylesMostRecorded": [
+    [
+     "Italianate",
+     39
+    ],
+    [
+     "Greek Revival",
+     35
+    ],
+    [
+     "Federal",
+     31
+    ],
+    [
+     "Colonial Revival",
+     26
+    ],
+    [
+     "Queen Anne",
+     22
+    ],
+    [
+     "Victorian Eclectic",
+     22
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Chelmsford Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Chelmsford Center Historic District",
+    "Middlesex Canal",
+    "Middlesex Canal Historic and Archaeological District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 144,
+   "frostNightsRange": [
+    119,
+    161
+   ],
+   "daysNeverAboveFreezing": 30,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

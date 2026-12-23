@@ -1,0 +1,248 @@
+{
+ "slug": "somerville-ma",
+ "name": "Somerville",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "city",
+ "zipCodes": [
+  "02143",
+  "02144",
+  "02145"
+ ],
+ "population2020": 81045,
+ "landSqMi": 4.1,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 23.2,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 1.3
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 2.3
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 3.4
+  },
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 3.8
+  },
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 4.1
+  },
+  {
+   "slug": "watertown-ma",
+   "name": "Watertown",
+   "miles": 4.2
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 4.8
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 5.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "CHA Somerville Campus",
+    "type": "outpatient campus with inpatient psychiatric services"
+   },
+   {
+    "name": "CHA Urgent Care Center",
+    "type": "urgent care center"
+   },
+   {
+    "name": "Mass General Primary Care Assembly Row",
+    "type": "primary care practice"
+   },
+   {
+    "name": "Somerville Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "West Somerville Dental Associates",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Cambridge Health Alliance",
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "outpatient clinics, urgent care and a large health-system office campus",
+  "medicalCorridors": [
+   "Assembly Row"
+  ],
+  "note": "IMPORTANT: 'Somerville Hospital' no longer exists as a name. Inpatient acute care ended in 2009 and the emergency department became an urgent care centre in 2020. Do not call it a hospital ER. Mass General Brigham at Assembly Row is a corporate office building, not a clinical site — describe it accurately.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Somerville Health and Human Services",
+  "boardOfHealthUrl": "https://www.somervillema.gov/departments/health-and-human-services"
+ },
+ "measured": {
+  "elevationFt": 104,
+  "milesFromCoast": 8,
+  "housing": {
+   "homes": 37756,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 59,
+   "pctBuiltBefore1960": 69,
+   "pctBuiltBefore1980": 80,
+   "pctOwnerOccupied": 34,
+   "pctSingleFamily": 10,
+   "pctIn2to4FamilyBuildings": 55,
+   "pctByDecade": {
+    "pre1940": 59,
+    "1940s": 4,
+    "1950s": 5,
+    "1960s": 5,
+    "1970s": 6,
+    "1980s": 4,
+    "1990s": 3,
+    "2000s": 3,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3959,
+   "attached": 1608,
+   "two": 10654,
+   "threeFour": 10189,
+   "fivePlus": 11294,
+   "mobile": 50,
+   "total": 37756
+  },
+  "heating": {
+   "occupiedHomes": 35715,
+   "homes": {
+    "gas": 24824,
+    "bottled": 1108,
+    "electric": 6905,
+    "oil": 2202,
+    "coal": 12,
+    "wood": 51,
+    "solar": 79,
+    "other": 180,
+    "none": 354
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 3,
+    "electric": 19,
+    "oil": 6,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 911300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (NSTAR Gas), National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2023-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1152,
+   "datedBefore1800": 8,
+   "dated1800s": 805,
+   "dated1900to1949": 297,
+   "oldestDatedYear": 1704,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     168
+    ],
+    [
+     "Second Empire",
+     155
+    ],
+    [
+     "Italianate",
+     150
+    ],
+    [
+     "Colonial Revival",
+     137
+    ],
+    [
+     "Greek Revival",
+     64
+    ],
+    [
+     "Victorian Eclectic",
+     58
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Aldersey - Summit Historic District",
+    "Bow Street Historic District",
+    "Campbell Park - Meacham Road Historic District",
+    "Central - Atherton - Spring - Summer Streets",
+    "Chester Street Historic District",
+    "Columbus Avenue - Warren Avenue Historic District",
+    "Dane Street Local Historic District",
+    "East Somerville Local Historic District",
+    "Everett Street Local Historic District",
+    "Flint Street Local Historic District",
+    "Florence - Myrtle Streets Local Historic District",
+    "Harvard Hill Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Alewife Brook Parkway",
+    "Bow Street Historic District",
+    "Central - Atherton - Spring - Summer Streets",
+    "Middlesex Canal Historic and Archaeological District",
+    "Mount Vernon Street Historic District",
+    "Mystic Valley Parkway",
+    "Spring Hill Historic District",
+    "Westwood Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 99,
+   "frostNightsRange": [
+    71,
+    118
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

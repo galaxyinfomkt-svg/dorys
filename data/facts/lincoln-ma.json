@@ -1,0 +1,222 @@
+{
+ "slug": "lincoln-ma",
+ "name": "Lincoln",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "01773"
+ ],
+ "population2020": 7014,
+ "landSqMi": 14.2,
+ "waterSqMi": 0.8,
+ "fromMarlborough": {
+  "miles": 13.5,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "concord-ma",
+   "name": "Concord",
+   "miles": 3.8
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 4.3
+  },
+  {
+   "slug": "lexington-ma",
+   "name": "Lexington",
+   "miles": 4.3
+  },
+  {
+   "slug": "weston-ma",
+   "name": "Weston",
+   "miles": 4.5
+  },
+  {
+   "slug": "wayland-ma",
+   "name": "Wayland",
+   "miles": 5.2
+  },
+  {
+   "slug": "bedford-ma",
+   "name": "Bedford",
+   "miles": 5.3
+  },
+  {
+   "slug": "sudbury-ma",
+   "name": "Sudbury",
+   "miles": 6.3
+  },
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 7.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "The Commons in Lincoln",
+    "type": "continuing care retirement community with assisted living, memory care and skilled nursing"
+   },
+   {
+    "name": "Center for Dental Medicine & Reconstruction",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Benchmark Senior Living"
+  ],
+  "dominantFacilityType": "continuing care retirement community",
+  "medicalCorridors": [],
+  "note": "Nothing else found in Lincoln. Note that senior-living aggregators missed this facility entirely, which is why they were not relied on.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Lincoln Board of Health",
+  "boardOfHealthUrl": "https://www.lincolntown.org/116/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 254,
+  "milesFromCoast": 19,
+  "housing": {
+   "homes": 2880,
+   "typicalYearBuilt": 1972,
+   "pctBuiltBefore1940": 14,
+   "pctBuiltBefore1960": 34,
+   "pctBuiltBefore1980": 64,
+   "pctOwnerOccupied": 57,
+   "pctSingleFamily": 57,
+   "pctIn2to4FamilyBuildings": 14,
+   "pctByDecade": {
+    "pre1940": 14,
+    "1940s": 2,
+    "1950s": 18,
+    "1960s": 12,
+    "1970s": 18,
+    "1980s": 6,
+    "1990s": 8,
+    "2000s": 11,
+    "2010s": 8,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1646,
+   "attached": 525,
+   "two": 51,
+   "threeFour": 354,
+   "fivePlus": 304,
+   "mobile": 0,
+   "total": 2880
+  },
+  "heating": {
+   "occupiedHomes": 2693,
+   "homes": {
+    "gas": 1176,
+    "bottled": 74,
+    "electric": 716,
+    "oil": 652,
+    "wood": 17,
+    "other": 15,
+    "none": 43
+   },
+   "pct": {
+    "gas": 44,
+    "bottled": 3,
+    "electric": 27,
+    "oil": 24,
+    "wood": 1,
+    "other": 1,
+    "none": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1208200,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 659,
+   "datedBefore1800": 49,
+   "dated1800s": 102,
+   "dated1900to1949": 153,
+   "oldestDatedYear": 1636,
+   "stylesMostRecorded": [
+    [
+     "Contemporary",
+     249
+    ],
+    [
+     "Colonial Revival",
+     83
+    ],
+    [
+     "Greek Revival",
+     28
+    ],
+    [
+     "Federal",
+     26
+    ],
+    [
+     "Colonial",
+     23
+    ],
+    [
+     "Cape",
+     18
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Brown's Wood Historic District",
+    "Cory - Brown - Hunt Historic District",
+    "Grange Complex - Codman Estate",
+    "Gropius House",
+    "King, William T. and Elizabeth Mauran House",
+    "Lincoln Historic District",
+    "Woods End Road Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Grange Complex - Codman Estate",
+    "Gropius House",
+    "Lincoln Center Historic District",
+    "Minute Man National Historical Park",
+    "Woods End Road Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 132,
+   "frostNightsRange": [
+    108,
+    151
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

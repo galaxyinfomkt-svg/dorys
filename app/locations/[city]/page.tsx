@@ -14,6 +14,7 @@ import fs from "node:fs/promises"
 import path from "node:path"
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
+import { loadRendered } from "@/lib/render"
 import slugs from "@/data/locations-index.json" assert { type: "json" }
 
 type LocationData = {
@@ -62,6 +63,12 @@ export async function generateMetadata(
   const { city } = await params
   const data = await loadCity(city)
   if (!data) return { title: "Page Not Found" }
+  const r = await loadRendered(`locations/${city}`)
+  if (r?.description) {
+    data.description = r.description
+    data.ogDescription = r.description
+    data.twitterDescription = r.description
+  }
   const indexable = !data.robots.toLowerCase().includes("noindex")
   return {
     title: data.title,
@@ -97,6 +104,8 @@ export default async function CityPage(
   const { city } = await params
   const data = await loadCity(city)
   if (!data) notFound()
+  const r = await loadRendered(`locations/${city}`)
+  const schemas = r?.schemas ?? data.schemas
 
   return (
     <>
@@ -104,7 +113,7 @@ export default async function CityPage(
 
       {/* JSON-LD schemas — exact copies of the static page's blocks,
           one <script> per object so each indexes independently. */}
-      {data.schemas.map((schema, i) => (
+      {schemas.map((schema, i) => (
         <script
           key={`ld-${i}`}
           id={`ld-${data.slug}-${i}`}
@@ -121,8 +130,11 @@ export default async function CityPage(
           without any visual regression. */}
       <main
         id="main-content"
-        dangerouslySetInnerHTML={{ __html: data.mainHtml }}
+        dangerouslySetInnerHTML={{ __html: r?.mainHtml ?? data.mainHtml }}
       />
+      {r?.asideHtml ? (
+        <aside className="page-aside" dangerouslySetInnerHTML={{ __html: r.asideHtml }} />
+      ) : null}
 
       <Footer />
     </>

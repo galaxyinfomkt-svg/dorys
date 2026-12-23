@@ -1,0 +1,203 @@
+{
+ "slug": "princeton-ma",
+ "name": "Princeton",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01541"
+ ],
+ "population2020": 3495,
+ "landSqMi": 35.4,
+ "waterSqMi": 0.4,
+ "fromMarlborough": {
+  "miles": 18.2,
+  "direction": "northwest",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 5.2
+  },
+  {
+   "slug": "rutland-ma",
+   "name": "Rutland",
+   "miles": 6.5
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 6.8
+  },
+  {
+   "slug": "leominster-ma",
+   "name": "Leominster",
+   "miles": 7.1
+  },
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 7.5
+  },
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 10.0
+  },
+  {
+   "slug": "paxton-ma",
+   "name": "Paxton",
+   "miles": 10.3
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 10.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "Nearest facilities are in Leominster and Gardner. 'Princeton Transitional Care' results refer to Princeton, NEW JERSEY.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Princeton Board of Health",
+  "boardOfHealthUrl": "https://princetonma.gov/departments/board-of-health/"
+ },
+ "measured": {
+  "elevationFt": 1142,
+  "milesFromCoast": 47,
+  "housing": {
+   "homes": 1417,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 29,
+   "pctBuiltBefore1960": 34,
+   "pctBuiltBefore1980": 58,
+   "pctOwnerOccupied": 94,
+   "pctSingleFamily": 94,
+   "pctIn2to4FamilyBuildings": 6,
+   "pctByDecade": {
+    "pre1940": 29,
+    "1940s": 3,
+    "1950s": 2,
+    "1960s": 7,
+    "1970s": 17,
+    "1980s": 23,
+    "1990s": 6,
+    "2000s": 11,
+    "2010s": 2,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1325,
+   "attached": 0,
+   "two": 33,
+   "threeFour": 38,
+   "fivePlus": 21,
+   "mobile": 0,
+   "total": 1417
+  },
+  "heating": {
+   "occupiedHomes": 1330,
+   "homes": {
+    "gas": 69,
+    "bottled": 107,
+    "electric": 40,
+    "oil": 943,
+    "coal": 8,
+    "wood": 140,
+    "other": 23
+   },
+   "pct": {
+    "gas": 5,
+    "bottled": 8,
+    "electric": 3,
+    "oil": 71,
+    "coal": 1,
+    "wood": 11,
+    "other": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 520500,
+  "utilities": {
+   "electric": "Princeton Municipal Light Department",
+   "gas": null,
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2020-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 285,
+   "datedBefore1800": 32,
+   "dated1800s": 128,
+   "dated1900to1949": 56,
+   "oldestDatedYear": 1748,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     43
+    ],
+    [
+     "Federal",
+     22
+    ],
+    [
+     "Colonial Revival",
+     16
+    ],
+    [
+     "Second Empire",
+     11
+    ],
+    [
+     "Ranch",
+     8
+    ],
+    [
+     "Victorian Eclectic",
+     8
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "East Princeton Village Historic District",
+    "Four Corners - Goodnow Farm Historic District",
+    "Princeton Center Historic District",
+    "Russell Corner Historic District",
+    "West Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    116,
+    157
+   ],
+   "daysNeverAboveFreezing": 45,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

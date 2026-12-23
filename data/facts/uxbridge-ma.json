@@ -1,0 +1,222 @@
+{
+ "slug": "uxbridge-ma",
+ "name": "Uxbridge",
+ "county": "Worcester County",
+ "region": "Blackstone Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01569"
+ ],
+ "population2020": 14162,
+ "landSqMi": 29.6,
+ "waterSqMi": 0.7,
+ "fromMarlborough": {
+  "miles": 20.2,
+  "direction": "south",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "northbridge-ma",
+   "name": "Northbridge",
+   "miles": 4.7
+  },
+  {
+   "slug": "mendon-ma",
+   "name": "Mendon",
+   "miles": 5.6
+  },
+  {
+   "slug": "douglas-ma",
+   "name": "Douglas",
+   "miles": 5.6
+  },
+  {
+   "slug": "blackstone-ma",
+   "name": "Blackstone",
+   "miles": 5.9
+  },
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 7.2
+  },
+  {
+   "slug": "sutton-ma",
+   "name": "Sutton",
+   "miles": 7.3
+  },
+  {
+   "slug": "upton-ma",
+   "name": "Upton",
+   "miles": 8.2
+  },
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 8.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Tri-River Family Health Center",
+    "type": "hospital-system outpatient multi-specialty center with imaging and laboratory"
+   },
+   {
+    "name": "Uxbridge Dental Center",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Uxbridge Family Dental",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health (Milford Regional)"
+  ],
+  "dominantFacilityType": "hospital-affiliated multi-specialty outpatient center",
+  "medicalCorridors": [],
+  "note": "No assisted living residence confirmed in Uxbridge.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Uxbridge Board of Health",
+  "boardOfHealthUrl": "https://www.uxbridge-ma.gov/board-health"
+ },
+ "measured": {
+  "elevationFt": 248,
+  "milesFromCoast": 38,
+  "housing": {
+   "homes": 5588,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 31,
+   "pctBuiltBefore1960": 40,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 80,
+   "pctSingleFamily": 62,
+   "pctIn2to4FamilyBuildings": 18,
+   "pctByDecade": {
+    "pre1940": 31,
+    "1940s": 3,
+    "1950s": 6,
+    "1960s": 5,
+    "1970s": 9,
+    "1980s": 12,
+    "1990s": 15,
+    "2000s": 9,
+    "2010s": 9,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3486,
+   "attached": 643,
+   "two": 457,
+   "threeFour": 533,
+   "fivePlus": 469,
+   "mobile": 0,
+   "total": 5588
+  },
+  "heating": {
+   "occupiedHomes": 5507,
+   "homes": {
+    "gas": 1862,
+    "bottled": 304,
+    "electric": 639,
+    "oil": 2413,
+    "wood": 32,
+    "solar": 69,
+    "other": 188
+   },
+   "pct": {
+    "gas": 34,
+    "bottled": 6,
+    "electric": 12,
+    "oil": 44,
+    "wood": 1,
+    "solar": 1,
+    "other": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 441100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2018-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 322,
+   "datedBefore1800": 21,
+   "dated1800s": 229,
+   "dated1900to1949": 34,
+   "oldestDatedYear": 1720,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     48
+    ],
+    [
+     "Greek Revival",
+     47
+    ],
+    [
+     "Italianate",
+     19
+    ],
+    [
+     "Colonial Revival",
+     17
+    ],
+    [
+     "Victorian Eclectic",
+     12
+    ],
+    [
+     "Colonial",
+     10
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Uxbridge Common and Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Blackstone Canal Historic District",
+    "Central Woolen Mills District",
+    "Rivulet Mill Complex",
+    "Rogerson's Village Historic District",
+    "Uxbridge Common District",
+    "Waucantuck Mill Complex",
+    "Wheelockville District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    118,
+    157
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

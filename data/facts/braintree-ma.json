@@ -1,0 +1,245 @@
+{
+ "slug": "braintree-ma",
+ "name": "Braintree",
+ "county": "Norfolk County",
+ "region": "South Shore",
+ "municipalType": "city",
+ "zipCodes": [
+  "02184",
+  "02185"
+ ],
+ "population2020": 39143,
+ "landSqMi": 13.8,
+ "waterSqMi": 0.8,
+ "fromMarlborough": {
+  "miles": 29.7,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "weymouth-ma",
+   "name": "Weymouth",
+   "miles": 2.9
+  },
+  {
+   "slug": "randolph-ma",
+   "name": "Randolph",
+   "miles": 3.3
+  },
+  {
+   "slug": "quincy-ma",
+   "name": "Quincy",
+   "miles": 3.8
+  },
+  {
+   "slug": "milton-ma",
+   "name": "Milton",
+   "miles": 4.8
+  },
+  {
+   "slug": "canton-ma",
+   "name": "Canton",
+   "miles": 6.6
+  },
+  {
+   "slug": "stoughton-ma",
+   "name": "Stoughton",
+   "miles": 8.0
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 9.5
+  },
+  {
+   "slug": "norwood-ma",
+   "name": "Norwood",
+   "miles": 10.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Encompass Health Rehabilitation Hospital of Braintree",
+    "type": "inpatient rehabilitation hospital"
+   },
+   {
+    "name": "Atrius Health / Harvard Vanguard Medical Associates Braintree",
+    "type": "large multi-specialty medical office building"
+   },
+   {
+    "name": "South Shore Health Health Express Braintree",
+    "type": "urgent care with on-site x-ray and lab"
+   },
+   {
+    "name": "Family Dentistry of Braintree",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Braintree Dental Group",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Braintree",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Braintree",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "John Scott House",
+    "type": "skilled nursing and rehabilitation center"
+   },
+   {
+    "name": "Sunrise of Braintree",
+    "type": "assisted living residence"
+   },
+   {
+    "name": "Grove Manor Estates",
+    "type": "senior living community with assisted living"
+   }
+  ],
+  "healthSystems": [
+   "South Shore Health",
+   "Encompass Health",
+   "Atrius Health / Optum"
+  ],
+  "dominantFacilityType": "rehabilitation hospital and large multi-specialty outpatient offices",
+  "medicalCorridors": [],
+  "note": "No acute-care hospital in Braintree. New England Sinai Hospital, often associated with Braintree because of the 'Braintree Rehabilitation' brand, was in STOUGHTON and closed permanently in April 2024. Nearest acute hospital is South Shore Hospital in Weymouth.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Braintree Health Division",
+  "boardOfHealthUrl": "https://braintreema.gov/217/Health-Division"
+ },
+ "measured": {
+  "elevationFt": 79,
+  "milesFromCoast": 5,
+  "housing": {
+   "homes": 15163,
+   "typicalYearBuilt": 1957,
+   "pctBuiltBefore1940": 28,
+   "pctBuiltBefore1960": 55,
+   "pctBuiltBefore1980": 75,
+   "pctOwnerOccupied": 78,
+   "pctSingleFamily": 65,
+   "pctIn2to4FamilyBuildings": 9,
+   "pctByDecade": {
+    "pre1940": 28,
+    "1940s": 10,
+    "1950s": 18,
+    "1960s": 10,
+    "1970s": 10,
+    "1980s": 6,
+    "1990s": 5,
+    "2000s": 7,
+    "2010s": 7,
+    "2020s": 0
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 9876,
+   "attached": 566,
+   "two": 794,
+   "threeFour": 588,
+   "fivePlus": 3339,
+   "mobile": 0,
+   "total": 15163
+  },
+  "heating": {
+   "occupiedHomes": 14432,
+   "homes": {
+    "gas": 7393,
+    "bottled": 432,
+    "electric": 1893,
+    "oil": 4532,
+    "wood": 15,
+    "other": 47,
+    "none": 120
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 3,
+    "electric": 13,
+    "oil": 31,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 656800,
+  "utilities": {
+   "electric": "Braintree Electric Light Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 35,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 122,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 744,
+   "datedBefore1800": 26,
+   "dated1800s": 313,
+   "dated1900to1949": 326,
+   "oldestDatedYear": 1663,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     162
+    ],
+    [
+     "Queen Anne",
+     71
+    ],
+    [
+     "Federal",
+     47
+    ],
+    [
+     "Craftsman",
+     47
+    ],
+    [
+     "Victorian Eclectic",
+     45
+    ],
+    [
+     "Greek Revival",
+     42
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Braintree Town Center Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Blue Hills Reservation Parkways"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 105,
+   "frostNightsRange": [
+    77,
+    124
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 51,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,221 @@
+{
+ "slug": "harvard-ma",
+ "name": "Harvard",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01451"
+ ],
+ "population2020": 6851,
+ "landSqMi": 26.4,
+ "waterSqMi": 0.7,
+ "fromMarlborough": {
+  "miles": 11.1,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 3.7
+  },
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 4.4
+  },
+  {
+   "slug": "bolton-ma",
+   "name": "Bolton",
+   "miles": 4.5
+  },
+  {
+   "slug": "lancaster-ma",
+   "name": "Lancaster",
+   "miles": 4.7
+  },
+  {
+   "slug": "littleton-ma",
+   "name": "Littleton",
+   "miles": 5.4
+  },
+  {
+   "slug": "shirley-ma",
+   "name": "Shirley",
+   "miles": 5.5
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 6.4
+  },
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 7.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "White Arch Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Reddy Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Connections Physical Therapy - Harvard",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "No assisted living or memory care in Harvard.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Harvard Board of Health",
+  "boardOfHealthUrl": "https://www.harvard-ma.gov/194/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 405,
+  "milesFromCoast": 34,
+  "housing": {
+   "homes": 2256,
+   "typicalYearBuilt": 1975,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 26,
+   "pctBuiltBefore1980": 59,
+   "pctOwnerOccupied": 89,
+   "pctSingleFamily": 86,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 4,
+    "1950s": 7,
+    "1960s": 15,
+    "1970s": 18,
+    "1980s": 16,
+    "1990s": 8,
+    "2000s": 5,
+    "2010s": 10,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1931,
+   "attached": 96,
+   "two": 0,
+   "threeFour": 61,
+   "fivePlus": 168,
+   "mobile": 0,
+   "total": 2256
+  },
+  "heating": {
+   "occupiedHomes": 2073,
+   "homes": {
+    "gas": 321,
+    "bottled": 207,
+    "electric": 234,
+    "oil": 1132,
+    "wood": 46,
+    "solar": 17,
+    "other": 86,
+    "none": 30
+   },
+   "pct": {
+    "gas": 15,
+    "bottled": 10,
+    "electric": 11,
+    "oil": 55,
+    "wood": 2,
+    "solar": 1,
+    "other": 4,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 833600,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2025-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 116,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 411,
+   "datedBefore1800": 49,
+   "dated1800s": 134,
+   "dated1900to1949": 146,
+   "oldestDatedYear": 1668,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     87
+    ],
+    [
+     "Federal",
+     39
+    ],
+    [
+     "Greek Revival",
+     39
+    ],
+    [
+     "Colonial",
+     15
+    ],
+    [
+     "Victorian Eclectic",
+     14
+    ],
+    [
+     "Georgian",
+     13
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Fort Devens Historic District",
+    "Harvard Common Historic District",
+    "Harvard Shaker Village Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Fort Devens Historic District",
+    "Fruitlands Museum Historic District",
+    "Harvard Center Historic District",
+    "Harvard Shaker Village Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 133,
+   "frostNightsRange": [
+    110,
+    156
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

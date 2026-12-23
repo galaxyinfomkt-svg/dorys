@@ -1,0 +1,225 @@
+{
+ "slug": "watertown-ma",
+ "name": "Watertown",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "city",
+ "zipCodes": [
+  "02471",
+  "02472",
+  "02477"
+ ],
+ "population2020": 35329,
+ "landSqMi": 4.0,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 19.2,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "belmont-ma",
+   "name": "Belmont",
+   "miles": 1.8
+  },
+  {
+   "slug": "newton-ma",
+   "name": "Newton",
+   "miles": 3.0
+  },
+  {
+   "slug": "cambridge-ma",
+   "name": "Cambridge",
+   "miles": 3.1
+  },
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 3.5
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 3.5
+  },
+  {
+   "slug": "brookline-ma",
+   "name": "Brookline",
+   "miles": 3.6
+  },
+  {
+   "slug": "somerville-ma",
+   "name": "Somerville",
+   "miles": 4.2
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 5.1
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Beth Israel Lahey Health Care Center — Watertown",
+    "type": "multispecialty outpatient center with urgent care"
+   },
+   {
+    "name": "Atrius Health Watertown",
+    "type": "large multi-specialty medical office building"
+   },
+   {
+    "name": "Eilers Family Dental (Watertown Family Dental)",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Greater Boston Dental Center",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Beth Israel Lahey Health",
+   "Mount Auburn Hospital",
+   "Atrius Health / Optum"
+  ],
+  "dominantFacilityType": "multispecialty outpatient centers",
+  "medicalCorridors": [],
+  "note": "No hospital in Watertown. The BILH multispecialty site opened August 2024 and added urgent care in May 2025 — new, growing infrastructure. Nearest hospital is Mount Auburn in Cambridge.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Watertown Health Department (Public Health)",
+  "boardOfHealthUrl": "https://www.watertown-ma.gov/184/Health"
+ },
+ "measured": {
+  "elevationFt": 63,
+  "milesFromCoast": 12,
+  "housing": {
+   "homes": 17206,
+   "typicalYearBuilt": 1947,
+   "pctBuiltBefore1940": 44,
+   "pctBuiltBefore1960": 63,
+   "pctBuiltBefore1980": 78,
+   "pctOwnerOccupied": 48,
+   "pctSingleFamily": 17,
+   "pctIn2to4FamilyBuildings": 43,
+   "pctByDecade": {
+    "pre1940": 44,
+    "1940s": 9,
+    "1950s": 10,
+    "1960s": 8,
+    "1970s": 6,
+    "1980s": 8,
+    "1990s": 2,
+    "2000s": 5,
+    "2010s": 6,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 2960,
+   "attached": 1764,
+   "two": 5969,
+   "threeFour": 1366,
+   "fivePlus": 5147,
+   "mobile": 0,
+   "total": 17206
+  },
+  "heating": {
+   "occupiedHomes": 16371,
+   "homes": {
+    "gas": 10984,
+    "bottled": 576,
+    "electric": 2403,
+    "oil": 2068,
+    "coal": 67,
+    "wood": 53,
+    "solar": 19,
+    "other": 160,
+    "none": 41
+   },
+   "pct": {
+    "gas": 67,
+    "bottled": 4,
+    "electric": 15,
+    "oil": 13,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 784600,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": "2023-07-10",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1375,
+   "datedBefore1800": 62,
+   "dated1800s": 555,
+   "dated1900to1949": 657,
+   "oldestDatedYear": 1642,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     237
+    ],
+    [
+     "Queen Anne",
+     124
+    ],
+    [
+     "Craftsman",
+     65
+    ],
+    [
+     "Victorian Eclectic",
+     55
+    ],
+    [
+     "Greek Revival",
+     48
+    ],
+    [
+     "Italianate",
+     38
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Watertown Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Charles River Reservation Parkways",
+    "Watertown Arsenal Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 118,
+   "frostNightsRange": [
+    95,
+    138
+   ],
+   "daysNeverAboveFreezing": 26,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

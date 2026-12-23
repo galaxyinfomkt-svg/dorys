@@ -1,0 +1,239 @@
+{
+ "slug": "woburn-ma",
+ "name": "Woburn",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "city",
+ "zipCodes": [
+  "01801",
+  "01807",
+  "01808",
+  "01813",
+  "01815",
+  "01888"
+ ],
+ "population2020": 40876,
+ "landSqMi": 12.6,
+ "waterSqMi": 0.3,
+ "fromMarlborough": {
+  "miles": 22.6,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 2.5
+  },
+  {
+   "slug": "burlington-ma",
+   "name": "Burlington",
+   "miles": 2.6
+  },
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 3.1
+  },
+  {
+   "slug": "reading-ma",
+   "name": "Reading",
+   "miles": 4.1
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 4.7
+  },
+  {
+   "slug": "arlington-ma",
+   "name": "Arlington",
+   "miles": 4.9
+  },
+  {
+   "slug": "lexington-ma",
+   "name": "Lexington",
+   "miles": 4.9
+  },
+  {
+   "slug": "medford-ma",
+   "name": "Medford",
+   "miles": 5.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Encompass Health Rehabilitation Hospital of New England",
+    "type": "inpatient rehabilitation hospital"
+   },
+   {
+    "name": "Winchester Hospital Outpatient Center at Unicorn Park",
+    "type": "hospital outpatient center"
+   },
+   {
+    "name": "Winchester Hospital Woburn Outpatient Center at Cummings Park",
+    "type": "hospital outpatient center and urgent care"
+   },
+   {
+    "name": "Mass General Brigham Urgent Care, Woburn",
+    "type": "urgent care center"
+   },
+   {
+    "name": "Woburn Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Woburn Dentistry",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Encompass Health",
+   "Beth Israel Lahey Health",
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "inpatient rehabilitation hospital plus office-park outpatient and urgent care centers — no acute care hospital in the city",
+  "medicalCorridors": [
+   "Unicorn Park Drive",
+   "Cummings Park"
+  ],
+  "note": "Woburn has NO acute care hospital — the acute hospital serving it, Winchester Hospital, is in neighbouring Winchester. Woburn's own inpatient facility is Encompass Health Rehabilitation Hospital of New England, formerly New England Rehabilitation Hospital; use the Encompass name.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Woburn Board of Health / Health Department",
+  "boardOfHealthUrl": "https://woburnma.gov/government/health/"
+ },
+ "measured": {
+  "elevationFt": 100,
+  "milesFromCoast": 12,
+  "housing": {
+   "homes": 17045,
+   "typicalYearBuilt": 1968,
+   "pctBuiltBefore1940": 19,
+   "pctBuiltBefore1960": 41,
+   "pctBuiltBefore1980": 63,
+   "pctOwnerOccupied": 56,
+   "pctSingleFamily": 47,
+   "pctIn2to4FamilyBuildings": 19,
+   "pctByDecade": {
+    "pre1940": 19,
+    "1940s": 4,
+    "1950s": 19,
+    "1960s": 11,
+    "1970s": 10,
+    "1980s": 14,
+    "1990s": 10,
+    "2000s": 5,
+    "2010s": 6,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7932,
+   "attached": 1552,
+   "two": 2212,
+   "threeFour": 1077,
+   "fivePlus": 4254,
+   "mobile": 18,
+   "total": 17045
+  },
+  "heating": {
+   "occupiedHomes": 16432,
+   "homes": {
+    "gas": 8316,
+    "bottled": 538,
+    "electric": 2723,
+    "oil": 4686,
+    "solar": 38,
+    "other": 118,
+    "none": 13
+   },
+   "pct": {
+    "gas": 51,
+    "bottled": 3,
+    "electric": 17,
+    "oil": 29,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 673500,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 841,
+   "datedBefore1800": 29,
+   "dated1800s": 492,
+   "dated1900to1949": 242,
+   "oldestDatedYear": 1642,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     99
+    ],
+    [
+     "Italianate",
+     93
+    ],
+    [
+     "Queen Anne",
+     90
+    ],
+    [
+     "Greek Revival",
+     68
+    ],
+    [
+     "Victorian Eclectic",
+     49
+    ],
+    [
+     "Craftsman",
+     34
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Baldwin Homestead Historic District",
+    "Expanded Baldwin Homestead Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Baldwin Homestead Historic District",
+    "Middlesex Canal",
+    "Middlesex Canal Historic and Archaeological District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 124,
+   "frostNightsRange": [
+    101,
+    143
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

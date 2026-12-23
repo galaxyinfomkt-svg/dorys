@@ -1,0 +1,237 @@
+{
+ "slug": "marlborough-ma",
+ "name": "Marlborough",
+ "county": "Middlesex County",
+ "region": "MetroWest",
+ "municipalType": "city",
+ "zipCodes": [
+  "01752"
+ ],
+ "population2020": 41793,
+ "landSqMi": 20.9,
+ "waterSqMi": 1.2,
+ "fromMarlborough": {
+  "miles": 0.4,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "hudson-ma",
+   "name": "Hudson",
+   "miles": 2.7
+  },
+  {
+   "slug": "southborough-ma",
+   "name": "Southborough",
+   "miles": 3.6
+  },
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 5.1
+  },
+  {
+   "slug": "northborough-ma",
+   "name": "Northborough",
+   "miles": 5.4
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 5.8
+  },
+  {
+   "slug": "framingham-ma",
+   "name": "Framingham",
+   "miles": 6.4
+  },
+  {
+   "slug": "westborough-ma",
+   "name": "Westborough",
+   "miles": 6.5
+  },
+  {
+   "slug": "bolton-ma",
+   "name": "Bolton",
+   "miles": 6.8
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "UMass Memorial Medical Center — Marlborough Campus",
+    "type": "acute care community hospital campus with 24/7 emergency department"
+   },
+   {
+    "name": "UMass Memorial Medical Group — Marlborough Primary Care",
+    "type": "primary care practice"
+   },
+   {
+    "name": "Fresenius Medical Care of Marlborough",
+    "type": "outpatient dialysis center"
+   },
+   {
+    "name": "Paglia Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Metrowest Dental Center",
+    "type": "general dental practice"
+   },
+   {
+    "name": "FYZICAL Therapy & Balance Centers - Marlborough",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Marlborough",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "UMass Memorial Health"
+  ],
+  "dominantFacilityType": "community acute care hospital campus with a surrounding cluster of independent medical and specialty offices",
+  "medicalCorridors": [
+   "Union Street"
+  ],
+  "note": "NAMING MATTERS — this is the company's home city. The facility is officially 'UMass Memorial Medical Center – Marlborough Campus' on Union Street; the former Marlborough Hospital became a licensed campus of UMass Memorial. Safest copy is 'UMass Memorial Medical Center – Marlborough Campus (formerly Marlborough Hospital)'. Nashoba Valley Medical Center in nearby Ayer closed in August 2024 — never reference it.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Marlborough Board of Health",
+  "boardOfHealthUrl": "https://www.marlborough-ma.gov/370/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 391,
+  "milesFromCoast": 30,
+  "housing": {
+   "homes": 17247,
+   "typicalYearBuilt": 1974,
+   "pctBuiltBefore1940": 21,
+   "pctBuiltBefore1960": 30,
+   "pctBuiltBefore1980": 57,
+   "pctOwnerOccupied": 56,
+   "pctSingleFamily": 44,
+   "pctIn2to4FamilyBuildings": 17,
+   "pctByDecade": {
+    "pre1940": 21,
+    "1940s": 2,
+    "1950s": 7,
+    "1960s": 15,
+    "1970s": 11,
+    "1980s": 16,
+    "1990s": 11,
+    "2000s": 7,
+    "2010s": 7,
+    "2020s": 2
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7513,
+   "attached": 1271,
+   "two": 1620,
+   "threeFour": 1350,
+   "fivePlus": 4941,
+   "mobile": 552,
+   "total": 17247
+  },
+  "heating": {
+   "occupiedHomes": 16665,
+   "homes": {
+    "gas": 10174,
+    "bottled": 559,
+    "electric": 3682,
+    "oil": 1860,
+    "wood": 31,
+    "solar": 11,
+    "other": 174,
+    "none": 174
+   },
+   "pct": {
+    "gas": 61,
+    "bottled": 3,
+    "electric": 22,
+    "oil": 11,
+    "other": 1,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 513100,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1217,
+   "datedBefore1800": 55,
+   "dated1800s": 817,
+   "dated1900to1949": 292,
+   "oldestDatedYear": 1657,
+   "stylesMostRecorded": [
+    [
+     "Queen Anne",
+     179
+    ],
+    [
+     "Italianate",
+     126
+    ],
+    [
+     "Colonial Revival",
+     121
+    ],
+    [
+     "Victorian Eclectic",
+     89
+    ],
+    [
+     "Greek Revival",
+     84
+    ],
+    [
+     "Bungalow",
+     53
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Monument Square Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Marlborough Center Historic District",
+    "Pleasant Street Historic District",
+    "Wachusett Aqueduct Linear District",
+    "West Main Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    115,
+    155
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

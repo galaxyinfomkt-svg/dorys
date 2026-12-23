@@ -1,0 +1,204 @@
+{
+ "slug": "boylston-ma",
+ "name": "Boylston",
+ "county": "Worcester County",
+ "region": "Central Massachusetts",
+ "municipalType": "town",
+ "zipCodes": [
+  "01505"
+ ],
+ "population2020": 4849,
+ "landSqMi": 16.1,
+ "waterSqMi": 3.7,
+ "fromMarlborough": {
+  "miles": 8.4,
+  "direction": "west",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "west-boylston-ma",
+   "name": "West Boylston",
+   "miles": 3.7
+  },
+  {
+   "slug": "clinton-ma",
+   "name": "Clinton",
+   "miles": 4.1
+  },
+  {
+   "slug": "northborough-ma",
+   "name": "Northborough",
+   "miles": 4.2
+  },
+  {
+   "slug": "berlin-ma",
+   "name": "Berlin",
+   "miles": 4.7
+  },
+  {
+   "slug": "shrewsbury-ma",
+   "name": "Shrewsbury",
+   "miles": 4.9
+  },
+  {
+   "slug": "sterling-ma",
+   "name": "Sterling",
+   "miles": 7.1
+  },
+  {
+   "slug": "holden-ma",
+   "name": "Holden",
+   "miles": 7.5
+  },
+  {
+   "slug": "worcester-ma",
+   "name": "Worcester",
+   "miles": 7.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Refresh Dental Massachusetts",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Highbar Physical Therapy - Boylston",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [],
+  "dominantFacilityType": "no significant healthcare infrastructure",
+  "medicalCorridors": [],
+  "note": "Everything branded 'Boylston' is elsewhere — The Residence at Boylston Place is in Brookline, and the nursing and assisted living stock is in West Boylston, Shrewsbury and Worcester.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Boylston Board of Health",
+  "boardOfHealthUrl": "https://www.boylston-ma.gov/government/board_of_health/index.php"
+ },
+ "measured": {
+  "elevationFt": 385,
+  "milesFromCoast": 38,
+  "housing": {
+   "homes": 1998,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 10,
+   "pctBuiltBefore1960": 30,
+   "pctBuiltBefore1980": 56,
+   "pctOwnerOccupied": 79,
+   "pctSingleFamily": 85,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 10,
+    "1940s": 4,
+    "1950s": 16,
+    "1960s": 8,
+    "1970s": 19,
+    "1980s": 10,
+    "1990s": 11,
+    "2000s": 8,
+    "2010s": 10,
+    "2020s": 4
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 1700,
+   "attached": 151,
+   "two": 58,
+   "threeFour": 30,
+   "fivePlus": 59,
+   "mobile": 0,
+   "total": 1998
+  },
+  "heating": {
+   "occupiedHomes": 1966,
+   "homes": {
+    "gas": 374,
+    "bottled": 119,
+    "electric": 220,
+    "oil": 1196,
+    "wood": 57
+   },
+   "pct": {
+    "gas": 19,
+    "bottled": 6,
+    "electric": 11,
+    "oil": 61,
+    "wood": 3
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 578600,
+  "utilities": {
+   "electric": "Boylston Municipal Light Department",
+   "gas": "Eversource Energy (NSTAR Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": true,
+   "stretch": null,
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 66,
+   "datedBefore1800": 23,
+   "dated1800s": 22,
+   "dated1900to1949": 17,
+   "oldestDatedYear": 1630,
+   "stylesMostRecorded": [
+    [
+     "Federal",
+     15
+    ],
+    [
+     "Greek Revival",
+     7
+    ],
+    [
+     "Colonial Revival",
+     5
+    ],
+    [
+     "Bungalow",
+     4
+    ],
+    [
+     "Craftsman",
+     4
+    ],
+    [
+     "Georgian",
+     3
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Boylston Historic District"
+   ],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 136,
+   "frostNightsRange": [
+    114,
+    157
+   ],
+   "daysNeverAboveFreezing": 31,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 47,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

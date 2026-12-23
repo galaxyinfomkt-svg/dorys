@@ -1,0 +1,231 @@
+{
+ "slug": "medway-ma",
+ "name": "Medway",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02053"
+ ],
+ "population2020": 13115,
+ "landSqMi": 11.5,
+ "waterSqMi": 0.1,
+ "fromMarlborough": {
+  "miles": 14.5,
+  "direction": "southeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "holliston-ma",
+   "name": "Holliston",
+   "miles": 3.0
+  },
+  {
+   "slug": "millis-ma",
+   "name": "Millis",
+   "miles": 3.6
+  },
+  {
+   "slug": "milford-ma",
+   "name": "Milford",
+   "miles": 4.7
+  },
+  {
+   "slug": "franklin-ma",
+   "name": "Franklin",
+   "miles": 5.0
+  },
+  {
+   "slug": "hopedale-ma",
+   "name": "Hopedale",
+   "miles": 5.7
+  },
+  {
+   "slug": "norfolk-ma",
+   "name": "Norfolk",
+   "miles": 5.9
+  },
+  {
+   "slug": "bellingham-ma",
+   "name": "Bellingham",
+   "miles": 5.9
+  },
+  {
+   "slug": "sherborn-ma",
+   "name": "Sherborn",
+   "miles": 6.0
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Whitney Place at Medway",
+    "type": "assisted living and memory care"
+   },
+   {
+    "name": "Milford Regional Urgent Care in Medway",
+    "type": "urgent care center"
+   },
+   {
+    "name": "Milford Regional Diagnostic Imaging in Medway",
+    "type": "outpatient imaging"
+   },
+   {
+    "name": "Medway Family Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Thomas P.A. Carchidi, D.M.D. General Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical Therapy - Medway",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Connections Physical Therapy - Medway",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "SALMON Health and Retirement",
+   "UMass Memorial Health (Milford Regional)"
+  ],
+  "dominantFacilityType": "senior living plus a hospital-affiliated outpatient cluster",
+  "medicalCorridors": [],
+  "note": "The Main Street medical office building houses family medicine, pediatrics, women's health and sports medicine, all Milford Regional.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Medway Board of Health",
+  "boardOfHealthUrl": "https://medwayma.gov/departments/board-of-health/"
+ },
+ "measured": {
+  "elevationFt": 192,
+  "milesFromCoast": 25,
+  "housing": {
+   "homes": 4768,
+   "typicalYearBuilt": 1976,
+   "pctBuiltBefore1940": 19,
+   "pctBuiltBefore1960": 32,
+   "pctBuiltBefore1980": 54,
+   "pctOwnerOccupied": 86,
+   "pctSingleFamily": 81,
+   "pctIn2to4FamilyBuildings": 7,
+   "pctByDecade": {
+    "pre1940": 19,
+    "1940s": 2,
+    "1950s": 11,
+    "1960s": 10,
+    "1970s": 11,
+    "1980s": 20,
+    "1990s": 16,
+    "2000s": 5,
+    "2010s": 4,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3851,
+   "attached": 182,
+   "two": 162,
+   "threeFour": 180,
+   "fivePlus": 385,
+   "mobile": 8,
+   "total": 4768
+  },
+  "heating": {
+   "occupiedHomes": 4744,
+   "homes": {
+    "gas": 2283,
+    "bottled": 140,
+    "electric": 479,
+    "oil": 1777,
+    "wood": 33,
+    "other": 32
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 3,
+    "electric": 10,
+    "oil": 37,
+    "wood": 1,
+    "other": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 617300,
+  "utilities": {
+   "electric": "Eversource Energy (NSTAR Electric)",
+   "gas": "Eversource Energy (EGMA)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-07-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 120,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 405,
+   "datedBefore1800": 32,
+   "dated1800s": 318,
+   "dated1900to1949": 43,
+   "oldestDatedYear": 1730,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     85
+    ],
+    [
+     "Italianate",
+     75
+    ],
+    [
+     "Federal",
+     44
+    ],
+    [
+     "Colonial Revival",
+     18
+    ],
+    [
+     "Victorian Eclectic",
+     13
+    ],
+    [
+     "Queen Anne",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Evergreen Cemetery",
+    "Medway Village Historic District",
+    "Rabbit Hill Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 137,
+   "frostNightsRange": [
+    120,
+    159
+   ],
+   "daysNeverAboveFreezing": 22,
+   "nightsAtOrBelowZeroF": 4,
+   "precipitationInches": 50,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,216 @@
+{
+ "slug": "littleton-ma",
+ "name": "Littleton",
+ "county": "Middlesex County",
+ "region": "Nashoba Valley",
+ "municipalType": "town",
+ "zipCodes": [
+  "01460"
+ ],
+ "population2020": 10141,
+ "landSqMi": 16.5,
+ "waterSqMi": 1.0,
+ "fromMarlborough": {
+  "miles": 13.5,
+  "direction": "north",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "boxborough-ma",
+   "name": "Boxborough",
+   "miles": 3.8
+  },
+  {
+   "slug": "westford-ma",
+   "name": "Westford",
+   "miles": 4.3
+  },
+  {
+   "slug": "acton-ma",
+   "name": "Acton",
+   "miles": 4.5
+  },
+  {
+   "slug": "ayer-ma",
+   "name": "Ayer",
+   "miles": 4.8
+  },
+  {
+   "slug": "harvard-ma",
+   "name": "Harvard",
+   "miles": 5.4
+  },
+  {
+   "slug": "groton-ma",
+   "name": "Groton",
+   "miles": 6.5
+  },
+  {
+   "slug": "carlisle-ma",
+   "name": "Carlisle",
+   "miles": 6.6
+  },
+  {
+   "slug": "stow-ma",
+   "name": "Stow",
+   "miles": 7.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Emerson Health Urgent Care Littleton",
+    "type": "urgent care center"
+   },
+   {
+    "name": "Life Care Center of Nashoba Valley",
+    "type": "skilled nursing facility"
+   },
+   {
+    "name": "Nashoba Family Dentists",
+    "type": "general dental practice"
+   },
+   {
+    "name": "KINISI Physical Therapy & Sports Performance - Littleton",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Emerson Health",
+   "Life Care Centers of America"
+  ],
+  "dominantFacilityType": "urgent care and skilled nursing",
+  "medicalCorridors": [],
+  "note": "No assisted living, memory care or dialysis in Littleton.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Littleton Health Department",
+  "boardOfHealthUrl": "https://www.littletonma.org/1174/Health-Department"
+ },
+ "measured": {
+  "elevationFt": 215,
+  "milesFromCoast": 30,
+  "housing": {
+   "homes": 3975,
+   "typicalYearBuilt": 1977,
+   "pctBuiltBefore1940": 16,
+   "pctBuiltBefore1960": 39,
+   "pctBuiltBefore1980": 52,
+   "pctOwnerOccupied": 84,
+   "pctSingleFamily": 84,
+   "pctIn2to4FamilyBuildings": 3,
+   "pctByDecade": {
+    "pre1940": 16,
+    "1940s": 7,
+    "1950s": 16,
+    "1960s": 6,
+    "1970s": 7,
+    "1980s": 8,
+    "1990s": 11,
+    "2000s": 13,
+    "2010s": 12,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 3330,
+   "attached": 121,
+   "two": 34,
+   "threeFour": 66,
+   "fivePlus": 344,
+   "mobile": 80,
+   "total": 3975
+  },
+  "heating": {
+   "occupiedHomes": 3804,
+   "homes": {
+    "gas": 1638,
+    "bottled": 473,
+    "electric": 380,
+    "oil": 1184,
+    "wood": 87,
+    "solar": 19,
+    "other": 18,
+    "none": 5
+   },
+   "pct": {
+    "gas": 43,
+    "bottled": 12,
+    "electric": 10,
+    "oil": 31,
+    "wood": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 658300,
+  "utilities": {
+   "electric": "Littleton Electric Light & Water Department",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2016-01-01",
+   "specialized": null,
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 117,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 353,
+   "datedBefore1800": 43,
+   "dated1800s": 164,
+   "dated1900to1949": 100,
+   "oldestDatedYear": 1676,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     43
+    ],
+    [
+     "Victorian Eclectic",
+     39
+    ],
+    [
+     "Greek Revival",
+     38
+    ],
+    [
+     "Federal",
+     33
+    ],
+    [
+     "Italianate",
+     17
+    ],
+    [
+     "Colonial",
+     12
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 139,
+   "frostNightsRange": [
+    116,
+    159
+   ],
+   "daysNeverAboveFreezing": 29,
+   "nightsAtOrBelowZeroF": 5,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

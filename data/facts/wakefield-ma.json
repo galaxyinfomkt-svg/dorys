@@ -1,0 +1,217 @@
+{
+ "slug": "wakefield-ma",
+ "name": "Wakefield",
+ "county": "Middlesex County",
+ "region": "Greater Boston",
+ "municipalType": "town",
+ "zipCodes": [
+  "01880"
+ ],
+ "population2020": 27090,
+ "landSqMi": 7.4,
+ "waterSqMi": 0.6,
+ "fromMarlborough": {
+  "miles": 27.2,
+  "direction": "northeast",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "stoneham-ma",
+   "name": "Stoneham",
+   "miles": 2.7
+  },
+  {
+   "slug": "reading-ma",
+   "name": "Reading",
+   "miles": 3.0
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 3.4
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 3.6
+  },
+  {
+   "slug": "woburn-ma",
+   "name": "Woburn",
+   "miles": 4.7
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 5.2
+  },
+  {
+   "slug": "peabody-ma",
+   "name": "Peabody",
+   "miles": 5.2
+  },
+  {
+   "slug": "winchester-ma",
+   "name": "Winchester",
+   "miles": 5.4
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Tufts Medical Center Community Care — Wakefield",
+    "type": "primary care, OB/GYN, general surgery and dermatology group practice"
+   },
+   {
+    "name": "Wakefield Family Dental Center",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Great Pond Dental",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Tufts Medicine"
+  ],
+  "dominantFacilityType": "community physician group practices",
+  "medicalCorridors": [],
+  "note": "NAMING TRAP: despite the name, MelroseWakefield Hospital is physically in MELROSE. Wakefield itself has no hospital.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Wakefield Board of Health",
+  "boardOfHealthUrl": "https://www.wakefieldma.gov/205/Board-of-Health"
+ },
+ "measured": {
+  "elevationFt": 102,
+  "milesFromCoast": 9,
+  "housing": {
+   "homes": 11750,
+   "typicalYearBuilt": 1956,
+   "pctBuiltBefore1940": 32,
+   "pctBuiltBefore1960": 57,
+   "pctBuiltBefore1980": 71,
+   "pctOwnerOccupied": 71,
+   "pctSingleFamily": 54,
+   "pctIn2to4FamilyBuildings": 21,
+   "pctByDecade": {
+    "pre1940": 32,
+    "1940s": 9,
+    "1950s": 16,
+    "1960s": 8,
+    "1970s": 6,
+    "1980s": 8,
+    "1990s": 4,
+    "2000s": 8,
+    "2010s": 8,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 6327,
+   "attached": 560,
+   "two": 1654,
+   "threeFour": 811,
+   "fivePlus": 2388,
+   "mobile": 10,
+   "total": 11750
+  },
+  "heating": {
+   "occupiedHomes": 11270,
+   "homes": {
+    "gas": 5462,
+    "bottled": 235,
+    "electric": 1681,
+    "oil": 3752,
+    "wood": 41,
+    "other": 34,
+    "none": 65
+   },
+   "pct": {
+    "gas": 48,
+    "bottled": 2,
+    "electric": 15,
+    "oil": 33,
+    "none": 1
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 723500,
+  "utilities": {
+   "electric": "Wakefield Municipal Light Department",
+   "gas": "Wakefield Municipal Light Department, National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2021-07-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 118,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 407,
+   "datedBefore1800": 39,
+   "dated1800s": 242,
+   "dated1900to1949": 110,
+   "oldestDatedYear": 1644,
+   "stylesMostRecorded": [
+    [
+     "Greek Revival",
+     66
+    ],
+    [
+     "Federal",
+     52
+    ],
+    [
+     "Italianate",
+     51
+    ],
+    [
+     "Queen Anne",
+     50
+    ],
+    [
+     "Colonial Revival",
+     47
+    ],
+    [
+     "Craftsman",
+     30
+    ]
+   ],
+   "localHistoricDistricts": [],
+   "nationalRegisterDistricts": [
+    "Breakheart Reservation Parkways",
+    "Church - Lafayette Streets Historic District",
+    "Common Historic District",
+    "Wakefield Park Historic District",
+    "Wakefield Rattan Company",
+    "Yale Avenue Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 117,
+   "frostNightsRange": [
+    97,
+    135
+   ],
+   "daysNeverAboveFreezing": 27,
+   "nightsAtOrBelowZeroF": 2,
+   "precipitationInches": 49,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

@@ -1,0 +1,252 @@
+{
+ "slug": "salem-ma",
+ "name": "Salem",
+ "county": "Essex County",
+ "region": "North Shore",
+ "municipalType": "city",
+ "zipCodes": [
+  "01970",
+  "01971"
+ ],
+ "population2020": 44480,
+ "landSqMi": 8.3,
+ "waterSqMi": 10.0,
+ "fromMarlborough": {
+  "miles": 35.0,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "lynn-ma",
+   "name": "Lynn",
+   "miles": 3.7
+  },
+  {
+   "slug": "peabody-ma",
+   "name": "Peabody",
+   "miles": 4.4
+  },
+  {
+   "slug": "beverly-ma",
+   "name": "Beverly",
+   "miles": 4.9
+  },
+  {
+   "slug": "danvers-ma",
+   "name": "Danvers",
+   "miles": 5.8
+  },
+  {
+   "slug": "saugus-ma",
+   "name": "Saugus",
+   "miles": 6.3
+  },
+  {
+   "slug": "wakefield-ma",
+   "name": "Wakefield",
+   "miles": 8.5
+  },
+  {
+   "slug": "melrose-ma",
+   "name": "Melrose",
+   "miles": 8.7
+  },
+  {
+   "slug": "malden-ma",
+   "name": "Malden",
+   "miles": 9.5
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Salem Hospital",
+    "type": "acute care community teaching hospital, Level III trauma center"
+   },
+   {
+    "name": "Mass General Brigham, Salem, 55 Highland — Specialty Care",
+    "type": "specialty outpatient practice"
+   },
+   {
+    "name": "Mass General Brigham, Salem, 331 Highland — Internal Medicine",
+    "type": "primary care practice"
+   },
+   {
+    "name": "Fisher and Orfaly Dental",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Garber Salem Family Dentistry",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Professional Physical & Hand Therapy - Salem",
+    "type": "outpatient physical therapy clinic"
+   },
+   {
+    "name": "Bay State Physical Therapy - Salem",
+    "type": "outpatient physical therapy clinic"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "regional acute care hospital anchoring a dense Highland Avenue physician-office cluster",
+  "medicalCorridors": [
+   "Highland Avenue"
+  ],
+  "note": "Salem Hospital is the former North Shore Medical Center, a Mass General Brigham member since 1996 and operating normally. The emergency department is at a separate address on Dove Avenue.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Salem Health",
+  "boardOfHealthUrl": "https://www.salemma.gov/281/Health"
+ },
+ "measured": {
+  "elevationFt": 14,
+  "milesFromCoast": 2,
+  "housing": {
+   "homes": 21492,
+   "typicalYearBuilt": 1938,
+   "pctBuiltBefore1940": 51,
+   "pctBuiltBefore1960": 61,
+   "pctBuiltBefore1980": 76,
+   "pctOwnerOccupied": 50,
+   "pctSingleFamily": 24,
+   "pctIn2to4FamilyBuildings": 38,
+   "pctByDecade": {
+    "pre1940": 51,
+    "1940s": 4,
+    "1950s": 6,
+    "1960s": 8,
+    "1970s": 8,
+    "1980s": 10,
+    "1990s": 3,
+    "2000s": 7,
+    "2010s": 3,
+    "2020s": 1
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 5145,
+   "attached": 1320,
+   "two": 3743,
+   "threeFour": 4417,
+   "fivePlus": 6862,
+   "mobile": 5,
+   "total": 21492
+  },
+  "heating": {
+   "occupiedHomes": 20267,
+   "homes": {
+    "gas": 11117,
+    "bottled": 238,
+    "electric": 5078,
+    "oil": 3384,
+    "wood": 35,
+    "other": 75,
+    "none": 340
+   },
+   "pct": {
+    "gas": 55,
+    "bottled": 1,
+    "electric": 25,
+    "oil": 17,
+    "none": 2
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 542800,
+  "utilities": {
+   "electric": "National Grid (Massachusetts Electric)",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": false,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2011-01-01",
+   "specialized": "2024-07-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 50,
+   "flatRoofSnowPsf": 30,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 4251,
+   "datedBefore1800": 212,
+   "dated1800s": 2197,
+   "dated1900to1949": 1543,
+   "oldestDatedYear": 1637,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     698
+    ],
+    [
+     "Federal",
+     518
+    ],
+    [
+     "Victorian Eclectic",
+     500
+    ],
+    [
+     "Italianate",
+     428
+    ],
+    [
+     "Greek Revival",
+     401
+    ],
+    [
+     "Queen Anne",
+     295
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Derby Street Local Historic District",
+    "House of Seven Gables Historic District",
+    "Lafayette Street Historic District",
+    "McIntire Historic District",
+    "Pickering House and Barn",
+    "Salem Common",
+    "Salem Maritime National Historic Site",
+    "The House of the Seven Gables Historic District",
+    "Washington Square Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Bakers Island Light Station",
+    "Bridge Street Neck Historic District",
+    "Charter Street Historic District",
+    "Chestnut Street Historic District",
+    "Chestnut Street Historic District Enlarged",
+    "Crombie Street Historic District",
+    "Derby Waterfront Historic District",
+    "Downtown Salem Historic District",
+    "Essex County Court Building Complex",
+    "Essex County Jailkeeper's House and Jail",
+    "Essex Institute Historic District",
+    "Federal Street Historic District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 103,
+   "frostNightsRange": [
+    72,
+    120
+   ],
+   "daysNeverAboveFreezing": 24,
+   "nightsAtOrBelowZeroF": 1,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}

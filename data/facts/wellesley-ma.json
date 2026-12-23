@@ -1,0 +1,225 @@
+{
+ "slug": "wellesley-ma",
+ "name": "Wellesley",
+ "county": "Norfolk County",
+ "region": "MetroWest",
+ "municipalType": "town",
+ "zipCodes": [
+  "02482"
+ ],
+ "population2020": 29550,
+ "landSqMi": 10.0,
+ "waterSqMi": 0.5,
+ "fromMarlborough": {
+  "miles": 14.0,
+  "direction": "east",
+  "note": "straight line from our Marlborough base"
+ },
+ "nearbyServed": [
+  {
+   "slug": "needham-ma",
+   "name": "Needham",
+   "miles": 2.7
+  },
+  {
+   "slug": "natick-ma",
+   "name": "Natick",
+   "miles": 3.7
+  },
+  {
+   "slug": "weston-ma",
+   "name": "Weston",
+   "miles": 3.9
+  },
+  {
+   "slug": "newton-ma",
+   "name": "Newton",
+   "miles": 4.2
+  },
+  {
+   "slug": "dover-ma",
+   "name": "Dover",
+   "miles": 5.0
+  },
+  {
+   "slug": "wayland-ma",
+   "name": "Wayland",
+   "miles": 5.5
+  },
+  {
+   "slug": "waltham-ma",
+   "name": "Waltham",
+   "miles": 6.1
+  },
+  {
+   "slug": "dedham-ma",
+   "name": "Dedham",
+   "miles": 6.7
+  }
+ ],
+ "healthcareSettings": {
+  "facilities": [
+   {
+    "name": "Newton-Wellesley Outpatient Surgery Center",
+    "type": "ambulatory surgery center"
+   },
+   {
+    "name": "Newton-Wellesley Ambulatory Care Center — Wellesley",
+    "type": "ambulatory care center"
+   },
+   {
+    "name": "Mass General Brigham Wellesley, Worcester Street",
+    "type": "multi-specialty outpatient offices"
+   },
+   {
+    "name": "Wellesley Dental Arts",
+    "type": "general dental practice"
+   },
+   {
+    "name": "Wellesley Smiles Dental Professionals P.C.",
+    "type": "general dental practice"
+   }
+  ],
+  "healthSystems": [
+   "Mass General Brigham"
+  ],
+  "dominantFacilityType": "ambulatory surgery and hospital-affiliated outpatient offices",
+  "medicalCorridors": [],
+  "note": "COMMON ERROR: Newton-Wellesley Hospital itself is in NEWTON, not Wellesley. Wellesley has the satellite outpatient surgery centre and ambulatory sites.",
+  "RULE": "Market context only. These facilities are NOT clients. Never imply we clean them. Say 'practices near X' at most."
+ },
+ "localHealth": {
+  "boardOfHealthName": "Wellesley Health Department",
+  "boardOfHealthUrl": "https://wellesleyma.gov/193/Health"
+ },
+ "measured": {
+  "elevationFt": 125,
+  "milesFromCoast": 17,
+  "housing": {
+   "homes": 9400,
+   "typicalYearBuilt": 1955,
+   "pctBuiltBefore1940": 34,
+   "pctBuiltBefore1960": 57,
+   "pctBuiltBefore1980": 72,
+   "pctOwnerOccupied": 84,
+   "pctSingleFamily": 82,
+   "pctIn2to4FamilyBuildings": 4,
+   "pctByDecade": {
+    "pre1940": 34,
+    "1940s": 10,
+    "1950s": 13,
+    "1960s": 7,
+    "1970s": 7,
+    "1980s": 4,
+    "1990s": 5,
+    "2000s": 6,
+    "2010s": 10,
+    "2020s": 3
+   },
+   "source": "US Census Bureau, ACS 2020-2024 5-year (B25034, B25035, B25003, B25024)"
+  },
+  "structures": {
+   "detached": 7750,
+   "attached": 236,
+   "two": 210,
+   "threeFour": 199,
+   "fivePlus": 1005,
+   "mobile": 0,
+   "total": 9400
+  },
+  "heating": {
+   "occupiedHomes": 9174,
+   "homes": {
+    "gas": 6433,
+    "bottled": 137,
+    "electric": 1176,
+    "oil": 1373,
+    "solar": 13,
+    "other": 27,
+    "none": 15
+   },
+   "pct": {
+    "gas": 70,
+    "bottled": 1,
+    "electric": 13,
+    "oil": 15
+   },
+   "source": "ACS 2020-2024 (B25040)"
+  },
+  "medianHomeValue": 1582700,
+  "utilities": {
+   "electric": "Wellesley Municipal Light Plant",
+   "gas": "National Grid (Boston Gas)",
+   "municipalLightPlant": true,
+   "source": "MassGIS utility provider layers"
+  },
+  "energyCode": {
+   "base": false,
+   "stretch": "2012-01-01",
+   "specialized": "2024-01-01",
+   "source": "Mass. DOER adoption list, 2026-11-03"
+  },
+  "buildingCode": {
+   "groundSnowPsf": 40,
+   "flatRoofSnowPsf": 35,
+   "designWindMph": 119,
+   "source": "780 CMR 10th ed., Table 301.2(2)"
+  },
+  "historic": {
+   "inventoried": 1205,
+   "datedBefore1800": 26,
+   "dated1800s": 444,
+   "dated1900to1949": 634,
+   "oldestDatedYear": 1695,
+   "stylesMostRecorded": [
+    [
+     "Colonial Revival",
+     493
+    ],
+    [
+     "Craftsman",
+     88
+    ],
+    [
+     "Queen Anne",
+     83
+    ],
+    [
+     "Victorian Eclectic",
+     76
+    ],
+    [
+     "English Revival",
+     62
+    ],
+    [
+     "Greek Revival",
+     49
+    ]
+   ],
+   "localHistoricDistricts": [
+    "Cottage Street Local Historic District"
+   ],
+   "nationalRegisterDistricts": [
+    "Cochituate Aqueduct Linear District",
+    "Elm Bank",
+    "Fuller Brook Park",
+    "Hunnewell Estates Historic District",
+    "Sudbury Aqueduct Linear District"
+   ],
+   "source": "Massachusetts Historical Commission inventory (MACRIS) via MassGIS"
+  },
+  "climate": {
+   "frostNightsPerYear": 131,
+   "frostNightsRange": [
+    107,
+    152
+   ],
+   "daysNeverAboveFreezing": 25,
+   "nightsAtOrBelowZeroF": 3,
+   "precipitationInches": 48,
+   "source": "NOAA RCC-ACIS, PRISM grid at the town centre, 1991-2020 averages"
+  }
+ },
+ "sources": "Census 2020 + Gazetteer (population, area); USPS (ZIP); municipal site (health dept); ACS 2020-2024 (housing, heating); NOAA RCC-ACIS 1991-2020 (frost nights, precipitation); USGS (elevation); MACRIS via MassGIS (historic inventory); MassGIS (utilities)"
+}
