@@ -1,0 +1,51 @@
+{
+ "meta": "Planning urgent care cleaning for Lunenburg, MA: finishes that survive disinfectant, supply storage away from sinks and an entry built for a long winter.",
+ "answer": "Lunenburg has no urgent care center, walk-in clinic or health-system outpatient site with a town address; a federal NPI Registry check by ZIP finds only a general dentist and an orthodontist. This page is meant for an operator weighing a site in ZIP 01462 or just over the line, and it covers choices made before opening day: finishes, storage and the entrance. Dory's Cleaning Services is based 18.5 miles southeast in Marlborough.",
+ "sections": [
+  {
+   "heading": "Pick surfaces that can be disinfected for years",
+   "paragraphs": [
+    "Joint Commission Environment of Care data from May 2024 to May 2025 places damaged, worn or porous surfaces among the top five opportunities: torn exam-table vinyl, chipped casework, split cove base and flooring that can no longer be properly cleaned. A new fit-out can design most of that away. Points to raise with your architect:",
+    [
+     "Sheet flooring with welded joints and an integral cove base in exam rooms, triage and restrooms, instead of tile with grout lines.",
+     "Waiting chairs with sealed, non-porous upholstery and arms a cloth can follow without snagging.",
+     "Counters without exposed joints near sinks.",
+     "A written answer from each finish manufacturer on which disinfectant families it tolerates, checked against the products you plan to stock."
+    ]
+   ]
+  },
+  {
+   "heading": "Storage that will not draw a citation",
+   "paragraphs": [
+    "Clean and sterile supplies kept under sinks, on the floor or within splash range ranked fifth among the Joint Commission's top infection control observations for ambulatory care in 2023. In a small clinic it happens because nobody drew enough shelving. Put closed supply storage away from sinks on the floor plan, and give housekeeping its own lockable closet with a mop sink, so concentrate is never diluted in a clinical room."
+   ]
+  },
+  {
+   "heading": "An entrance for a long winter",
+   "paragraphs": [
+    "NOAA normals at the town center count about 138 frost nights a year and 34 days that stay below freezing. Plan a vestibule deep enough for a full-length walk-off mat and a floor drain or hard surface where meltwater can be dealt with before it reaches check-in."
+   ]
+  },
+  {
+   "heading": "After the doors open",
+   "paragraphs": [
+    "Day to day, the work settles into three layers: an attendant for check-in, waiting seats and restrooms while you are open; room turns each time your staff release a room; and an evening reset of every exam room, including the floor below each stretcher. Rooms flagged for suspected C. difficile or norovirus get a sporicidal and its longer contact time. Our [urgent care cleaning page](/services/urgent-care-cleaning) walks through that routine, and [our Lunenburg page](/locations/lunenburg-ma) covers other settings in town. Walk-in clinics in [Leominster](/services/urgent-care-cleaning/leominster-ma) and [Fitchburg](/services/urgent-care-cleaning/fitchburg-ma), each about 5 miles off, are on nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you look at our floor plan before construction?",
+   "a": "Yes, during the free on-site assessment we can go through the space or the drawings with you and point out where cleaning will be hard. Design decisions stay with your architect and your infection prevention lead."
+  },
+  {
+   "q": "Who would inspect sanitation at a new clinic in Lunenburg?",
+   "a": "The Lunenburg Board of Health handles local environmental health, while the Massachusetts Department of Public Health licenses clinics. Starting the cleaning log on day one gives both a record to read."
+  },
+  {
+   "q": "Who would we talk to?",
+   "a": "Jeneva Thomas, our founder, who spent 22 years in clinical settings before starting the company. Call (978) 307-8107 to set up the walkthrough."
+  }
+ ],
+ "sources": "CMS NPI Registry by ZIP (via town fact file); U.S. Census Bureau 2020; USPS (ZIP); NOAA RCC-ACIS normals 1991-2020; Lunenburg Board of Health; facility names are market context, not clients."
+}

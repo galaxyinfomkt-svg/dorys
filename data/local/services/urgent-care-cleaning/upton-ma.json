@@ -1,0 +1,54 @@
+{
+ "meta": "Opening a walk-in clinic in Upton, MA? Cleanable finishes, a disinfectant chosen before day one and a log that starts with the first patient.",
+ "answer": "Upton has no urgent care center today. The only healthcare listing in our town file is a dental practice, and the Upton Center is a municipal senior center, not a care facility. This page is for an operator planning a walk-in clinic in ZIP 01568, or an Upton office adding walk-in hours, and it covers what Dory's Cleaning Services would settle with you before the first patient arrives.",
+ "sections": [
+  {
+   "heading": "Starting from an empty map",
+   "paragraphs": [
+    "Upton is a town of 8,000 on 21.6 square miles, 12 miles south of our Marlborough base. With no health-system offices in town, a new clinic is designed from scratch, and cleaning decisions made during the build cost far less than fixes made after a survey. The three that matter most are the finishes, the products and the paperwork."
+   ]
+  },
+  {
+   "heading": "Finishes that can actually be disinfected",
+   "paragraphs": [
+    "Joint Commission surveyors flag interior surfaces that are damaged, worn or porous, because no cleaner can disinfect them. That finding is a top five Environment of Care opportunity in data covering May 2024 to May 2025. A clinic that has not opened yet can avoid it entirely:",
+    [
+     "Sheet flooring with welded seams and coved base in exam rooms, rather than tile with open grout lines.",
+     "Vinyl or other wipeable covers on exam tables, waiting chairs and stools, with no fabric seating in patient areas.",
+     "Solid-surface or laminate counters with sealed edges around the sink.",
+     "A recessed walk-off mat at the entrance, since NOAA normals give Upton about 136 nights a year at or below freezing and some 49 inches of precipitation."
+    ],
+    "Ask each furniture supplier for the manufacturer's cleaning instructions before buying, and check that the disinfectant you plan to use is on that list."
+   ]
+  },
+  {
+   "heading": "Choose the disinfectant before opening day",
+   "paragraphs": [
+    "Urgent care turns rooms quickly, and a product's label contact time does not shrink to match. The time to pick products is while you are still estimating your room-turn pace, not after the first busy Saturday. A sound setup has two lanes: a routine disinfectant whose label time fits the turn you expect, and a sporicidal product kept apart for rooms used by a patient with suspected C. difficile or norovirus.",
+    "Plan a lockable chemical closet with a dilution station away from patient sinks, and room on the cart for each lane to stay separate."
+   ]
+  },
+  {
+   "heading": "Paperwork from the first shift",
+   "paragraphs": [
+    "Logs are easiest to keep when they start with the clinic. Before opening, we would set up room-turn and end-of-day checklists, the product list with EPA registration numbers and contact times, Safety Data Sheets, and signed service logs. Your first survey then finds a record that goes back to day one.",
+    "The full protocol is on our [urgent care cleaning page](/services/urgent-care-cleaning). For other settings in town, see [Upton services](/locations/upton-ma). Walk-in clinics in [Milford](/services/urgent-care-cleaning/milford-ma) and [Hopkinton](/services/urgent-care-cleaning/hopkinton-ma) are on nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should the waiting room in a new clinic have fabric chairs?",
+   "a": "We advise against it. Fabric cannot be disinfected after a spill, so a stained seat has to be pulled and replaced. Wipeable vinyl or coated seating can be cleaned and disinfected every day."
+  },
+  {
+   "q": "Who should choose the disinfectant, our clinical lead or the cleaning company?",
+   "a": "Both, together. Your clinical lead sets infection control policy; we check that each product's label time fits the room-turn pace and that it suits the surfaces you bought."
+  },
+  {
+   "q": "When should we bring a cleaning company into the planning?",
+   "a": "Before finishes are ordered. Jeneva Thomas, our founder, can walk the space or the plans with you; the assessment is free at (978) 307-8107."
+  }
+ ],
+ "sources": "Upton town file (health listings, senior center note); U.S. Census Bureau 2020; USPS; NOAA RCC-ACIS 1991-2020 normals; Joint Commission Environment of Care data, May 2024 to May 2025."
+}

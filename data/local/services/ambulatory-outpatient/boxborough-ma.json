@@ -1,0 +1,54 @@
+{
+ "meta": "Outpatient procedure room cleaning in Boxborough, MA: how a single-room suite in a small building gets a full terminal clean, room record and floor sequence.",
+ "answer": "Boxborough, a town of 5,506 people 9.8 miles north of our Marlborough base, has almost no healthcare infrastructure of its own: the one listed setting is a general dental practice. If you run or plan a single procedure room here, Dory's Cleaning Services treats it with the same terminal-clean standard a multi-room surgery center gets.",
+ "sections": [
+  {
+   "heading": "Small suites have their own failure points",
+   "paragraphs": [
+    "A one-room operation rarely has a dedicated soiled utility room, a separate storage closet or a housekeeping sink of its own. Supplies end up on counters, the spare stretcher lives in the hallway and the cleaning closet doubles as overflow storage. None of that is unusual. It does mean the cleaning plan has to account for every horizontal surface that holds boxes, because a surface covered in supplies cannot be disinfected and a surveyor does not accept that as a reason.",
+    "Before we start, we walk the room with whoever owns it and agree which items stay, which move to a closed cabinet and which surfaces must be clear at the end of each day."
+   ]
+  },
+  {
+   "heading": "One room, done in a fixed order",
+   "paragraphs": [
+    "With a single room there is no next room to move to while a surface dwells, so sequence matters more:",
+    [
+     "Light, boom and any ceiling-mounted fixture first, while the floor is still untouched.",
+     "Monitor, cables and IV pole next, then the procedure table, its controls and the stretcher rails.",
+     "Workstation, keyboard and phone, then door push plates and light switches on the way out.",
+     "Kick bucket and step stool emptied, cleaned and returned to their marked place.",
+     "The whole floor last, including under the table and along the base of the casework."
+    ],
+    "Each surface stays wet for the full contact time printed on the disinfectant label. If it dries early, it is wetted again. The room record is signed after the floor is done, not before."
+   ]
+  },
+  {
+   "heading": "Power at the edge of town",
+   "paragraphs": [
+    "Electricity in Boxborough comes from Littleton Electric Light & Water Department, a municipal light plant, and most homes heat with oil or electric. For an outpatient room the practical point is narrow: if power drops during the evening clean, ventilation and lighting stop with it. The crew halts, your facility's own restart procedure decides when the room is usable, and the clean restarts from the top of the room."
+   ]
+  },
+  {
+   "heading": "Where the detail lives",
+   "paragraphs": [
+    "The full protocol, including how between-case turnover differs from the daily terminal clean on the CMS surveyor worksheet, is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Settings beyond procedure rooms are listed on [Boxborough services](/locations/boxborough-ma), and operators who also manage space nearby can see [Harvard](/services/ambulatory-outpatient/harvard-ma) and [Acton](/services/ambulatory-outpatient/acton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a single procedure room worth a dedicated evening visit?",
+   "a": "If invasive procedures happen there, the terminal clean is required on every day of use regardless of size. We plan the visit around the days the room is actually used."
+  },
+  {
+   "q": "Our closet is also our storage. Is that a problem?",
+   "a": "It can be. Cleaning equipment should not sit beside clean supplies. We help you find a layout that separates them before the first visit."
+  },
+  {
+   "q": "Who handles local health questions in Boxborough?",
+   "a": "The Boxborough Board of Health. Clinic licensure is with the Massachusetts DPH. Founder Jeneva Thomas leads the free walkthrough; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; town facility research; MassGIS utility layers; ACS 2020-2024 (heating); CMS Exhibit 351."
+}

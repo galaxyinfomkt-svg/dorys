@@ -1,0 +1,43 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Canton, MA: disinfectants that fit your turnover, health-system product rules and a crew plan for the South Shore.",
+ "answer": "In Canton the outpatient work we plan for sits in practice and system-affiliated offices, not a surgery center: the facility list we keep for the town includes no ambulatory surgery center. For any procedure space here, Dory's Cleaning Services starts with the disinfectant itself, because the label contact time decides how a room can be turned and terminally cleaned.",
+ "sections": [
+  {
+   "heading": "When a health system writes the product list",
+   "paragraphs": [
+    "Canton's care settings include a Beth Israel Lahey Health primary care office, independent dental and physical therapy practices, a skilled nursing center and assisted living. These are market context, not accounts. Where a practice is affiliated with a larger system, its infection prevention team often already specifies which disinfectants may be used on site. A contractor should work from that list rather than bring its own preferences, and should ask for it in writing during setup.",
+    "If no list exists, we propose one, with the EPA registration number and label contact time of each product, and leave the approval with your infection preventionist."
+   ]
+  },
+  {
+   "heading": "Contact time does not bend to the schedule",
+   "paragraphs": [
+    "A disinfectant only meets its label claim if the surface stays visibly wet for the stated time. A product that needs several minutes cannot honestly be used for a turnover your staff complete in less. The two real levers are choosing a product whose contact time fits and sequencing the room so surfaces are wetted early.",
+    "We work two people in a fixed pattern on larger rooms: one wets high-touch surfaces from the top down while the second follows behind, rewetting anything that dried. The procedure table and its controls get wetted near the start, not saved for last. Where the arithmetic still does not work, we say so before signing anything.",
+    "Finish compatibility matters as well. Before approving a product we check it against the table, light and monitor manufacturers' cleaning instructions so the disinfectant does not damage the surfaces it is protecting."
+   ]
+  },
+  {
+   "heading": "Distance and weather on the South Shore",
+   "paragraphs": [
+    "Canton is 24.8 miles southeast of our base, among the farther towns we serve, so the evening start time is planned rather than improvised. The town is milder than our inland routes, at about 123 frost nights a year, but wetter, with roughly 51 inches of precipitation. Rain and slush at an entrance end up on the procedure-wing floor, so entry matting and the corridor floor go into the scope as their own line.",
+    "Nearby outpatient sites in [Norwood](/services/ambulatory-outpatient/norwood-ma) and [Dedham](/services/ambulatory-outpatient/dedham-ma) share part of the route."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you use the disinfectants our health system already approves?",
+   "a": "Yes, and we prefer to. Send us the approved list, and our staff are trained on those products and their contact times before they start."
+  },
+  {
+   "q": "What if our current product needs longer than our turnover allows?",
+   "a": "We show the conflict in writing and suggest options with shorter label times for routine turns, leaving the decision to your infection prevention lead. The full protocol is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient)."
+  },
+  {
+   "q": "Who is the municipal health contact in Canton?",
+   "a": "The Canton Board of Health. Licensure belongs to the Massachusetts DPH. For other healthcare cleaning in town, see [our Canton page](/locations/canton-ma), or call (978) 307-8107 for a free walkthrough."
+  }
+ ],
+ "sources": "Town facility research (market context, not clients); NOAA RCC-ACIS 1991-2020; CDC environmental infection control guidelines; EPA product labels."
+}

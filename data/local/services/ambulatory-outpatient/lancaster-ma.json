@@ -1,0 +1,52 @@
+{
+ "meta": "Outpatient cleaning in Lancaster, MA with proof built in: named-surface checklists, supervisor rechecks and fluorescent-marker or ATP results you can trend.",
+ "answer": "A signed log says a room was cleaned; it does not show how well. For outpatient and procedure space serving Lancaster, Dory's Cleaning Services pairs every room record with a checklist that names surfaces and, where you want it, an objective test. One local caution first: Lancaster's healthcare is residential care and skilled nursing, and we found no outpatient surgery center in town.",
+ "sections": [
+  {
+   "heading": "Check the address before you check the vendor",
+   "paragraphs": [
+    "Online searches for outpatient services in Lancaster can mislead. Results for a Regional Dialysis Center of Lancaster refer to Lancaster, Texas, not this town of 8,441 in central Massachusetts. The settings we can confirm here are a residential care home with dementia care, a skilled nursing facility, two family dental practices and a physical therapy clinic. If your procedure space sits in a neighboring town such as [Clinton](/services/ambulatory-outpatient/clinton-ma) or [Leominster](/services/ambulatory-outpatient/leominster-ma), the same approach applies there."
+   ]
+  },
+  {
+   "heading": "Why a signature is weak evidence",
+   "paragraphs": [
+    "Experienced surveyors know that initials on a log can be written in seconds. What carries weight is a record showing that someone looked, found a miss and fixed it. A program that never reports a failure reads as one that never looks.",
+    "That is why our room checklist lists surfaces rather than rooms. \"Procedure room 2 complete\" tells nobody anything. A line for the table controls, another for the light handles, another for the floor under the table, each marked pass or fail, gives your infection preventionist something to review."
+   ]
+  },
+  {
+   "heading": "Three levels of verification",
+   "paragraphs": [
+    [
+     "Supervisor recheck: a walk of finished rooms against the named-surface checklist, with any miss corrected and rechecked before the crew leaves.",
+     "Fluorescent marker audit: an invisible gel dot placed on chosen surfaces before cleaning and checked under UV light afterward. A dot that is still there marks a surface that was not wiped.",
+     "ATP swabbing: a meter reading of organic residue on a surface, useful for trending over months rather than for judging a single wipe."
+    ],
+    "A sensible starting point is the supervisor recheck, with marker audits added on a cycle your infection preventionist sets. Results can go to your infection preventionist in whatever format your committee already uses."
+   ]
+  },
+  {
+   "heading": "Getting from paper to practice",
+   "paragraphs": [
+    "Verification only works if the checklist matches the room. During the free on-site assessment we walk each procedure room and recovery bay, list the high-touch surfaces in the order they will be cleaned and agree which ones get marker dots. We are 11.4 miles southeast of Lancaster, in Marlborough, and our office hours run Monday to Saturday.",
+    "The terminal-clean protocol itself is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For the other settings in town, visit [Lancaster services](/locations/lancaster-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who chooses which surfaces get fluorescent marker dots?",
+   "a": "Your infection preventionist, ideally, so the audit is not designed by the people being audited. We supply the checklist and record the results."
+  },
+  {
+   "q": "What happens when a room fails a check?",
+   "a": "The surface is recleaned and rechecked that night, the miss is recorded, and a surface missed repeatedly becomes a retraining topic for the crew."
+  },
+  {
+   "q": "Who is the local health contact?",
+   "a": "The Lancaster Board of Health. The Massachusetts DPH licenses and surveys clinics. Call (978) 307-8107 to book the walkthrough."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; town facility research (market context, not clients); CMS Exhibit 351; CDC environmental infection control guidance."
+}

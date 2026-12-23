@@ -1,0 +1,55 @@
+{
+ "meta": "Outpatient cleaning in Holden, MA built around a written blood spill procedure: containment, absorbent, disinfectant contact time and a log kept on site.",
+ "answer": "Holden's outpatient care is concentrated in multi-specialty and primary care offices with on-site lab and imaging, and the facility list we keep for the town shows no ambulatory surgery center. In spaces like these the cleaning question surveyors push hardest on is the blood spill, and Dory's Cleaning Services answers it with a written procedure rather than habit.",
+ "sections": [
+  {
+   "heading": "Two systems, often confused",
+   "paragraphs": [
+    "The larger medical offices in Holden belong to two separate organizations: Reliant Medical Group, which is part of Optum, and UMass Memorial Medical Group's family medicine practice. People mix them up often. For a cleaning contractor the distinction is practical, since each organization can set its own environmental policies, product lists and documentation formats. We name them only to describe the market around you; neither is presented here as an account."
+   ]
+  },
+  {
+   "heading": "The question on the surveyor's worksheet",
+   "paragraphs": [
+    "CMS Exhibit 351, the infection control worksheet used in surgery centers, asks in Section IV item D whether a procedure is in place to decontaminate gross spills of blood. Outpatient sites outside that survey program face the same expectation from accreditors and from OSHA's bloodborne pathogens rule. The point of the question is that the answer must exist on paper and staff must be able to describe it."
+   ]
+  },
+  {
+   "heading": "Our spill procedure, step by step",
+   "paragraphs": [
+    [
+     "Restrict the area so nobody walks through it.",
+     "Put on gloves, gown and eye protection before approaching.",
+     "Absorb the bulk with a solidifier or absorbent pads; never wipe a pool across a wider surface.",
+     "Bag the absorbed material as regulated waste under your facility's policy, for collection by your contracted hauler.",
+     "Clean the surface, then apply an EPA-registered disinfectant carrying a bloodborne pathogen claim and keep it wet for the full label contact time.",
+     "Leave sharps for trained staff with a sharps container; nobody picks them up by hand.",
+     "Log the time, location and product used, and keep the log on site."
+    ],
+    "Lab draw stations, imaging tables and procedure chairs are obvious places for a spill in a building like this. The scope should put spill supplies within reach of each one and name who on your staff is called first."
+   ]
+  },
+  {
+   "heading": "Holden conditions that shape the schedule",
+   "paragraphs": [
+    "Holden sits at about 823 feet, 15.9 miles west of our Marlborough base, and averages roughly 42 days a year when the temperature never climbs above freezing. Electric service comes from Holden Municipal Light Department. Evening crews on long cold stretches plan for frozen lots and entry salt, and the entrance floor is cleaned as its own line so residue does not reach clinical corridors.",
+    "Our full terminal protocol is on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and [Holden services](/locations/holden-ma) lists other settings. Outpatient pages for [Worcester](/services/ambulatory-outpatient/worcester-ma) and [West Boylston](/services/ambulatory-outpatient/west-boylston-ma) cover neighboring routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do your staff respond to spills during clinic hours?",
+   "a": "Only if on-site daytime coverage is written into the scope. Otherwise your staff contain the spill under your policy and we complete the full clean that evening."
+  },
+  {
+   "q": "Which disinfectant do you use for blood?",
+   "a": "An EPA-registered product with a bloodborne pathogen claim, chosen with your infection prevention lead and listed by registration number in our product file."
+  },
+  {
+   "q": "Who is the local health contact in Holden?",
+   "a": "The Holden Board of Health and Health Department. Clinic licensure sits with the Massachusetts DPH. Call (978) 307-8107 for a free walkthrough."
+  }
+ ],
+ "sources": "Town facility research (market context, not clients); CMS Exhibit 351; OSHA bloodborne pathogens standard; USGS elevation; NOAA RCC-ACIS 1991-2020; MassGIS utility layers."
+}

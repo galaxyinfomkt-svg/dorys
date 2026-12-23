@@ -1,0 +1,57 @@
+{
+ "meta": "Urgent care cleaning in Arlington, MA for compact storefront clinics: chemical storage in tight suites, a waiting room that never empties, full wet times.",
+ "answer": "Arlington fits 46,308 residents into 5.1 square miles and has no hospital of its own, so a walk-in clinic here is usually a storefront or ground-floor suite with little room to spare. Dory's Cleaning Services, based 20.5 miles west in Marlborough, cleans urgent care in ZIPs 02474 and 02476 with a plan written for tight space: where the cart lives, where chemicals are kept, and how a small waiting room stays clean while it stays full.",
+ "sections": [
+  {
+   "heading": "No hospital, and the history matters",
+   "paragraphs": [
+    "Symmes Hospital closed in 1999; its buildings were demolished in 2008 and the site is now housing. No emergency department sits inside town lines, and the nearest hospitals are in Cambridge and Winchester. Closer in, Beth Israel Lahey Health keeps hospital-affiliated outpatient offices on Mill Street. Those names describe the market, and none of them is a site we clean.",
+    "At about 9,080 people per square mile, Arlington puts a lot of patients within reach of any walk-in door. The cleaning plan has to assume a waiting area that rarely has an empty chair."
+   ]
+  },
+  {
+   "heading": "Small suites fail in predictable places",
+   "paragraphs": [
+    "Minimizing hazardous chemical risk sat among the Joint Commission's five most common Environment of Care opportunities in surveys from May 2024 to May 2025. In a compact clinic the citation usually means a cart wedged into the only corridor because there is nowhere else for it, or diluted disinfectant decanted into a bottle nobody marked. The rules we work by:",
+    [
+     "Concentrates stay in a locked closet and are diluted only there.",
+     "Every bottle that leaves the closet carries the product name and hazard information.",
+     "The cart is either with a person or behind a closed door, never alone where patients pass.",
+     "Safety Data Sheets for everything we bring are kept on site."
+    ]
+   ]
+  },
+  {
+   "heading": "Cleaning a waiting room that stays occupied",
+   "paragraphs": [
+    "When the waiting area seats only a handful of people, the attendant works seat by seat as patients are called back, wiping the arms and the wall rail beside each chair before the next person sits. The check-in counter, pen cup and card terminal are treated as one station. A clinic with a single restroom gets frequent checks, because there is no backup when it is out of service.",
+    "Exam rooms turn on a product chosen for your pace, with a label wet time short enough for a routine turn, and a separate sporicidal kept back for rooms your staff flag for suspected C. difficile or norovirus."
+   ]
+  },
+  {
+   "heading": "Arlington's milder winter, still a salt season",
+   "paragraphs": [
+    "Eleven miles from the coast and about 70 feet above sea level, the town center logs around 120 frost nights a year in NOAA normals, with 26 days that never get above freezing. Sidewalk salt still rides in on every shoe, and a storefront often has no vestibule to catch it, so a full-width mat inside the door does more than extra disinfecting ever could.",
+    "Our [urgent care cleaning page](/services/urgent-care-cleaning) sets out the complete protocol; other healthcare services in town are on [our Arlington page](/locations/arlington-ma). Walk-in clinics in [Belmont](/services/urgent-care-cleaning/belmont-ma) and [Lexington](/services/urgent-care-cleaning/lexington-ma) are on neighboring routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our clinic has one restroom. How often should it be checked?",
+   "a": "More often than a clinic with two, since there is no alternative when it is closed for cleaning. The interval is set during the walkthrough from your busiest hours, and each check is initialed on a sheet by the door."
+  },
+  {
+   "q": "Which office looks at a sanitation complaint in Arlington?",
+   "a": "The Arlington Health Department covers local environmental health. Licensing and surveys of clinics belong to the Massachusetts Department of Public Health. Our logs are kept so either office can follow them."
+  },
+  {
+   "q": "Our suite has no storage closet. Can cleaning still work?",
+   "a": "Partly. Concentrated disinfectant needs a locked home, so without a closet the practical route is ready-to-use product brought in and removed at close. Jeneva Thomas, our founder, sorts that out at the free on-site assessment; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS normals 1991-2020; USGS (elevation); Arlington Health Department; facility names are market context, not clients.",
+ "derived": {
+  "9080": "46,308 residents / 5.1 square miles of land"
+ }
+}

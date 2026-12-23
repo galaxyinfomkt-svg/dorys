@@ -1,0 +1,58 @@
+{
+ "meta": "Specialty clinic cleaning in Ayer, MA: a written decontamination schedule for suites that draw blood, in a town whose hospital closed in 2024.",
+ "answer": "Ayer lost Nashoba Valley Medical Center on 31 August 2024, and the Groton Road medical office building is now the only clinical cluster left in town. Dory's Cleaning Services, 15.3 miles south in Marlborough, cleans specialty suites in Ayer against a written decontamination schedule rather than a generic office checklist.",
+ "sections": [
+  {
+   "heading": "What changed in Ayer",
+   "paragraphs": [
+    "The hospital closed permanently in the Steward Health Care collapse, and nothing has replaced it inside Ayer. The satellite emergency facility UMass Memorial is building will be in Groton, with an opening planned for 2027. For the practices that stayed, whatever support a hospital next door once offered is gone.",
+    "The healthcare we can confirm in this town of 8,479 people is Central Mass Nephrology, a general dental practice, an assisted living residence and Ayer Valley Rehab and Nursing. We list them as market context only; none is presented as a site we clean."
+   ]
+  },
+  {
+   "heading": "Blood work changes the rules for the room",
+   "paragraphs": [
+    "Some specialty suites draw blood or handle specimens even when that is not their main work. Once that happens, the federal bloodborne pathogens standard expects the practice to keep a written schedule for cleaning and decontamination, and to decontaminate work surfaces after procedures, after any spill and at the end of the shift. A cleaning vendor cannot hold that schedule for you, but the vendor's scope should match it line for line.",
+    "In practice we split the room this way:",
+    [
+     "Your clinical staff clean the draw chair arm, tourniquet tray and any counter used during the visit, between patients.",
+     "Spills of blood are handled first by your staff under your exposure control plan; we follow with the full surface and floor once the area is released.",
+     "At close, our crew cleans and then disinfects the counters, chair, sink and dispenser surfaces, cabinet pulls and floor, holding the product's label contact time.",
+     "Sharps containers and red-bag waste stay with your staff and your regulated-waste hauler; we never consolidate them."
+    ]
+   ]
+  },
+  {
+   "heading": "One building, one closet, many tenants",
+   "paragraphs": [
+    "A medical office building that held on after a hospital closure often has fewer shared services than before. Before the first visit we confirm where our chemicals will live. Massachusetts clinic rules call for labeled cleaning compounds kept in a locked utility closet with a service sink, so mop water never goes into a handwashing sink in the exam room. If the suite has no such closet, that belongs in our walkthrough report as an item for the practice to resolve."
+   ]
+  },
+  {
+   "heading": "Questions for the walkthrough",
+   "paragraphs": [
+    [
+     "Which rooms in our suite see blood or specimens, and on which days?",
+     "Does your end-of-shift work follow our written decontamination schedule?",
+     "Where will your products be stored, and who holds the key?"
+    ],
+    "The full room-by-room protocol is on our [specialty clinic cleaning page](/services/specialty-clinics), and our other healthcare work in town is listed on [the Ayer page](/locations/ayer-ma). Specialty practices in [Littleton](/services/specialty-clinics/littleton-ma) and [Westford](/services/specialty-clinics/westford-ma) are served on the same northern route."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there a hospital in Ayer now?",
+   "a": "No. Nashoba Valley Medical Center closed for good in 2024 and has no replacement in Ayer. The emergency facility under construction is in Groton."
+  },
+  {
+   "q": "Do you take over our exposure control plan?",
+   "a": "No. The plan belongs to the practice. We read it before writing our scope, so our end-of-day work and our handling of spills fit what it already says."
+  },
+  {
+   "q": "Who do we contact locally about environmental health?",
+   "a": "The Ayer Board of Health. Clinics themselves answer to the Massachusetts Department of Public Health under 105 CMR 140."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); OSHA 29 CFR 1910.1030(d)(4); 105 CMR 140.206; Ayer Board of Health page; Nashoba Valley Medical Center closure date and facility names from our Ayer fact sheet, market context only."
+}

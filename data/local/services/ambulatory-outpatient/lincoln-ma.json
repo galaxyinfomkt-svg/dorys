@@ -1,0 +1,54 @@
+{
+ "meta": "Ambulatory cleaning near Lincoln, MA: a protocol mapped to a named national guideline, so your infection control program holds up under 42 CFR 416.51(b).",
+ "answer": "Lincoln has only two healthcare settings on our list, a continuing care retirement community and a dental practice, and no outpatient surgery center. For a facilities director whose procedure space in a neighboring town serves Lincoln patients, Dory's Cleaning Services writes the cleaning protocol so it points to the national guideline your center has adopted, which is the paper trail federal rules actually require.",
+ "sections": [
+  {
+   "heading": "Lincoln, briefly and honestly",
+   "paragraphs": [
+    "The town covers 14.2 square miles, 13.5 miles northeast of our Marlborough base, and its National Register listings include Minute Man National Historical Park and the Gropius House. The Commons in Lincoln offers assisted living, memory care and skilled nursing, and it is mentioned here as local context only. Senior-living aggregators missed that facility entirely, a good reminder to verify any market list before relying on it. Outpatient procedure work for the area happens in neighboring towns such as [Concord](/services/ambulatory-outpatient/concord-ma) and [Waltham](/services/ambulatory-outpatient/waltham-ma)."
+   ]
+  },
+  {
+   "heading": "The citation that lands at condition level",
+   "paragraphs": [
+    "Under 42 CFR 416.51(b), an ambulatory surgical center's infection control program is a Condition for Coverage. A center that cannot document that it considered, selected and implemented nationally recognized infection control guidelines covering environmental services can draw a condition-level citation, which is far more serious than a standard-level finding.",
+    "A center can clean well and still be exposed here when the cleaning lives in a contractor's habits while the guideline lives in a binder nobody connects to it."
+   ]
+  },
+  {
+   "heading": "What a mapped protocol looks like",
+   "paragraphs": [
+    "The fix is a protocol document where each cleaning task points back to the guideline that requires it. A practical version has four columns:",
+    [
+     "The task, such as the daily terminal clean of each procedure room, or the floor under fixed equipment.",
+     "The guideline section it answers, for example the CDC Guidelines for Environmental Infection Control in Health-Care Facilities.",
+     "The product and its label contact time, by EPA registration number.",
+     "The record that proves it happened: room log, checklist line or audit result."
+    ],
+    "When a surveyor asks how environmental services implement your chosen guideline, you hand over one document instead of reconstructing the link on the spot. The same file serves AAAHC, the Joint Commission and the Massachusetts Department of Public Health under 105 CMR 140, with format adjusted to whoever surveys next."
+   ]
+  },
+  {
+   "heading": "Building it with your team",
+   "paragraphs": [
+    "We draft the mapped protocol with your infection preventionist during onboarding and revise it whenever products, rooms or the adopted guideline change. Dated training records for each person assigned to your center sit in the same file.",
+    "Room-level detail is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Healthcare cleaning for settings inside town is on [our Lincoln page](/locations/lincoln-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which guideline should our center adopt?",
+   "a": "That choice belongs to your infection control program. We map to whichever one you select; the CDC environmental infection control guidelines are a common reference."
+  },
+  {
+   "q": "Does the mapped protocol replace our room logs?",
+   "a": "No. The protocol explains what is done and why; the logs prove it was done. Surveyors expect both."
+  },
+  {
+   "q": "Who is the municipal health contact in Lincoln?",
+   "a": "The Lincoln Board of Health. To arrange a free on-site assessment with founder Jeneva Thomas, call (978) 307-8107."
+  }
+ ],
+ "sources": "Town facility research (market context, not clients); U.S. Census Bureau 2020; MACRIS via MassGIS; 42 CFR 416.51; CDC environmental infection control guidelines; 105 CMR 140."
+}

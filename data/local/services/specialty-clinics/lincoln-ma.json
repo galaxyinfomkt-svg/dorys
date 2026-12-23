@@ -1,0 +1,54 @@
+{
+ "meta": "Specialty clinic cleaning in Lincoln, MA: one contract, separate zones for each discipline, color-coded microfiber and products picked per room type.",
+ "answer": "Several specialties can share one suite, but they should never share one cleaning routine. For specialty clinics in Lincoln, Dory's Cleaning Services splits the space into zones by discipline and room type, gives each zone its own products and cloth color, and writes the whole plan into a single scope your administrator can follow.",
+ "sections": [
+  {
+   "heading": "Lincoln's health settings",
+   "paragraphs": [
+    "Lincoln is a town of 7,014 people on 14.2 square miles, 13.5 miles northeast of our Marlborough base. Its main health setting is The Commons in Lincoln, a continuing care retirement community with assisted living, memory care and skilled nursing, and the town also has a dental practice focused on reconstruction. We found no dermatology, ophthalmology, ENT, orthopedic or allergy clinic here. Those names are context, not accounts.",
+    "In a town this size, a specialist is likely to share a building or a suite with another practice, which is exactly where cleaning plans tend to blur."
+   ]
+  },
+  {
+   "heading": "Why one protocol fails a shared suite",
+   "paragraphs": [
+    "A dermatology procedure room carries blood and tissue. An ophthalmology lane holds coated optics that the wrong chemistry can cloud. An allergy testing room uses trays and counters that see skin contact all day. An orthopedic room deals with casting debris on the floor. Run one product and one cloth through all four, and something either gets damaged or never actually gets disinfected."
+   ]
+  },
+  {
+   "heading": "How we zone it",
+   "paragraphs": [
+    [
+     "Map: every room is labeled by type (procedure, exam, consult, testing, reprocessing, waiting, restroom) and by the discipline that uses it.",
+     "Assign: each zone gets a product set checked against the device and finish instructions in that room, and a frequency.",
+     "Separate: color-coded microfiber keeps procedure-room cloths out of exam rooms and restroom cloths out of everything else.",
+     "Sequence: lower-risk zones first, procedure rooms last, restrooms on their own equipment.",
+     "Record: the log shows zone, room, product and time."
+    ],
+    "CDC's outpatient checklist expects frequently touched surfaces to be cleaned before they are disinfected, with products used at the right dilution and contact time. Zoning is how that stays true when the room next door has a different job."
+   ]
+  },
+  {
+   "heading": "Where the shared space ends",
+   "paragraphs": [
+    "When practices share a building, we confirm which lobby, corridor and restroom belong to whose lease, so nothing is cleaned twice or skipped. Between-patient disinfection of chin rests, headrests and positioning aids stays with your clinical staff.",
+    "See the full protocol on our [specialty clinic cleaning page](/services/specialty-clinics) and other settings in town on [our Lincoln page](/locations/lincoln-ma). We also serve practices in [Concord](/services/specialty-clinics/concord-ma) and [Lexington](/services/specialty-clinics/lexington-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "If two practices share our suite, who signs off on the scope?",
+   "a": "Whoever holds the cleaning contract signs it, but we ask both administrators to confirm which rooms and devices are theirs. The zone map shows each practice its own rooms."
+  },
+  {
+   "q": "Does Lincoln's Board of Health oversee specialty clinics?",
+   "a": "The Lincoln Board of Health covers local environmental health. Clinic licensure belongs to the Massachusetts Department of Public Health under 105 CMR 140, and some practices are also accredited by AAAHC."
+  },
+  {
+   "q": "How is the zone map built?",
+   "a": "During a free walkthrough. Jeneva Thomas, our founder, who spent 22 years in clinical work, labels each room with your team and sends the map with the scope. Call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); public listings (healthcare settings, market context only); CDC Infection Prevention Checklist for Outpatient Settings; 105 CMR 140; Lincoln Board of Health page."
+}
