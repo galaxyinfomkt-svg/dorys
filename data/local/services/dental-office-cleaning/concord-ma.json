@@ -1,0 +1,54 @@
+{
+ "meta": "Dental office cleaning in Concord, MA that treats the bottle as part of the job: correct dilution, fresh solution, dated labels and the full contact time.",
+ "answer": "A disinfectant mixed at the wrong strength fails as quietly as one never used, and wrong dilution is on the CDC's short list of how dental practices go wrong with surface products. Dory's Cleaning Services cleans dental offices in Concord (ZIP 01742) from Marlborough, 12.5 miles southwest, and treats the bottle itself as part of the clean: what is in it, when it was mixed and when it expires.",
+ "sections": [
+  {
+   "heading": "Dentistry around a hospital town",
+   "paragraphs": [
+    "Concord's healthcare centers on Emerson Hospital and its outpatient satellites, and our file lists two general dental practices in town, Concord Woods Dental Group and Smiles for Life. They are market context, not clients. Concord has 18,491 residents and, under the Concord Health Division, its own local health office."
+   ]
+  },
+  {
+   "heading": "Four ways a good product goes bad",
+   "paragraphs": [
+    "CDC dental guidance asks practices to follow the manufacturer's instructions for amount, dilution, contact time, safe use and disposal. Surveys keep finding the same lapses:",
+    [
+     "Wrong dilution: a concentrate mixed by eye, too weak to meet the label claim or strong enough to damage finishes.",
+     "Short contact time: the surface wiped dry before the label minutes pass.",
+     "Expired or badly stored solution: a bottle kept past its date, or left where heat or light breaks it down.",
+     "Solutions not made fresh: a mix the label says to prepare daily, still in use on day three."
+    ],
+    "None of these shows on the surface. The room looks clean, smells clean, and is not disinfected."
+   ]
+  },
+  {
+   "heading": "Ready-to-use or concentrate",
+   "paragraphs": [
+    "Ready-to-use products remove the dilution step, which removes the most common error. Their drawbacks are bulk and, with wipes, a tendency to dry before the contact time is met on a large counter, so enough product has to go down to keep the surface wet. Concentrates are compact but need a measured dispenser and a labeled secondary bottle every time.",
+    "Every secondary bottle should carry the product name, the dilution, the date and time it was mixed, and the hazard information from the Safety Data Sheet. Anything unlabeled or past its date is poured out, not topped up."
+   ]
+  },
+  {
+   "heading": "The blood question, briefly",
+   "paragraphs": [
+    "Where blood is visible on a clinical contact surface, a low-level product is not enough; CDC guidance calls for an EPA-registered intermediate-level disinfectant with a tuberculocidal claim. The product list should show which product covers that case.",
+    "The full operatory and sterilization-room method lives on our [dental office cleaning page](/services/dental-office-cleaning). Other healthcare settings we cover in town are on [our Concord page](/locations/concord-ma), and practices in [Acton](/services/dental-office-cleaning/acton-ma) and [Lincoln](/services/dental-office-cleaning/lincoln-ma) are a few miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Are disinfectant wipes safer than sprays?",
+   "a": "They remove dilution mistakes, but a single wipe often dries before the contact time on a large surface. Use as many as it takes to keep the surface visibly wet for the full label time."
+  },
+  {
+   "q": "What should a secondary spray bottle say?",
+   "a": "The product name, the dilution, the date and time it was mixed, and the hazard warnings from its Safety Data Sheet. If any of that is missing, the bottle is emptied and refilled correctly."
+  },
+  {
+   "q": "Do you bring your own products or use the practice's?",
+   "a": "Either works. Whatever is used appears on a product list with EPA registration numbers, contact times and Safety Data Sheets, and is checked against your equipment manufacturers' instructions first."
+  }
+ ],
+ "sources": "CDC Summary of Infection Prevention Practices in Dental Settings (2016) and CDC dental environmental surface FAQs; U.S. Census Bureau 2020 (population); USPS (ZIP); facility names are market context, not clients."
+}

@@ -1,0 +1,54 @@
+{
+ "meta": "Skilled nursing cleaning in Canton, MA: how a C. difficile room is cleaned differently: sporicidal product, wet time, single-use cloths and sign-off.",
+ "answer": "A routine resident room and a C. difficile room look the same from the doorway, and that is the danger. Spores survive the quaternary disinfectant used elsewhere in most buildings, so the product, the sequence and the release of the room all change. Dory's Cleaning Services, 24.8 miles from Canton in Marlborough, writes that difference into the skilled nursing scope from the start.",
+ "sections": [
+  {
+   "heading": "Canton's setting",
+   "paragraphs": [
+    "Canton is a South Shore town of 24,370 (ZIP 02021). Its long-term care includes Hellenic Nursing and Rehabilitation Center, a skilled nursing and rehabilitation center, and assisted living at Brightview Canton and Cornerstone at Canton, alongside a Beth Israel Lahey Health primary care office. We list these as context; none is described here as a client.",
+    "For any skilled nursing operator in that mix, C. difficile is a recurring planning question, because residents arrive from hospital stays and short-term rehab, and a spore-forming organism can arrive with them."
+   ]
+  },
+  {
+   "heading": "What changes in a C. diff room",
+   "paragraphs": [
+    [
+     "Product: an EPA List K sporicidal, often sodium hypochlorite, mixed at label dilution.",
+     "Wet time: the surface stays visibly wet for the full label contact time, which runs longer than the routine product. A surface that dries early has not been disinfected.",
+     "Cloths and mop heads: used once in that room and discarded or bagged for laundering, never dipped back into a shared bucket.",
+     "Sequence: clean to dirty, high to low, with the toilet, bed rail, call button, over-bed table and door hardware as the priority set.",
+     "Release: the room returns to normal use only after the log for that clean is signed."
+    ],
+    "Cleaning comes before disinfecting. Sporicidal products work on a surface that has already been wiped free of visible soil, so the routine has two passes, not one."
+   ]
+  },
+  {
+   "heading": "The discharge clean after C. diff",
+   "paragraphs": [
+    "When a resident on contact precautions leaves the room, the discharge clean covers everything the daily clean does not: under and behind the bed, the mattress cover, every drawer pull, wheelchair armrests, the privacy curtain changed, and the bathroom from ceiling vent to floor drain. Admissions timing affects this, which is why discharge cleans are agreed with the admissions team so a new resident is not placed before the room is signed off.",
+    "Who decides precautions start and stop is a clinical call for your infection preventionist. Housekeeping follows that direction, including any product change."
+   ]
+  },
+  {
+   "heading": "Where to read more",
+   "paragraphs": [
+    "Outbreak surge, soiled linen handling and documentation are covered on the [skilled nursing cleaning page](/services/skilled-nursing). Other services in town are listed under [Canton](/locations/canton-ma). Nearby operators can see [Norwood](/services/skilled-nursing/norwood-ma) and [Randolph](/services/skilled-nursing/randolph-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we use bleach wipes for C. diff instead of a mixed solution?",
+   "a": "If the wipe is EPA-registered with a C. difficile claim on List K, yes, provided the surface stays wet for its label time. That often means more than one wipe on a large surface."
+  },
+  {
+   "q": "Who handles local environmental health in Canton?",
+   "a": "The Canton Board of Health. Skilled nursing standards in Massachusetts come from 105 CMR 150 and from federal CMS requirements."
+  },
+  {
+   "q": "How is an assessment arranged?",
+   "a": "Call (978) 307-8107. The on-site assessment is free, and it helps to have your infection preventionist present to confirm the products already approved for your building."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS; EPA List K; CDC guidance for C. difficile in long-term care; Canton Board of Health; facility names are market context, not clients."
+}

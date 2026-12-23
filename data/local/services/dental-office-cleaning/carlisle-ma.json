@@ -1,0 +1,60 @@
+{
+ "meta": "Dental office cleaning in Carlisle, MA built on the OSHA written cleaning schedule: each area, how often, which product, who does it.",
+ "answer": "From October 2024 to September 2025, federal OSHA cited the bloodborne pathogens standard more than any other in dental offices, and one of its plainest demands is a written schedule for cleaning and a stated method of decontamination. Dory's Cleaning Services cleans dental offices in Carlisle (ZIP 01741) from Marlborough, 16.4 miles southwest, and helps a practice keep that schedule written, current and true.",
+ "sections": [
+  {
+   "heading": "Carlisle's one practice",
+   "paragraphs": [
+    "Carlisle Dental Associates is the only healthcare practice in our Carlisle file, which makes it the whole local market for this service. We name it as context, not as a client. In a small office the risk is that the cleaning schedule lives in someone's head instead of on paper, and that is the gap OSHA cites."
+   ]
+  },
+  {
+   "heading": "What the written schedule has to say",
+   "paragraphs": [
+    "OSHA's finding in these citations is short: no written schedule for cleaning, and no method of decontamination determined and implemented for the practice (29 CFR 1910.1030). Federal inspectors cited the standard twelve times across seven dental office inspections in that period. A schedule that answers the finding covers, for every area:",
+    [
+     "What gets cleaned: operatory housekeeping surfaces, sterilization-room counters, floors, restrooms, front desk.",
+     "How often: between patients, daily after the last patient, or periodically.",
+     "With what: product name, EPA registration number and contact time.",
+     "By whom: dental assistant, hygienist or the cleaning contractor.",
+     "What happens after blood or body fluid contamination, step by step."
+    ]
+   ]
+  },
+  {
+   "heading": "Splitting it between the clinical team and housekeeping",
+   "paragraphs": [
+    "The schedule is clearest when the two sets of hands are visible on the page.",
+    [
+     "Clinical team, between patients: clinical contact surfaces, barrier changes, the chair, light and delivery unit.",
+     "Clinical team, as scheduled: waterline treatment, suction traps, instrument reprocessing.",
+     "Housekeeping, after the last patient: floors in operatories and the sterilization area, counters outside the treatment field, sink handles, door hardware, restrooms and the front of house.",
+     "Housekeeping, periodically: walls, vents and cabinet exteriors, or sooner when visibly soiled."
+    ],
+    "In the sterilization room, housekeeping works the clean side first and the dirty side second, with separate cloths, and never crosses back."
+   ]
+  },
+  {
+   "heading": "Keeping it true",
+   "paragraphs": [
+    "A written schedule only helps if it matches what happens. When the practice changes disinfectant, the product line and contact time change the same week. Signed service logs from each visit show the housekeeping rows being done, and the clinical team's own records cover theirs.",
+    "The complete operatory method is on our [dental office cleaning page](/services/dental-office-cleaning), and other settings we cover in town are on [our Carlisle page](/locations/carlisle-ma). Practices in [Concord](/services/dental-office-cleaning/concord-ma) and [Acton](/services/dental-office-cleaning/acton-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is a cleaning checklist the same thing as OSHA's written schedule?",
+   "a": "Only if it names the frequency and the decontamination method for each area. A checklist plus a product list with contact times usually gets there; a checklist of tick boxes alone does not."
+  },
+  {
+   "q": "Does the schedule need to cover the sterilization room?",
+   "a": "Yes. It should state who cleans which side, in which order, and with what, since the clean and dirty divide is where housekeeping can do the most harm by working backward."
+  },
+  {
+   "q": "Who owns the schedule, the practice or the cleaning company?",
+   "a": "The practice, as part of its exposure control plan. The contractor supplies its product list, Safety Data Sheets and signed logs so the housekeeping rows can be verified."
+  }
+ ],
+ "sources": "OSHA 29 CFR 1910.1030 and federal OSHA citation data, October 2024 to September 2025; CDC dental infection prevention guidance; U.S. Census Bureau 2020 (population); USPS (ZIP); facility names are market context, not clients."
+}

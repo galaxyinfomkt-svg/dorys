@@ -1,0 +1,57 @@
+{
+ "meta": "Medical office cleaning in Salem, MA: ATP swabs and fluorescent markers that show which exam-room surfaces were really cleaned, not just which look clean.",
+ "answer": "In a Salem medical office, a room that looks clean and a room that tested clean are two different findings. Dory's Cleaning Services can add measured verification, with ATP swabs or fluorescent markers, to cleaning for practices in Salem (ZIPs 01970 and 01971), about 35 miles east of our Marlborough base.",
+ "sections": [
+  {
+   "heading": "Offices in a hospital's shadow",
+   "paragraphs": [
+    "Salem Hospital, an acute care community teaching hospital and Level III trauma center, anchors a dense cluster of physician offices along Highland Avenue. Mass General Brigham runs specialty care at 55 Highland and internal medicine at 331 Highland. We name them as market context; they are not accounts of ours.",
+    "Practices that share a corridor with a hospital often see patients who know what hospital rooms look like. Measuring the cleaning gives a practice manager something firmer to point to than a visual walk-through at 8 in the morning."
+   ]
+  },
+  {
+   "heading": "Two ways to measure a wipe",
+   "paragraphs": [
+    "Fluorescent marking uses small dots of a gel that is invisible in normal light. Someone places them on chosen surfaces before the cleaning visit, and afterward a UV light shows which dots were removed and which were skipped. It answers one question well: was this surface touched by the cloth.",
+    "ATP testing uses a swab and a handheld reader. The reading is a number for the organic residue left on a surface. It does not identify germs, and a low number is not proof of disinfection, but it tracks whether soil is being removed and whether results drift over months."
+   ]
+  },
+  {
+   "heading": "Surfaces worth testing first",
+   "paragraphs": [
+    [
+     "The exam table edge and the paper-roll holder at its foot.",
+     "The blood pressure cuff and the wall-mounted diagnostic set.",
+     "Keyboards, mice and the screen bezel in each exam room.",
+     "Door handles and push plates on the exam-room side.",
+     "The check-in counter and the sign-in tablet.",
+     "Restroom flush handles, grab bars and the door lock.",
+     "The scale platform and height rod."
+    ],
+    "These are the points closest to patients and hands, which is where a missed wipe carries the most weight."
+   ]
+  },
+  {
+   "heading": "What happens with the results",
+   "paragraphs": [
+    "Results go into the documentation file next to the signed service logs. A pattern of missed surfaces leads to retraining on the room sequence, and a surface that keeps failing may point to a product that dries too fast. The aim is a record a surveyor can read, not a score to hang on a wall.",
+    "Verification is one part of the method laid out on our [medical office cleaning page](/services/medical-office-cleaning). Other healthcare settings in the city are on [our Salem page](/locations/salem-ma), and practices in [Danvers](/services/medical-office-cleaning/danvers-ma) and [Peabody](/services/medical-office-cleaning/peabody-ma) are a few miles up the road."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does a good ATP reading mean the room is disinfected?",
+   "a": "No. ATP shows organic residue, so it tells you cleaning happened well. Disinfection depends on the right product staying wet for its label contact time, which is set in the written scope and checked separately."
+  },
+  {
+   "q": "Do you test every room on every visit?",
+   "a": "That is rarely needed. Most practices choose a sample of rooms and surfaces on a set interval, agreed after the walkthrough and written into the scope."
+  },
+  {
+   "q": "Who oversees local health in Salem?",
+   "a": "Salem Health, the city's health department, covers local matters, and clinics under state licensure answer to the Massachusetts Department of Public Health. The free on-site assessment can be booked at (978) 307-8107."
+  }
+ ],
+ "sources": "Public listings (Salem Hospital, Highland Avenue practices); U.S. Census Bureau 2020; USPS (ZIPs); our service file (verification deliverables); facility names are market context, not clients."
+}

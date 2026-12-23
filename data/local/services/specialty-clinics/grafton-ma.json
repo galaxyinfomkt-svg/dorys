@@ -1,0 +1,53 @@
+{
+ "meta": "Specialty clinic cleaning in Grafton, MA: disinfectants diluted, labeled, dated and kept wet for their full contact time, room after room.",
+ "answer": "Grafton is an office town with no specialty clinic in its fact sheet, so this page is written for specialists opening a suite here and for practices in the towns around it. The subject is the one step that quietly undoes most specialty cleaning: the disinfectant itself, from the moment it is diluted to the moment it dries on a surface.",
+ "sections": [
+  {
+   "heading": "Grafton, said plainly",
+   "paragraphs": [
+    "Grafton has 19,664 residents on 22.8 square miles and no hospital, surgery center or dialysis center on record. Its medical rooms are mostly primary care, with a UMass Memorial internal medicine office, two dental practices and two physical therapy clinics, and residents rely on hospitals in the Worcester area. Those names describe the market, not our accounts.",
+    "We are 11.6 miles northeast, in Marlborough. If your dermatology, eye, ENT, orthopedic or allergy practice is in Grafton, Shrewsbury, Westborough or Millbury, the method below is how we work."
+   ]
+  },
+  {
+   "heading": "The bottle is where cleaning fails",
+   "paragraphs": [
+    "The CDC checklist for outpatient settings asks clinics to use products to the manufacturer's dilution, storage, shelf life and contact time. Each of those four can go wrong before anyone touches a chair:",
+    [
+     "Dilution: concentrate mixed by guesswork is either too weak to kill or strong enough to damage finishes. Use a metered dispenser or a marked measure.",
+     "Labeling: every secondary bottle carries the product name and its hazard information. Massachusetts clinic licensure, 105 CMR 140.206, also wants cleaning compounds clearly labeled and locked away.",
+     "Shelf life: diluted solution and opened wipe canisters have limits printed on the label, and the bottle should show the date it was filled.",
+     "Topping off: adding fresh solution to an old bottle resets nothing. Empty, rinse and refill."
+    ]
+   ]
+  },
+  {
+   "heading": "Wet time on a real surface",
+   "paragraphs": [
+    "A label kill claim counts only while the surface stays visibly wet for the stated contact time. On a flat counter that is easy. On a vertical cabinet face, a chair arm or a curved equipment handle, product runs off and dries early. The fix is to apply enough, rewet if needed, and let it stand, rather than wiping it dry right away to make a room look finished.",
+    "A canister of pre-wetted wipes left with its lid open dries out in a day, and a dry wipe spreads soil around without disinfecting anything. Lids closed, canisters dated."
+   ]
+  },
+  {
+   "heading": "Where to go next",
+   "paragraphs": [
+    "The full room protocol is on the [specialty clinic cleaning page](/services/specialty-clinics), and other settings we cover in town are listed on [our Grafton page](/locations/grafton-ma). Practices in [Shrewsbury](/services/specialty-clinics/shrewsbury-ma) and [Westborough](/services/specialty-clinics/westborough-ma) share our route."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who should dilute concentrated disinfectant in our suite?",
+   "a": "Whoever the scope names, with the dispenser it names. What matters is that one method is used every time and each bottle shows what is inside and when it was filled."
+  },
+  {
+   "q": "What should our product list include?",
+   "a": "Each product's name, its EPA registration number and the contact time on its label, plus a Safety Data Sheet. That list should match what is actually in the closet."
+  },
+  {
+   "q": "Who is the local health contact in Grafton?",
+   "a": "The Grafton Board of Health handles local environmental questions. Clinic licensing in Massachusetts belongs to the Department of Public Health."
+  }
+ ],
+ "sources": "Census 2020 (population, area); CDC Infection Prevention Checklist for Outpatient Settings, Section II; 105 CMR 140.206; public listings (market context only)."
+}

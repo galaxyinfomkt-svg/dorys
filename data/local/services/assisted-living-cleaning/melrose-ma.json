@@ -1,0 +1,59 @@
+{
+ "meta": "Assisted living cleaning in Melrose, MA where every housekeeper can state the disinfectant contact time, backed by logs for the state's compliance review.",
+ "answer": "In a 2020 CDC-protocol assessment of 438 long-term care facilities, 18.1% did not know the contact time of the disinfectant they were using, and 206 of those facilities were assisted living. Dory's Cleaning Services serves Melrose (ZIP 02176) from Marlborough, 26.3 miles west, and makes that contact time something every housekeeper in a Melrose residence can say out loud.",
+ "sections": [
+  {
+   "heading": "Melrose's senior living and its hospital",
+   "paragraphs": [
+    "Our file for Melrose lists The Residence at Melrose Station, a senior living community with assisted living, and Tufts Medicine MelroseWakefield Hospital, which despite its name stands in Melrose and was designated a Level III trauma center in January 2024. Both are market context here, not clients. Melrose is a city of 29,817 on 4.7 square miles."
+   ]
+  },
+  {
+   "heading": "What a wet time asks of a housekeeper",
+   "paragraphs": [
+    "Every registered disinfectant carries a label contact time: the number of minutes the surface must stay visibly wet for the product to do what the label claims. Wipe a handrail and let it dry in seconds, and the rail has been cleaned but not disinfected. That is the failure the CDC assessment found, and in assisted living it lands on exactly the surfaces residents share most.",
+    "Meeting the label time is mostly technique:",
+    [
+     "Remove visible soil first, because dirt shields organisms from the product.",
+     "Apply enough product that the surface stays wet; re-wet it if it dries early.",
+     "Work in a loop, so the first rail treated has reached its time before the cloth returns.",
+     "Leave dining tables and chair arms wet before resetting them, not wiped dry for appearance."
+    ]
+   ]
+  },
+  {
+   "heading": "Putting the number where it is used",
+   "paragraphs": [
+    "Knowing the number on the day of training is not the same as knowing it on a Thursday evening six months later. A residence can keep the answer in front of people:",
+    [
+     "A card on each cart naming the product in use and its contact time.",
+     "A product list with EPA registration numbers, kept with Safety Data Sheets.",
+     "A second, separate entry for the outbreak product, which often has a longer time.",
+     "A quick spot check: ask any housekeeper the contact time and expect an immediate answer."
+    ]
+   ]
+  },
+  {
+   "heading": "Logs the state can read",
+   "paragraphs": [
+    "Massachusetts compliance review of an assisted living residence happens at least every two years and includes a physical inspection of common areas (651 CMR 12.09). Signed service logs, a common-area schedule and apartment checklists let a residence show what was done between inspections, not just what the inspector saw that day.",
+    "The full housekeeping method is on our [assisted living cleaning page](/services/assisted-living-cleaning), and other settings we cover in Melrose are on [our Melrose page](/locations/melrose-ma). Residences in [Stoneham](/services/assisted-living-cleaning/stoneham-ma) and [Wakefield](/services/assisted-living-cleaning/wakefield-ma) are close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why does a disinfectant need to stay wet?",
+   "a": "Because its kill claim on the label was tested at that contact time. A surface that dries sooner has been cleaned, but the product never had the time it needs to disinfect it."
+  },
+  {
+   "q": "Can one product cover the whole residence?",
+   "a": "Usually two do the job better: a routine product for daily surfaces and a separate one for outbreaks, each listed with its own contact time so nobody mixes them up."
+  },
+  {
+   "q": "How does a residence start?",
+   "a": "With a free on-site assessment, a review of the products already on the shelf and a written scope for common areas and apartments. Call (978) 307-8107."
+  }
+ ],
+ "sources": "CDC ICAR assessment of long-term care facilities, 2020 (PMC9489257); 651 CMR 12.09; U.S. Census Bureau 2020 (population, land area); USPS (ZIP); facility names are market context, not clients."
+}

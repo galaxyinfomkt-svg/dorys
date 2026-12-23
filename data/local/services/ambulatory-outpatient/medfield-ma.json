@@ -1,0 +1,55 @@
+{
+ "meta": "Outpatient procedure cleaning in Medfield, MA: picking a disinfectant whose label wet time fits your real turnover, checked against equipment finishes.",
+ "answer": "Every disinfectant label states how long the surface has to stay wet to work, and that number does not shrink when the schedule is tight. For outpatient procedure space in Medfield, Dory's Cleaning Services, 16.8 miles to the northwest in Marlborough, starts with the label and builds the room routine around it.",
+ "sections": [
+  {
+   "heading": "Medfield's care is mostly after the procedure",
+   "paragraphs": [
+    "Medfield is a town of 12,799 on 14.4 square miles. Its listed healthcare leans toward recovery: Thomas Upham House, a post-surgery rehabilitation and skilled nursing facility, a sports medicine and rehabilitation clinic, an outpatient physical therapy office and two dental practices. No surgery center is on record in town, and The Residence at Charles Meadow, which markets to Medfield, is actually in Millis.",
+    "This page is written for facilities directors running procedure suites in the towns around Medfield, and for anyone adding procedure space in Medfield itself. Local sites are named as context only."
+   ]
+  },
+  {
+   "heading": "The arithmetic most vendors skip",
+   "paragraphs": [
+    "Suppose the procedure room turns between cases faster than the label contact time of the product on the shelf. Wiping harder does not help, and neither does a second wipe. The surface either stays wet for the stated time or the label claim does not apply. Under 42 CFR 416.51(a), a contact time cut short is a documented failure, not a judgment call.",
+    "The honest levers are product selection and sequencing:",
+    [
+      "Choose an EPA-registered product whose label time fits the realistic gap between cases, for the organisms your infection preventionist names.",
+      "Keep a separate sporicidal product for rooms that need one, used when the case calls for it, not as the everyday default.",
+      "Wet the large surfaces early in the routine so they reach their time while the smaller items are being done, instead of wiping the table last.",
+      "Check each product against the table, light and monitor makers' instructions, so the choice does not damage the finishes it is meant to protect."
+    ],
+    "If the numbers still do not work for your schedule, that should be said before the contract is signed, not discovered during a case."
+   ]
+  },
+  {
+   "heading": "The nightly clean has a different clock",
+   "paragraphs": [
+    "Between-case turnover usually stays with your perioperative staff. The terminal clean after the last case is not under the same time pressure, which is why it is the right moment for the longer-label products, the floor under fixed equipment and the ceiling-mounted fixtures. Keeping those two jobs separate on paper is what CMS Exhibit 351 asks for, since it lists them as separate items.",
+    "The product list we leave on file shows each EPA registration number with its label time, so a surveyor can match product, task and minutes without asking."
+   ]
+  },
+  {
+   "heading": "Nearby and related",
+   "paragraphs": [
+    "The full terminal-clean method is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and other healthcare settings in town are on [our Medfield page](/locations/medfield-ma). Suites in [Walpole](/services/ambulatory-outpatient/walpole-ma) and [Millis](/services/ambulatory-outpatient/millis-ma) sit within a few miles."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can one disinfectant cover both turnover and the terminal clean?",
+   "a": "Sometimes, if its label time fits your turnover and its claims cover your organisms. Many centers end up with two or three products, each assigned to a named task."
+  },
+  {
+   "q": "Who sets the product list, you or our infection preventionist?",
+   "a": "Your infection preventionist approves it. We propose products, show the label times and finish compatibility, and work from the list once it is signed."
+  },
+  {
+   "q": "Who is Medfield's local health contact?",
+   "a": "The Medfield Board of Health. Clinic licensure sits with the Massachusetts Department of Public Health. Book the free on-site assessment at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); town facility research (market context, not clients); 42 CFR 416.51(a); CMS Exhibit 351; Medfield Board of Health page."
+}

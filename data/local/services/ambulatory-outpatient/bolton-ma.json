@@ -1,0 +1,56 @@
+{
+ "meta": "Endoscopy and outpatient procedure room cleaning near Bolton, MA: the room around the scope, a one-way reprocessing path and signed nightly records.",
+ "answer": "Endoscopy is the outpatient setting where housekeeping and clinical work sit closest together, and the line between them has to be drawn on paper. Dory's Cleaning Services, 7 miles south of Bolton in Marlborough, cleans the procedure room and the reprocessing space around the scopes while your technicians keep every scope, washer and instrument.",
+ "sections": [
+  {
+   "heading": "Where Bolton fits",
+   "paragraphs": [
+    "Bolton has 5,665 residents across 19.9 square miles, and its listed healthcare is small: a general dental practice and Bolton Country Manor, the town's elderly housing complex, which is senior housing rather than a care facility. No endoscopy unit, surgery center or hospital is on record in town.",
+    "That shapes who reads this page. It is written for gastroenterology groups and procedure suites in the towns around Bolton, and for anyone planning one. We name local places only to describe the area; none of them is presented as work we do."
+   ]
+  },
+  {
+   "heading": "The scope belongs to your team, the room belongs to the scope",
+   "paragraphs": [
+    "Flexible endoscopes go through manual cleaning, high-level disinfection and drying under the manufacturer's instructions for use. That is clinical work for trained reprocessing staff, and no cleaning contractor should touch it. What a contractor owns is everything the scope passes on its way through the suite:",
+    [
+     "The procedure stretcher, its rails and the controls along its side.",
+     "The video tower exterior, monitor housings and the cables that hang toward the floor.",
+     "Suction canister holders and the wall surfaces behind them, where splash lands.",
+     "Keyboards and the documentation station beside the stretcher.",
+     "Sinks' exteriors and counters in the reprocessing room once your technician releases them.",
+     "Transport carts used to carry soiled scopes, cleaned on the dirty side only."
+    ],
+    "Each equipment finish has its own cleaning instruction from the maker. The scope should list which product goes on the tower and which on the stretcher, because a disinfectant that is fine on a vinyl mattress can cloud a monitor screen."
+   ]
+  },
+  {
+   "heading": "Keeping the reprocessing path one-way",
+   "paragraphs": [
+    "The CDC outpatient infection prevention checklist asks for a workflow that moves from contaminated to clean without crossing back. Cleaning breaks that rule more often than people admit: one cart, one bucket and one person walking from the decontamination sink to the drying cabinet.",
+    "Our sequence in a reprocessing room runs the other way round. The clean side and storage area come first, with their own cloths. The decontamination side comes last, with dedicated cloths and a dedicated mop head, and the cleaner leaves through the soiled door rather than walking back. Drying cabinets and scope storage are wiped outside only, and only where your team allows it."
+   ]
+  },
+  {
+   "heading": "What goes in the binder",
+   "paragraphs": [
+    "A signed completion record for each procedure room and the reprocessing area, a product list with EPA registration numbers and label contact times, and the Safety Data Sheets. The full terminal-clean method is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and other settings in town are covered on [our Bolton page](/locations/bolton-ma). Suites in [Berlin](/services/ambulatory-outpatient/berlin-ma) and [Stow](/services/ambulatory-outpatient/stow-ma) are close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will your cleaners ever handle a scope or load an automated reprocessor?",
+   "a": "No. Scopes, reprocessors, test strips and instrument trays stay with your trained staff. If an item blocks a surface, your technician moves it."
+  },
+  {
+   "q": "Do you clean the floor under fixed towers and booms?",
+   "a": "Yes. The terminal clean covers the entire floor, including under anything fixed in place, because that is where fluid and dust settle."
+  },
+  {
+   "q": "Who handles local health questions in Bolton?",
+   "a": "The Bolton Board of Health is the municipal contact. Clinic licensure and surveys sit with the Massachusetts Department of Public Health and your accreditor. The on-site assessment is free; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); town facility research (market context, not clients); CDC Infection Prevention Checklist for Outpatient Settings; Bolton Board of Health page."
+}

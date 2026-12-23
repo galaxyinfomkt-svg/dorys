@@ -1,0 +1,54 @@
+{
+ "meta": "Rehab clinic cleaning in Westborough, MA: an audit that checks each mat, ball and band against its maker's cleaning instructions before it is shared.",
+ "answer": "Westborough clinics can ask Dory's Cleaning Services, 6.2 miles northeast in Marlborough, to start with an equipment audit instead of a cleaning schedule. Every shared item in the gym is matched to the maker's cleaning instructions, because CDC guidance treats a reusable item with no such instructions as unsuitable for use between patients.",
+ "sections": [
+  {
+   "heading": "Two kinds of rehab in one town",
+   "paragraphs": [
+    "Westborough (ZIPs 01580, 01581 and 01582) has 21,567 residents and two operating specialty hospitals. Whittier Rehabilitation Hospital Westborough is an acute rehabilitation hospital with a long-term acute care unit, and Reliant Medical Group runs a large multi-specialty office building in town. Outpatient therapy is represented by practices such as Central Mass Physical Therapy & Wellness.",
+    "This page is about the outpatient gym. An inpatient rehabilitation hospital works under hospital rules and its own environmental services program, which is a different job with a different regulator. The outpatient clinic has fewer rules written for it, and that is where gaps in equipment care tend to hide."
+   ]
+  },
+  {
+   "heading": "The audit, item by item",
+   "paragraphs": [
+    "A walk through a typical gym turns up dozens of shared objects, each with its own material. The audit asks the same four questions of each one:",
+    [
+     "Does the manufacturer publish cleaning and disinfection instructions? If not, CDC's position is that the item should not be shared between patients.",
+     "Which products do those instructions allow, and at what wet time?",
+     "Who cleans it between patients, and who does the full clean at day's end?",
+     "Is the surface still intact, or has wear made it impossible to disinfect?"
+    ],
+    "The answers usually sort the gym into three piles: items the crew can clean on the evening round, items staff must handle between sessions, and items to retire or replace."
+   ]
+  },
+  {
+   "heading": "Where the audit usually lands",
+   "paragraphs": [
+    "Smooth, hard items such as dumbbells, kettlebells, parallel bars and treadmill handles rarely cause trouble. The arguments start with softer gear. Foam rollers, therapy balls and fabric-covered mats vary widely between brands, and some carry no instructions at all. Resistance bands and their handles are handled constantly and often stored in one shared tub, which mixes clean with used. Treadmill and bike consoles are electronics, so the maker's instructions on liquid and product decide what touches them.",
+    "Once the audit is settled, the cleaning schedule writes itself and the product list on file matches what is actually in the gym."
+   ]
+  },
+  {
+   "heading": "Keeping the list current",
+   "paragraphs": [
+    "Gyms change their equipment over time. Any new item should go through the same four questions before it joins the floor, and the log should note damaged surfaces as they appear. Our full method is on the [rehabilitation clinic cleaning page](/services/rehabilitation-clinics); other healthcare work in town is listed under [Westborough](/locations/westborough-ma). Gyms in [Shrewsbury](/services/rehabilitation-clinics/shrewsbury-ma) and [Grafton](/services/rehabilitation-clinics/grafton-ma) are close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Some of our foam equipment came with no cleaning instructions. What should we do?",
+   "a": "Ask the maker for them first. If none exist, CDC guidance says the item is not suitable for multi-patient use, so the choice is single-patient use or replacement."
+  },
+  {
+   "q": "Does the Westborough Public Health Department inspect therapy clinics?",
+   "a": "The Westborough Board of Health and Public Health Department handle local environmental-health matters. Clinic licensing in Massachusetts sits with the state Department of Public Health."
+  },
+  {
+   "q": "How long does an equipment audit take to arrange?",
+   "a": "It starts with the free on-site assessment. Call (978) 307-8107 and have your equipment list ready, since that speeds the walk-through."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS; CDC Infection Prevention Checklist for Outpatient Settings and Core Practices; Westborough Public Health Department page; facility names are market context, not clients."
+}

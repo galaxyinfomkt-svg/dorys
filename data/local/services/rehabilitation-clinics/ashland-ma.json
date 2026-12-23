@@ -1,0 +1,56 @@
+{
+ "meta": "Rehab clinic cleaning in Ashland, MA: a written split of who cleans each piece of gym equipment, therapist between patients or crew at close.",
+ "answer": "In most Ashland therapy clinics, the cleaning gap is not a missing product but a missing name: nobody wrote down who wipes the parallel bars. Dory's Cleaning Services starts outpatient rehab work in Ashland (ZIP 01721), 7.3 miles southeast of Marlborough, with a one-page split of duties by equipment.",
+ "sections": [
+  {
+   "heading": "A town of small independent practices",
+   "paragraphs": [
+    "Ashland, with 18,832 residents, has no hospital, surgery center or hospital-affiliated campus inside its borders; the regional medical center's buildings are in neighboring towns. Its healthcare is small independent practices, among them Platinum Physical Therapy - Ashland. Waterview Lodge Rehabilitation & Healthcare provides skilled nursing and rehab in a residential setting. These are market context only.",
+    "Small independent clinics run lean, and the same therapist may treat, document and wipe down equipment in one hour. That is exactly when duties blur."
+   ]
+  },
+  {
+   "heading": "What the CDC checklist asks first",
+   "paragraphs": [
+    "The CDC's outpatient infection prevention checklist opens its environmental cleaning section by asking for written policies on routine cleaning and disinfection, including who is responsible for what. A clinic that says \"everyone wipes everything\" has, on paper, made nobody responsible."
+   ]
+  },
+  {
+   "heading": "The split, item by item",
+   "paragraphs": [
+    [
+     "Treatment tables and plinths: therapist cleans and disinfects between patients; crew does the full pass at close, including frames and bases.",
+     "Exercise mats: therapist wipes the contact surface after each use; crew cleans both sides and the floor beneath at close.",
+     "Free weights and kettlebells: therapist wipes the grip after use; crew cleans every piece end to end at close.",
+     "Resistance bands and handles: clinic sets whether bands are single-patient; crew wipes handles and storage hooks at close.",
+     "Treadmill and bike handles and consoles: therapist wipes after each patient; crew cleans consoles, rails and frames at close.",
+     "Parallel bars and balance equipment: therapist wipes the rails a patient held; crew does rails, uprights and floor anchors at close.",
+     "Check-in, waiting seating, restrooms, door handles and light switches: crew, daily, with added passes if the clinic asks."
+    ],
+    "Each row also names the product and its label contact time, so the therapist and the crew use compatible chemistry on the same vinyl."
+   ]
+  },
+  {
+   "heading": "Keeping the split alive",
+   "paragraphs": [
+    "Post the page where staff can see it, review it when equipment or products change, and check the service log against it once a month. New equipment is the usual way a split falls apart: a new balance trainer arrives, and nobody adds a row for it.",
+    "The full gym scope and the documents we leave on file are on our [rehabilitation clinic cleaning page](/services/rehabilitation-clinics). For other settings in town see [Ashland](/locations/ashland-ma), and for nearby gyms see [Sherborn](/services/rehabilitation-clinics/sherborn-ma) and [Hopkinton](/services/rehabilitation-clinics/hopkinton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our therapists are too busy to disinfect between every patient. Can the crew do it?",
+   "a": "Between-patient turnover belongs with the people in the room, because the next patient is already waiting. What helps is a product with a contact time short enough to fit the turnover, which we can look at during the walkthrough."
+  },
+  {
+   "q": "Do bands and foam rollers belong on the split?",
+   "a": "Yes, even if the answer is \"single patient, sent home.\" Writing that down stops shared use of an item that cannot be disinfected."
+  },
+  {
+   "q": "Who is the local health contact for an Ashland clinic?",
+   "a": "The Ashland Board of Health and Health Department. The free on-site assessment, which drafts the split with your director, can be booked at (978) 307-8107."
+  }
+ ],
+ "sources": "CDC Infection Prevention Checklist for Outpatient Settings, Section I item A; U.S. Census Bureau 2020; USPS (ZIP); public listings (therapy clinic, Waterview Lodge); facility names are market context, not clients."
+}

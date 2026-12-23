@@ -1,0 +1,62 @@
+{
+ "meta": "Winchester, MA procedure-room cleaning that starts with your equipment: lights, booms and monitors cleaned with products their makers allow.",
+ "answer": "Most outpatient procedure space tied to Winchester's hospital sits in satellite centers outside town, so a Winchester ambulatory scope usually covers a hospital-adjacent practice suite or one being planned. Dory's Cleaning Services serves Winchester (ZIP 01890) from Marlborough, 22.1 miles west, and starts every procedure-room scope with the equipment, because finishes are where the wrong product does lasting harm.",
+ "sections": [
+  {
+   "heading": "Where Winchester's procedure work actually happens",
+   "paragraphs": [
+    "Winchester Hospital, a 229-bed community hospital under Beth Israel Lahey Health, offers emergency, surgical, cancer and maternity services on its campus. Its satellite outpatient centers, though, are in neighboring communities such as Woburn and Medford rather than in Winchester itself. The hospital is market context here, not a client.",
+    "For a town of 22,970 on six square miles, that leaves procedure rooms inside practice suites, and plans for new ones, as the local ambulatory work."
+   ]
+  },
+  {
+   "heading": "Read the equipment manual before the bottle",
+   "paragraphs": [
+    "Procedure lights, boom arms, monitors and anesthesia machine exteriors each come with manufacturer cleaning instructions that list compatible chemistries. A disinfectant that works well on a countertop can cloud a clear light cover, craze plastic housings or lift printed labels when used every night for months. Equipment exteriors should be cleaned with products compatible with their finishes, and the scope should say which product goes on which item.",
+    "At the walkthrough we ask for:",
+    [
+     "Make and model of the procedure lights, booms and monitors in each room.",
+     "The manufacturer's list of approved cleaning agents for each.",
+     "Your current disinfectant, its EPA registration number and its contact time.",
+     "Any surface your biomedical team has already flagged as sensitive."
+    ],
+    "Where the house disinfectant conflicts with a manufacturer list, the conflict is settled with your infection preventionist before the first night, not discovered after a lens turns cloudy."
+   ]
+  },
+  {
+   "heading": "High to low, clean to dirty, inside one room",
+   "paragraphs": [
+    "Once the products are settled, the terminal clean runs in a fixed order so nothing that falls is cleaned twice and nothing cleaned is touched again:",
+    [
+     "Light heads, handles and boom arms, from the ceiling mount down.",
+     "Monitors, cables, IV poles and machine exteriors.",
+     "Procedure table and stretcher, including rails and the underside of pads.",
+     "Scrub sink handles, push plates, switches and workstation surfaces.",
+     "Kick buckets and step stools, then the full floor, with movable items rolled aside."
+    ],
+    "A signed completion record closes each room."
+   ]
+  },
+  {
+   "heading": "Next steps",
+   "paragraphs": [
+    "The complete protocol is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and all healthcare settings we cover in town are on [our Winchester page](/locations/winchester-ma). See also [Woburn](/services/ambulatory-outpatient/woburn-ma) and [Medford](/services/ambulatory-outpatient/medford-ma). The on-site assessment is free; call (978) 307-8107."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our light manufacturer does not allow the disinfectant we use everywhere else. What then?",
+   "a": "The scope names a second, compatible product for that equipment only, with its own contact time, and the room checklist states which product goes on which surface so nobody has to remember."
+  },
+  {
+   "q": "Is the floor under fixed booms and equipment included?",
+   "a": "Yes. The terminal clean covers the entire floor, so movable equipment is rolled aside and the area beneath fixed booms is reached rather than mopped around."
+  },
+  {
+   "q": "Who chooses the disinfectant?",
+   "a": "Your center, through its infection control program. We work to that choice, and if a product conflicts with an equipment manufacturer's instructions, we raise it with your team before using it."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Guidelines for Environmental Infection Control in Health-Care Facilities; facility names are market context, not clients."
+}

@@ -1,0 +1,62 @@
+{
+ "meta": "Nursing home cleaning for Harvard, MA and nearby: designing a cleaning log that answers a surveyor's question, how do you know this room was cleaned.",
+ "answer": "Sooner or later every survey team asks the same thing: how do you know this room was cleaned? Harvard has no nursing home or assisted living in our record, so this page is for long-term care administrators in the towns around it. Dory's Cleaning Services, about 11.1 miles south in Marlborough, builds skilled nursing work around a log that can answer that question on paper.",
+ "sections": [
+  {
+   "heading": "A town without a care building",
+   "paragraphs": [
+    "Harvard (ZIP 01451) counts 6,851 people over 26.4 square miles. Its recorded healthcare is two dental offices and one physical therapy clinic, and our record notes there is no assisted living or memory care in town. Operators reading this are more likely to run buildings in Ayer, Bolton or Littleton."
+   ]
+  },
+  {
+   "heading": "What a useful log records",
+   "paragraphs": [
+    "A sheet that says rooms cleaned with a single signature at the bottom proves very little. The fields that hold up are specific:",
+    [
+     "Room or area, written as the building names it.",
+     "Type of clean: daily, discharge, isolation, or outbreak pass.",
+     "Date, start time and the initials of the person who did it.",
+     "Product used, by name, so it can be matched to the product list and its contact time.",
+     "Anything found damaged or left undone, with a note of who was told."
+    ],
+    "That last field matters most. A log that never records a problem reads as a log nobody really fills in."
+   ]
+  },
+  {
+   "heading": "The papers that sit beside it",
+   "paragraphs": [
+    "The log points to other records, and those should be on site and current:",
+    [
+     "A product list with EPA registration numbers and label contact times.",
+     "Safety Data Sheets for every chemical on the carts.",
+     "Training records for housekeeping staff on product handling and bloodborne pathogens.",
+     "A supervisor checklist with correction notes, showing that someone checks the work and fixes what was missed.",
+     "The outbreak escalation plan, so a surveyor can see what changes when precautions start."
+    ],
+    "All of it belongs to the facility and stays in the building."
+   ]
+  },
+  {
+   "heading": "Using the log before the surveyor does",
+   "paragraphs": [
+    "The infection preventionist can read a month of logs in a few minutes and spot patterns: a wing where isolation cleans are always late in the day, a product that never appears, a room with repeated damage notes. That is quality assurance from the paperwork you already have. The CMS infection control tag, F880, was cited at 51.4 percent of Massachusetts facilities on their latest standard survey, so showing your environmental share clearly is worth the effort.",
+    "The full skilled nursing protocol is on the [skilled nursing cleaning page](/services/skilled-nursing). Other services for the town are under [Harvard](/locations/harvard-ma), and operators nearby can see the [Ayer](/services/skilled-nursing/ayer-ma) and [Bolton](/services/skilled-nursing/bolton-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should the cleaning log be on paper or digital?",
+   "a": "Either works if it captures the same fields and a surveyor can see it on request without waiting for someone to log in. Pick what your staff will actually complete."
+  },
+  {
+   "q": "Who covers local health questions in Harvard?",
+   "a": "The Harvard Board of Health. Nursing facilities are surveyed by the Massachusetts Department of Public Health for the state and for CMS."
+  },
+  {
+   "q": "Can you look at the logs we use now?",
+   "a": "Yes, bring them to the free on-site assessment and we can compare them with the fields above. Call (978) 307-8107 to set a time."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS; CMS Health Deficiencies file (F880); Harvard Board of Health; facility names are market context, not clients."
+}

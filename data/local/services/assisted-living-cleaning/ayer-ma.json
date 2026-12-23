@@ -1,0 +1,61 @@
+{
+ "meta": "Assisted living cleaning in Ayer, MA with an outbreak level written in advance: what changes for stomach and respiratory illness and who calls it.",
+ "answer": "When a stomach bug moves through an assisted living residence, housekeeping is one of the few levers the building fully controls, and the plan has to exist before the first case. Dory's Cleaning Services serves Ayer (ZIP 01432) from Marlborough, 15.3 miles south, and writes an outbreak level into each residence scope so the switch happens the day the residence calls it.",
+ "sections": [
+  {
+   "heading": "Ayer's care setting since 2024",
+   "paragraphs": [
+    "Our record for Ayer lists Nashoba Park Assisted Living and Ayer Valley Rehab and Nursing, named here as market context and not as clients. Nashoba Valley Medical Center closed permanently on 31 August 2024, and there is no hospital or emergency department in town today. UMass Memorial is building a satellite emergency facility in neighboring Groton, scheduled to open in 2027.",
+    "For a residence in Ayer that puts weight on prevention inside the building, because the nearest emergency care is out of town."
+   ]
+  },
+  {
+   "heading": "Routine level and outbreak level",
+   "paragraphs": [
+    "Every Massachusetts residence must have a plan to prevent and limit communicable disease (651 CMR 12.04(12)). Housekeeping should appear in it as two clearly separated levels.",
+    "Routine level:",
+    [
+     "Common areas and dining rooms cleaned daily.",
+     "Handrails, elevator buttons and shared restrooms several times a day.",
+     "Apartments on their service-plan schedule."
+    ],
+    "Outbreak level, started and ended by the residence:",
+    [
+     "Touch points such as rails, buttons, door handles and chair arms cleaned more often.",
+     "A disinfectant with a label claim for the organism in question, kept wet for its full contact time, which is often longer than the routine product's.",
+     "Dining tables and chairs disinfected after each seating if communal meals continue.",
+     "Affected apartments cleaned last in the sequence, with dedicated cloths and mop heads.",
+     "Gloves and gowns as the residence directs."
+    ]
+   ]
+  },
+  {
+   "heading": "Vomit and diarrhea events",
+   "paragraphs": [
+    "Gastrointestinal events need a set sequence because the material spreads well beyond what is visible. The housekeeper puts on protective equipment, covers and removes the bulk with absorbent material, cleans the area and then a wider margin around it, and applies the outbreak disinfectant to the whole zone. The cart stays outside the apartment door. Soiled linen goes to laundry under its own procedure, never into the housekeeping cart."
+   ]
+  },
+  {
+   "heading": "Stepping back down",
+   "paragraphs": [
+    "The residence decides when the outbreak level ends, and housekeeping returns to routine only on that word. Signed logs show which days ran at which level, what was cleaned and with which product, so the residence can show its plan was followed.",
+    "The full housekeeping method is on our [assisted living service page](/services/assisted-living-cleaning), and other settings we cover in town are on [our Ayer page](/locations/ayer-ma). Residences in [Groton](/services/assisted-living-cleaning/groton-ma) and [Littleton](/services/assisted-living-cleaning/littleton-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who decides when housekeeping moves to outbreak cleaning?",
+   "a": "The residence, following its communicable disease plan. Housekeeping starts the outbreak level when told and stays on it until the residence says the outbreak is over."
+  },
+  {
+   "q": "Are affected apartments cleaned first or last?",
+   "a": "Last, with cloths and mop heads kept for those apartments alone, so the route through the building never carries contamination from a sick resident's room to a well one."
+  },
+  {
+   "q": "What records come out of an outbreak week?",
+   "a": "Signed service logs with dates, areas and products, the product list with EPA registration numbers, and Safety Data Sheets for anything brought in for the outbreak."
+  }
+ ],
+ "sources": "651 CMR 12.04 (Massachusetts Executive Office of Elder Affairs); USPS (ZIP); public reporting on the August 2024 Nashoba Valley Medical Center closure; facility names are market context, not clients."
+}

@@ -1,0 +1,55 @@
+{
+ "meta": "Ambulatory center cleaning in Weymouth, MA: cleaning staff on your infection control training file and a checklist tied to the guideline you adopted.",
+ "answer": "Weymouth's outpatient work gathers along Columbian Street around a regional hospital campus, and centers there are surveyed on whether their cleaning staff were trained, not only on whether rooms look clean. Dory's Cleaning Services serves Weymouth (ZIP 02188) from Marlborough, 32.5 miles west, and writes each ambulatory scope so the training question has a documented answer.",
+ "sections": [
+  {
+   "heading": "The Columbian Street cluster",
+   "paragraphs": [
+    "South Shore Hospital, a Level II trauma center, is the anchor. Around it our facility file lists the Dana-Farber Brigham Cancer Center at South Shore Health, the Grayken Center for Treatment and a multispecialty group practice, which together make Weymouth a dense outpatient market for a city of 57,437. We name them as context only; they are not clients.",
+    "In a market this dense, the paperwork behind a clean gets read as closely as the room itself, which is why this page is about records more than mops."
+   ]
+  },
+  {
+   "heading": "The line on the worksheet about cleaning staff",
+   "paragraphs": [
+    "The federal surveyor worksheet for surgery centers names cleaning staff as their own category in the center's infection control training, and asks for documentation that they were trained (CMS Exhibit 351, questions 19, 19b, 19d and 19e). A contracted crew is still cleaning staff. If their training lives only in the vendor's office, the center cannot show it on survey day.",
+    "A training file that holds up usually contains:",
+    [
+     "The names of the people who actually clean your rooms, kept current when the roster changes.",
+     "Topics covered: bloodborne pathogens exposure, your disinfectants and their contact times, sterile processing flow and spill response.",
+     "The date of each session and who delivered it.",
+     "A signature from each person trained."
+    ],
+    "Ask any vendor, before signing, how that record gets to your file and how quickly it is updated when a new person joins the crew."
+   ]
+  },
+  {
+   "heading": "One guideline, named on both sides",
+   "paragraphs": [
+    "Under 42 CFR 416.51(b) a surgery center must show that it considered, selected and implemented nationally recognized infection control guidelines, and environmental services fall inside that program. Because the program is a Condition for Coverage, a gap here can draw a condition-level citation.",
+    "The practical step is small. Whatever guideline your program adopted, often the CDC Guidelines for Environmental Infection Control in Health-Care Facilities, the cleaning checklist and the product list should cite the same document, so a surveyor reading both sees one standard rather than two that happen to overlap."
+   ]
+  },
+  {
+   "heading": "Getting started on the South Shore",
+   "paragraphs": [
+    "The room-by-room protocol is on our [ambulatory and outpatient service page](/services/ambulatory-outpatient), and other healthcare settings we cover here are on [our Weymouth page](/locations/weymouth-ma). Centers in [Braintree](/services/ambulatory-outpatient/braintree-ma) and [Quincy](/services/ambulatory-outpatient/quincy-ma) are a few miles away. Book the free on-site assessment at (978) 307-8107."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does our contracted cleaning crew have to appear in our infection control training records?",
+   "a": "Yes. The surveyor worksheet lists cleaning staff as a training category, so whether the crew is trained by your center or by the vendor, the record should sit in your center's file."
+  },
+  {
+   "q": "Which guideline should the cleaning checklist reference?",
+   "a": "The one your infection control program adopted. Many ambulatory centers use the CDC environmental infection control guidelines; the checklist and product list should name it in the same words your program does."
+  },
+  {
+   "q": "What documents do we hold after the first month?",
+   "a": "A terminal-cleaning checklist for each procedure room, a product list with EPA registration numbers and contact times, Safety Data Sheets, signed room completion records, and ATP or fluorescent-marker results when those checks are run."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); CMS Exhibit 351; 42 CFR 416.51; facility names are market context, not clients."
+}

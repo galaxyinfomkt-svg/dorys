@@ -1,0 +1,56 @@
+{
+ "meta": "Outpatient procedure cleaning for Dover, MA practices: training records for every cleaner, kept on site, because the CMS worksheet asks for them.",
+ "answer": "Ask most cleaning vendors for proof their staff were trained in infection control and you get a promise, not a file. Dory's Cleaning Services, based in Marlborough about 15.4 miles northwest of Dover, treats those training records as part of the outpatient cleaning job, since the federal surgery center worksheet names cleaning staff on its own line.",
+ "sections": [
+  {
+   "heading": "Dover, Massachusetts, not Dover, New Hampshire",
+   "paragraphs": [
+    "Search for outpatient care in Dover and most results point somewhere else. Wentworth-Douglass and Dover Family Practice are in Dover, New Hampshire. Inside this Dover, a town of 5,923 people, the listed healthcare is a single general dental practice. There is no surgery center or procedure suite on record.",
+    "So this page speaks to two groups: anyone setting up procedure space in Dover, and outpatient centers in the towns around it, including [Medfield](/services/ambulatory-outpatient/medfield-ma) and [Needham](/services/ambulatory-outpatient/needham-ma), that want a vendor ready for a survey. The dental practice is named only as context, never as an account."
+   ]
+  },
+  {
+   "heading": "What the surveyor asks about cleaning staff",
+   "paragraphs": [
+    "CMS Exhibit 351, the infection control worksheet used in surgery center surveys, lists cleaning staff as a training category in questions 19, 19b, 19d and 19e and asks for documentation that they were trained. It ties back to 42 CFR 416.51(b), the infection control program. A center that contracts out cleaning still has to show the training happened. If the vendor cannot produce it, the gap is the center's."
+   ]
+  },
+  {
+   "heading": "What a complete training file contains",
+   "paragraphs": [
+    "For every person assigned to your suite, the file should hold dated records covering:",
+    [
+      "Personal protective equipment: what to wear for routine cleaning, for a blood spill and for an isolation room, and how to take it off without contaminating hands.",
+      "Each product on the cart, its EPA registration number, its label contact time and what it must not be used on.",
+      "The terminal-clean sequence for your rooms, high to low and clean to dirty.",
+      "Sterile processing flow and the rule that instruments and sterile packs are never moved by cleaning staff.",
+      "The written procedure for a gross blood spill.",
+      "Your center's own protocols, signed off after a walkthrough of your space."
+    ],
+    "Each topic gets a competency sign-off and an annual refresh, and the file stays at your site so it can be handed over during a survey without a phone call to anyone's office."
+   ]
+  },
+  {
+   "heading": "Letting your infection preventionist teach part of it",
+   "paragraphs": [
+    "Some centers want their own infection preventionist to deliver the site-specific portion, such as the isolation room process or the sterile processing route. That works well and should be written into onboarding, with the date and the trainer recorded in the same file.",
+    "The terminal-clean method and the other documents we leave on file are listed on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For dental and other healthcare cleaning in town, see [our Dover page](/locations/dover-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What happens to the training file when a new cleaner joins our suite?",
+   "a": "The new record goes into the same on-site file, with the topics covered, the date and the competency sign-off for your protocols."
+  },
+  {
+   "q": "Who handles municipal health questions in Dover?",
+   "a": "The Dover Board of Health. Clinic licensure and surveys belong to the Massachusetts Department of Public Health and your accreditor."
+  },
+  {
+   "q": "Can we see the training file before signing?",
+   "a": "Yes. Ask for the outline during the free on-site assessment; call (978) 307-8107 to book it."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); town facility research (market context, not clients); CMS Exhibit 351 questions 19-19e; 42 CFR 416.51(b); Dover Board of Health page."
+}

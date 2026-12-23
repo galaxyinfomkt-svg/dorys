@@ -1,0 +1,55 @@
+{
+ "meta": "Medical office cleaning in Auburn, MA with color-coded cloths and mops, so nothing from a restroom ever reaches an exam room, and a log that shows it.",
+ "answer": "The cloth is the most common way a cleaner moves germs from one room to the next. Dory's Cleaning Services cleans physician offices in Auburn, ZIP code 01501, 18.1 miles southwest of our Marlborough base, with a color-coded system that keeps restroom tools out of exam rooms and a visit order that runs from cleanest to dirtiest.",
+ "sections": [
+  {
+   "heading": "Medical office buildings without a hospital",
+   "paragraphs": [
+    "Auburn, a town of 16,889, has no hospital, but it has an outsized outpatient presence: a large Reliant Medical Group multi-specialty building, The Endoscopy Center for ambulatory endoscopy and surgery, and ReadyMED urgent care. These are market context, not accounts of ours. An independent practice in town works in the same market as those system-run buildings, and its exam rooms are judged by the same eye."
+   ]
+  },
+  {
+   "heading": "How a color code works in practice",
+   "paragraphs": [
+    "Each zone of the office gets its own cloth and mop color, and the colors never cross:",
+    [
+     "Offices, consult rooms and reception: one color.",
+     "Exam and procedure rooms: a second color.",
+     "Restrooms: a third, used nowhere else.",
+     "Soiled utility, lab drop-off and specimen areas: a fourth."
+    ],
+    "A cloth is folded so each face is used once, then goes into a used bag rather than back into the bucket. Mop pads follow the same colors, and a fresh pad starts each zone. Colors are posted in the janitor closet so anyone covering a shift uses the same key."
+   ]
+  },
+  {
+   "heading": "The order of a visit",
+   "paragraphs": [
+    "Color coding needs a direction to go with it. The visit starts in offices and consult rooms, moves through reception and the waiting area, then exam rooms, and ends in restrooms and the soiled utility room. Visibly soiled surfaces are cleaned first, because a disinfectant's label claim assumes a pre-cleaned surface, and then the EPA-registered product stays wet for its full contact time.",
+    "Patient-contact surfaces between visits, such as the exam table paper, blood pressure cuffs and otoscope tips, stay with your clinical staff under your own policy."
+   ]
+  },
+  {
+   "heading": "Bins and pails, not just liners",
+   "paragraphs": [
+    "OSHA's bloodborne pathogens standard, 29 CFR 1910.1030, asks for reusable bins and pails that may become contaminated to be inspected and decontaminated on a schedule, and cleaned right away when visibly soiled. A new liner over a soiled can does not meet that. The written schedule should name the interval, and the log records when each bin was done.",
+    "For a clinic holding a Department of Public Health clinic license under 105 CMR 140, those records sit alongside the clinic's own infection control files.",
+    "Read the full protocol on our [medical office cleaning page](/services/medical-office-cleaning). Other settings in town are under [Auburn services](/locations/auburn-ma), and practices next door are covered on our [Millbury](/services/medical-office-cleaning/millbury-ma) and [Worcester](/services/medical-office-cleaning/worcester-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do we have to use your color code?",
+   "a": "If your practice already has one, we follow yours so staff and crew read the same key. If not, the scope sets one and the colors are posted in your supply area."
+  },
+  {
+   "q": "Isn't a fresh cloth for every room enough?",
+   "a": "It helps, but colors make the rule visible. Anyone walking into an exam room can see at a glance that a restroom cloth has no business being there."
+  },
+  {
+   "q": "Who in Auburn handles local health questions?",
+   "a": "The Auburn Board of Health, through its Public Health Division, handles local matters, while the Department of Public Health licenses clinics. Book a free on-site assessment at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); OSHA 29 CFR 1910.1030; 105 CMR 140; Town of Auburn Board of Health; facility names are market context, not clients."
+}

@@ -1,0 +1,54 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Sutton, MA: one-way flow from soiled to clean, terminal cleans after the last case, records tied to your street address.",
+ "answer": "Sutton has no surgery center on our records, so ambulatory cleaning here means smaller outpatient suites, procedure rooms inside practices and plans for new ones. Dory's Cleaning Services covers Sutton (ZIP 01590) from our Marlborough base, 17.9 miles to the northeast, and builds each scope on one rule: soiled work moves toward clean work, never back.",
+ "sections": [
+  {
+   "heading": "What the Sutton record shows, and one trap in it",
+   "paragraphs": [
+    "Our facility file for Sutton lists an outpatient dialysis center operated by Fresenius Kidney Care, a ConvenientMD urgent care and a UMass Memorial internal medicine office, plus two dental practices. There is no ambulatory surgery center or endoscopy suite. None of these is a client; they show the kind of buildings that carry outpatient work in town.",
+    "The dialysis listing carries a quirk any site manager here should know about: the operator brands it as Oxford, MA, although the street address is in Sutton. A cleaning contract, a waste manifest and a service log should all name the physical address, because a surveyor reconciles the paper against the door they walked through.",
+    "With 9,357 residents spread over 32.4 square miles, outpatient space in Sutton is scattered rather than lined up on one medical road. That argues for a scope written for each suite, with its own start time and room list, instead of one template copied from site to site."
+   ]
+  },
+  {
+   "heading": "One direction through the reprocessing room",
+   "paragraphs": [
+    "The CDC outpatient checklist asks whether instrument reprocessing runs one way, from contaminated to clean, with a visible separation between soiled and clean workspaces (Section II, item C). Your clinical staff own the instruments. The cleaning scope owns the room around them, and that is where the one-way rule usually breaks: a single mop drags the decontamination floor onto the clean side, or a cloth used at the soiled sink ends up on the packaging counter.",
+    [
+     "Separate cloths and mop heads for the decontamination side and the clean side, kept apart on the cart.",
+     "Clean side first, soiled side second, then out of the room, with no return trip using the same tools.",
+     "Sinks, counters, cabinet fronts and floors cleaned; sterilizers, washers and wrapped packs left untouched.",
+     "Bags from the soiled side tied and carried out without crossing the clean counter."
+    ]
+   ]
+  },
+  {
+   "heading": "After the final case of the day",
+   "paragraphs": [
+    "Turning a room between patients belongs to your perioperative or clinical team. The contracted part is the terminal clean after the last case on every day the room is used, which federal surveyors check as its own line, separate from the between-case turn (CMS Exhibit 351, Section IV, items A and B).",
+    "The order is high to low and clean to dirty: procedure lights and booms, then equipment exteriors, monitors and cables, the table and stretcher, kick buckets and step stools, and last the entire floor, with movable furniture pulled out. Each room closes with its own signed completion record."
+   ]
+  },
+  {
+   "heading": "Bringing it to a walkthrough",
+   "paragraphs": [
+    "Before the free on-site assessment, gather three things: your case schedule, including how late the last case can run; the disinfectants your center already stocks, with EPA registration numbers and contact times; and a floor plan of the reprocessing area. The full protocol sits on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and every healthcare setting we cover in town is on [our Sutton page](/locations/sutton-ma). Centers in [Grafton](/services/ambulatory-outpatient/grafton-ma) and [Millbury](/services/ambulatory-outpatient/millbury-ma) are a short drive away. Call (978) 307-8107 to book."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our paperwork says Oxford, but the building is in Sutton. Which address goes on the cleaning contract?",
+   "a": "The physical street address. Logs, product lists and the contract should match the door that a surveyor or the Sutton Board of Health would walk through, with the mailing name noted beside it if that helps your billing office."
+  },
+  {
+   "q": "Will the terminal clean push back our first case the next morning?",
+   "a": "It should not. Terminal cleaning starts after your last case and is planned to finish before the room is needed again. If end times vary, the scope can set an on-call start instead of a fixed hour."
+  },
+  {
+   "q": "Do you touch instruments or sterile packs?",
+   "a": "No. Instruments, sterile supplies and the sterilizer stay with your trained clinical staff, and regulated waste stays with your contracted medical-waste hauler."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Infection Prevention Checklist for Outpatient Settings; CMS Exhibit 351; facility names are market context, not clients."
+}

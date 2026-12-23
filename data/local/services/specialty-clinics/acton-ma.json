@@ -1,0 +1,55 @@
+{
+ "meta": "Specialty clinic cleaning in Acton, MA: imaging workstations, keyboards and control panels cleaned with methods their manufacturers allow.",
+ "answer": "Acton has no hospital and no hospital-system outpatient campus, so specialty rooms in town sit inside independent practices that write their own infection control rules. Dory's Cleaning Services cleans specialty suites in Acton (ZIP 01720) by working from those rules and from the manufacturer's instructions for each piece of equipment, starting with the screens, keyboards and control panels that most crews get wrong.",
+ "sections": [
+  {
+   "heading": "Independent practice, independent rulebook",
+   "paragraphs": [
+    "The town's main medical employer is Acton Medical Associates, a physician-owned group founded in 1955 that runs an on-site lab, imaging and weekend urgent care. We name it only to describe the market. In an independent setting like this, there is no system-wide environmental services office handing down a product list, so the practice administrator decides what goes on the shelf.",
+    "That puts more weight on the first conversation. Before anything is wiped, we ask for your written infection control policy, the products you already approve, and the instruction sheets for the equipment in each room. Where those three disagree, the equipment maker's instructions usually settle it."
+   ]
+  },
+  {
+   "heading": "Screens, keyboards and control panels",
+   "paragraphs": [
+    "Electronics collect hand contact all day and tolerate liquid badly. A few habits keep them clean without damage:",
+    [
+     "Product goes on the cloth or comes from a pre-wetted wipe, never sprayed at a monitor, keypad or vent.",
+     "Keyboards get the keys, the frame and the cable, with any washable cover cleaned on its own schedule.",
+     "Control panels and handles are wiped along their seams, where a quick pass leaves residue behind.",
+     "Vertical surfaces are rewetted if they dry before the label contact time ends, since a dry surface stops counting.",
+     "Any housing or screen coating whose instructions limit chemistry gets only the approved product, or is left to your staff."
+    ]
+   ]
+  },
+  {
+   "heading": "Where our work stops",
+   "paragraphs": [
+    "Imaging and lab rooms carry items that belong to your technologists: patient-contact accessories, positioning sponges used during a study, and anything handled between one patient and the next. Probes and scopes that touch mucous membranes are semi-critical and go through high-level disinfection by clinical staff. Our evening pass covers the environment around them: counters, chair arms, door handles, light switches, sinks and the floor under the equipment.",
+    "Massachusetts clinic licensure, 105 CMR 140, keeps the duty to disinfect diagnostic and therapeutic equipment with the clinic, which is why the split is written down rather than assumed."
+   ]
+  },
+  {
+   "heading": "Saturdays and getting started",
+   "paragraphs": [
+    "Our posted hours run Monday to Saturday, 5:00 AM to 7:00 PM, so a suite seeing patients on Saturday can be cleaned after its last appointment. Acton is 11.2 miles northeast of our Marlborough base.",
+    "The full protocol lives on the [specialty clinic cleaning page](/services/specialty-clinics), and other settings in town are on [our Acton page](/locations/acton-ma). Specialty practices in [Maynard](/services/specialty-clinics/maynard-ma) and [Concord](/services/specialty-clinics/concord-ma) are on neighboring routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you disinfect our ultrasound or imaging workstation screens?",
+   "a": "Only with a method the screen manufacturer allows. If its instructions name a product, we use that one; if they forbid a chemistry, the screen stays with your staff and the log says so."
+  },
+  {
+   "q": "We have no health system telling us which products to use. Who picks?",
+   "a": "Your administrator does, and we work from that list. When asked, we suggest EPA-registered options whose label contact time fits your rooms and whose chemistry suits your equipment finishes."
+  },
+  {
+   "q": "How do we schedule a walkthrough?",
+   "a": "Call (978) 307-8107. The on-site assessment is free, and it ends with a written scope listing every room and every device your team keeps."
+  }
+ ],
+ "sources": "Census 2020; USPS (ZIP); 105 CMR 140; CDC Infection Prevention Checklist for Outpatient Settings; public listings for Acton Medical Associates (market context only, not a client)."
+}

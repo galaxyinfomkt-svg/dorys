@@ -1,0 +1,56 @@
+{
+ "meta": "Medical office cleaning in Bellingham, MA you can verify: fluorescent marker or ATP checks on exam-room touch points, recorded beside the nightly log.",
+ "answer": "A medical office that looks clean and one that was cleaned are not always the same thing, and the only way to tell is to check. Dory's Cleaning Services cleans primary care and physician offices in Bellingham, ZIP code 02019, 19 miles south of our Marlborough base, and can build verification into the scope so the practice sees results rather than taking them on faith.",
+ "sections": [
+  {
+   "heading": "Primary care is the market here",
+   "paragraphs": [
+    "Bellingham, a town of 16,945, has no hospital, surgery center or dialysis center. Its medical care is mostly primary care physician offices, such as Bellingham Medical Associates, with Milford Regional Medical Center of UMass Memorial Health as the nearest hospital system. We mention them as context only. In a primary care office, the same exam room may see a well-child visit, a flu patient and a diabetic foot check in one afternoon, so the touch points carry everything."
+   ]
+  },
+  {
+   "heading": "The surfaces worth checking",
+   "paragraphs": [
+    "Verification means nothing if it tests the easy places. In a primary care exam room, the targets should be the surfaces hands reach most and wipes miss most:",
+    [
+     "The exam table edge and the paper-roll holder.",
+     "Blood pressure cuffs and the wall-mounted diagnostic set.",
+     "The rolling stool seat edge and height lever.",
+     "The keyboard, mouse and wall screen.",
+     "The scale platform and height rod.",
+     "Faucet handles, the soap dispenser and the inside door handle."
+    ]
+  ]
+  },
+  {
+   "heading": "Two ways to check",
+   "paragraphs": [
+    "Fluorescent marking uses a small dot of gel, invisible in normal light, placed on chosen surfaces before the clean. Afterward a UV light shows whether the dot was wiped away. It tests whether the surface was reached, which is the question most cleaning failures come down to.",
+    "ATP testing swabs a surface and reads the organic residue left on it. It tests how clean the surface is, not only whether it was touched. Neither method replaces the disinfectant's label contact time, which still decides whether germs on the surface were killed.",
+    "A practice can use markers routinely and ATP occasionally, or after a change in products. Whatever the choice, the results go into the log next to the rooms and products, so they are available if a surveyor asks."
+   ]
+  },
+  {
+   "heading": "Acting on a miss",
+   "paragraphs": [
+    "A missed surface is useful information. It usually points to an order-of-work problem, a cloth being reused too long, or a piece of equipment that moved since the scope was written. The fix goes into the room-by-room schedule, and the next check confirms it held.",
+    "The full protocol, including frequencies and documentation, is on our [medical office cleaning page](/services/medical-office-cleaning). Other settings in town are under [Bellingham services](/locations/bellingham-ma), and nearby practices are covered on our [Franklin](/services/medical-office-cleaning/franklin-ma) and [Medway](/services/medical-office-cleaning/medway-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who places the markers, your crew or our staff?",
+   "a": "For an honest check, someone other than the person cleaning should place them. A staff member can do it, so the result stays independent."
+  },
+  {
+   "q": "How often should verification happen?",
+   "a": "That is set in the scope with your practice. A regular light rhythm with markers, plus a check after any change in products or rooms, keeps it useful without slowing the work."
+  },
+  {
+   "q": "Who oversees local health matters in Bellingham?",
+   "a": "The Bellingham Board of Health handles local issues; the Department of Public Health licenses clinics. Call (978) 307-8107 for a free on-site assessment that includes your verification plan."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); CDC Infection Prevention Checklist for Outpatient Settings; facility names are market context, not clients."
+}

@@ -1,0 +1,54 @@
+{
+ "meta": "Medical office cleaning in Mendon, MA: the end-of-day exam room clean, step by step, for primary care and specialty suites on Uxbridge Road.",
+ "answer": "Mendon's medical care is concentrated in one building on Uxbridge Road, where an internal medicine office and an endocrinology practice share the address. Dory's Cleaning Services, about 17 miles north in Marlborough, cleans Mendon exam rooms in a fixed order every night, so the high-touch surfaces get cleaned before they get disinfected and nothing dirty is carried back onto something clean.",
+ "sections": [
+  {
+   "heading": "Mendon's care under one roof",
+   "paragraphs": [
+    "Mendon Internal Medicine, an adult primary care office tied to UMass Memorial Health's Milford Regional, shares its Uxbridge Road building with Milford Regional Endocrinology. A general dental practice is the only other health care listing we found for the town of 6,228, and there is no assisted living. Practices near that building are the audience here. The names are market context, not customers."
+   ]
+  },
+  {
+   "heading": "Inside one exam room, in order",
+   "paragraphs": [
+    "An adult primary care room usually keeps a fixed layout, which makes a fixed order easy to follow and easy to check. The sequence matters more than speed:",
+    [
+     "Gloves on, fresh cloth from the exam-room color. Trash and recycling out; sharps containers left to your staff and checked for fill level only.",
+     "High to low, clean to dirty: wall-mounted diagnostic set handles, light switch, cabinet pulls and counter first.",
+     "The provider's workstation next: keyboard, mouse and the arm of the screen mount, using a product the equipment allows.",
+     "The exam table after that: top, sides, step, drawer pulls and paper-roll holder, cleaned to remove soil, then wet with disinfectant for the full label time.",
+     "Stool and side chair, then the sink and its dispensers.",
+     "Door lever on the way out, then the floor, mopped from the far wall toward the door with a pad used only in that room."
+    ],
+    "Working high to low means anything that drips lands on a surface not yet done. Working from the far wall out means nobody walks back across a wet, clean floor."
+   ]
+  },
+  {
+   "heading": "Two practices, one shared corridor",
+   "paragraphs": [
+    "When two practices share a building, the hallway, restrooms and lobby can fall between them. The scope should say which practice, or the landlord, owns those spaces, and the log should show them as their own line. An endocrinology suite may also keep a lab or a point-of-care testing counter; that counter is decontaminated at the end of the shift with a product whose label covers bloodborne viruses."
+   ]
+  },
+  {
+   "heading": "Read more",
+   "paragraphs": [
+    "Products, contact times and our documentation are on the [medical office cleaning page](/services/medical-office-cleaning). Other settings in town are on [Mendon healthcare cleaning](/locations/mendon-ma), and nearby practices are covered for [Uxbridge](/services/medical-office-cleaning/uxbridge-ma) and [Milford](/services/medical-office-cleaning/milford-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why isn't the exam table cleaned first?",
+   "a": "Surfaces above and around it are done first so drips and dust fall onto a table that has not yet been cleaned. The table then gets its full wet time without being touched again."
+  },
+  {
+   "q": "Does the order change in a room where a procedure was done?",
+   "a": "Contaminated surfaces from a procedure are decontaminated as soon as it ends by your staff. The evening clean then follows the same order."
+  },
+  {
+   "q": "Who handles local health questions in Mendon?",
+   "a": "The Mendon Board of Health. To book a free on-site assessment, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; OSHA 29 CFR 1910.1030(d)(4)(ii)(A); CDC environmental infection control guidance; Mendon Board of Health; facilities named are market context, not customers."
+}

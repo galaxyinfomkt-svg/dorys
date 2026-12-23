@@ -1,0 +1,53 @@
+{
+ "meta": "Nursing home cleaning for Randolph, MA operators: mechanical lifts, shower chairs and shared wheelchairs assigned in writing between nursing and housekeeping.",
+ "answer": "Ask a nursing home who cleans the mechanical lift and you often get two answers. Randolph itself has no hospital or nursing home in our record, so this page is for skilled nursing operators nearby. Dory's Cleaning Services, 28.2 miles northwest in Marlborough, helps draw a written line through shared resident-care equipment: what nursing disinfects between residents and what housekeeping cleans on schedule.",
+ "sections": [
+  {
+   "heading": "What Randolph's record shows",
+   "paragraphs": [
+    "Randolph (ZIP 02368) is a town of 34,984 on 9.8 square miles, yet its healthcare is described as genuinely low: dental practices and outpatient physical therapy, no hospital and no ambulatory surgery center. Residents travel to Milton and Braintree for hospital care. Long-term care operators in Braintree, Canton and Quincy are the likeliest users of this guidance."
+   ]
+  },
+  {
+   "heading": "Where citations come from",
+   "paragraphs": [
+    "Two federal tags meet at shared equipment. F880, infection control, is cited when items such as glucometers, blood-pressure cuffs, lifts and shower chairs are not cleaned and disinfected between residents. F908 is cited when essential equipment, including resident-care equipment, is found broken, soiled or not maintained to the manufacturer's instructions; it appeared on the latest survey at 9 of 296 Massachusetts facilities, 3.0 percent. A soiled lift sling can trigger either."
+   ]
+  },
+  {
+   "heading": "Drawing the line",
+   "paragraphs": [
+    "A workable split, written into the scope and posted in the equipment room:",
+    [
+     "Nursing, between residents: glucometers, blood-pressure cuffs, thermometers and anything used in direct care.",
+     "Nursing, after each use: shower chairs and lift slings in contact with a resident, per policy.",
+     "Housekeeping, on schedule: mechanical lift frames and bases, shower chairs in the tub room, wheelchairs held in common storage, walkers parked in corridors, tub-room equipment.",
+     "Housekeeping, only with instructions: any item whose manufacturer cleaning guidance is on file. No instructions, no assignment."
+    ],
+    "Each housekeeping item gets a frequency and a signature line. Anything left off the list belongs to nursing by default, which removes the ambiguity that produces a citation nobody expected to own."
+   ]
+  },
+  {
+   "heading": "Reporting damage",
+   "paragraphs": [
+    "A cracked shower chair seat or a frayed lift strap cannot be cleaned back to safe condition. Those are repairs, and the right step is a dated written note to maintenance and the director of nursing when the crew finds them. That note also helps answer F908.",
+    "Room cleaning, outbreak response and logs are on the [skilled nursing cleaning page](/services/skilled-nursing). Other services in town are listed under [Randolph](/locations/randolph-ma), and operators in [Braintree](/services/skilled-nursing/braintree-ma) and [Canton](/services/skilled-nursing/canton-ma) have their own pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can housekeeping take over glucometer cleaning to free up nurses?",
+   "a": "It should not. Direct-care devices stay with nursing under F880, and a surveyor will cite the facility either way."
+  },
+  {
+   "q": "Who handles local health matters in Randolph?",
+   "a": "The Randolph Health Department. Nursing facility standards come from the Massachusetts Department of Public Health under 105 CMR 150 and from CMS."
+  },
+  {
+   "q": "What should we gather before the assessment?",
+   "a": "A list of shared equipment and the manufacturer cleaning instructions you have on file. The on-site assessment is free; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS; CMS Health Deficiencies file (F880, F908); Randolph Health Department; facility names are market context, not clients."
+}

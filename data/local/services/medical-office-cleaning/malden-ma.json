@@ -1,0 +1,57 @@
+{
+ "meta": "Medical office cleaning in Malden, MA: shared objects, crowded waiting rooms and a midday pass for practices in a city of 66,263 on 5 square miles.",
+ "answer": "Malden packs 66,263 people into 5 square miles of land, roughly 13,253 per square mile, and its medical offices fill waiting rooms to match. Dory's Cleaning Services, about 26 miles west in Marlborough, cleans Malden practices with the waiting room treated as a clinical space, since more patients share it in a day than share any exam room.",
+ "sections": [
+  {
+   "heading": "Where Malden's outpatient care sits",
+   "paragraphs": [
+    "Malden has no acute-care general hospital. The former Malden Hospital site now holds the Tufts Medicine Behavioral Health Hospital, which opened in February 2026. Outpatient care runs through the Cambridge Health Alliance Malden Care Center, a multispecialty site, along with Spaulding Outpatient Center Malden, dental offices and physical therapy clinics. Practices near those sites in ZIP 02148 are who we write for. The facilities are context, not customers."
+   ]
+  },
+  {
+   "heading": "The objects patients pass to each other",
+   "paragraphs": [
+    "A waiting room is full of things that travel from hand to hand without anyone thinking of them as surfaces. In a busy city practice, the list is longer than a manager expects:",
+    [
+     "the clipboard and pen handed out with intake forms;",
+     "the sign-in tablet or kiosk screen;",
+     "the payment terminal keypad;",
+     "a shared water dispenser lever;",
+     "the pump on a freestanding sanitizer stand;",
+     "toy bins, books and magazines, if the practice keeps them;",
+     "the remote for a wall television."
+    ],
+    "Our advice is to remove what you can. Magazines and fabric toys cannot be disinfected and are better gone. What stays should be hard, wipeable and on the evening list by name."
+   ]
+  },
+  {
+   "heading": "A midday pass when the room never empties",
+   "paragraphs": [
+    "In a busy clinic, the touch points at check-in and in the waiting room call for cleaning several times a day, not once. Practices with early clinics often pair the evening clean with a short visit in the middle of the day that covers the check-in counter, chair arms, restroom handles and the shared objects above. It runs on a fixed time you choose and avoids exam rooms in use.",
+    "Chair choice matters too. Seating with vinyl or coated arms and gaps between seats can be cleaned thoroughly; upholstered benches pushed against a wall cannot. If you are refurnishing, that is worth weighing."
+   ]
+  },
+  {
+   "heading": "More detail and neighbors",
+   "paragraphs": [
+    "The full scope, products and wet times are on the [medical office cleaning page](/services/medical-office-cleaning). Other settings in the city appear on [Malden healthcare cleaning](/locations/malden-ma). Practices close by are covered for [Melrose](/services/medical-office-cleaning/melrose-ma) and [Stoneham](/services/medical-office-cleaning/stoneham-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should we keep toys in the waiting room?",
+   "a": "Only hard, wipeable ones, in a bin that goes on the nightly list. Fabric toys and books cannot be disinfected and are better removed."
+  },
+  {
+   "q": "Will a midday visit disrupt patients?",
+   "a": "It is short and limited to shared spaces. You set the time so it falls in a lull, and exam rooms in use are left to your staff."
+  },
+  {
+   "q": "Who handles local health matters in Malden?",
+   "a": "The Malden Board of Health. For a free on-site assessment of your space, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Guidelines for Environmental Infection Control in Health-Care Facilities; Malden Board of Health; facilities named are market context, not customers.",
+ "derived": {"13,253": "66,263 residents / 5.0 sq mi land area", "13253": "66263 / 5.0"}
+}
