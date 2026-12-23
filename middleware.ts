@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server"
 import pruned from "@/data/redirects-pruned-cities.json"
+import juntar from "@/data/redirects-juntar-2212.json"
 
 /**
  * Legacy URL consolidation.
@@ -43,6 +44,15 @@ for (const s of ROOT_TO_HUB) MAP.set(`/${s}`, `/services/${s}`)
 const PILLAR = "/senior-care-rehab-cleaning"
 for (const [k, v] of MAP) if (v === "/services/rehab-nursing") MAP.set(k, PILLAR)
 MAP.set("/services/rehab-nursing", PILLAR)
+
+/** 22/12/2026 (fase 1 da indexacao): servico x cidade sem fato proprio, sem
+ * clique e sem aparicao no Google, juntada a pagina da cidade (301). A lista
+ * vem de data/redirects-juntar-2212.json. Qualquer regra antiga que caia numa
+ * dessas paginas passa a ir direto ao destino final (sem cadeia). */
+const JUNTAR = new Map<string, string>()
+for (const r of juntar as Rule[]) JUNTAR.set(r.source, r.destination)
+for (const [k, v] of MAP) if (JUNTAR.has(v)) MAP.set(k, JUNTAR.get(v)!)
+for (const [k, v] of JUNTAR) MAP.set(k, v)
 
 /** These have NO /services/{slug} hub — the root page is their only real page.
  * We must NOT redirect the root away (doing so sent a live page into a 404).
@@ -90,7 +100,8 @@ export function middleware(req: NextRequest) {
   )
   if (deadCity) {
     const to = deadCity[1] === "rehab-nursing" ? "skilled-nursing" : "medical-office-cleaning"
-    return NextResponse.redirect(new URL(`/services/${to}/${deadCity[2]}`, req.url), 301)
+    const target = `/services/${to}/${deadCity[2]}`
+    return NextResponse.redirect(new URL(MAP.get(target) ?? target, req.url), 301)
   }
 
   return NextResponse.next()
