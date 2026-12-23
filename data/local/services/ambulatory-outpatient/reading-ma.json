@@ -1,0 +1,55 @@
+{
+ "meta": "Outpatient procedure room cleaning in Reading, MA: matching the terminal clean to the days a room is actually used for procedures.",
+ "answer": "Reading (ZIP 01867) has no hospital and no ambulatory surgery center; its confirmed outpatient sites share one building on Pondmeadow Drive. Where procedures do happen in town, they tend to run on certain days in rooms that serve as ordinary exam space the rest of the week, so the cleaning plan for Reading should follow the procedure calendar rather than a flat nightly routine.",
+ "sections": [
+  {
+   "heading": "One building, mixed use",
+   "paragraphs": [
+    "The two confirmed sites are Winchester Hospital Reading Health Center, an outpatient center, and a Beth Israel Lahey Health primary care practice, both at the same Pondmeadow Drive address. They describe the market; neither is presented as a customer. Reading itself has 25,518 residents on 10 square miles, roughly 26.3 miles northeast of our Marlborough base.",
+    "In buildings like this, a room may host a minor procedure on Tuesday and routine visits on Wednesday. That is where cleaning scopes most often go wrong."
+   ]
+  },
+  {
+   "heading": "Why a flat nightly routine misses the point",
+   "paragraphs": [
+    "A routine written for exam rooms covers counters, the table, touch points and the floor. A procedure day adds blood or body-fluid risk, more equipment in the room and a floor that collected more than footprints. The accepted rule is a terminal clean after the last case each day the room is used for procedures. A crew that does not know which days those are will either under-clean on procedure days or spend procedure-level effort every night on a room that saw two blood-pressure checks.",
+    "The fix is simple and rarely done: someone on the clinical side tells the night crew, in writing, which rooms ran cases today."
+   ]
+  },
+  {
+   "heading": "Building a calendar-driven scope",
+   "paragraphs": [
+    [
+     "Mark each room on the floor plan as exam-only, procedure-only or dual-use.",
+     "For dual-use rooms, keep a short daily sheet at the front desk or in the shared drive listing which ran procedures that day.",
+     "On those nights, the crew runs the full terminal sequence: high to low, clean to dirty, the entire floor, equipment exteriors with compatible products.",
+     "On exam-only nights, the room gets the routine clean and the sheet records that choice.",
+     "Monthly, compare the sheet against the clinic schedule so gaps show up before a surveyor finds them."
+    ],
+    "This keeps the effort where the risk is and leaves a record that explains why two nights in the same room look different."
+   ]
+  },
+  {
+   "heading": "A Reading detail worth planning for",
+   "paragraphs": [
+    "Electricity in Reading comes from the Reading Municipal Light Department rather than an investor-owned utility. Whoever supplies it, the cleaning plan should say what happens if power drops mid-clean: the crew stops wet work it cannot finish within label contact time, marks the room incomplete and leaves it for a restart rather than signing it off.",
+    "The full procedure-room protocol is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and other settings are on [our Reading page](/locations/reading-ma). Nearby, see [Wakefield](/services/ambulatory-outpatient/wakefield-ma) and [Woburn](/services/ambulatory-outpatient/woburn-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who tells the night crew a room was used for a procedure?",
+   "a": "Your clinical team, through a daily sheet or a note in an agreed place. Housekeeping should never have to guess from what is left in the trash."
+  },
+  {
+   "q": "Is a dual-use room cleaned to procedure level every night anyway?",
+   "a": "It can be, if you prefer simplicity over efficiency. Either choice works as long as the scope states it and the record matches."
+  },
+  {
+   "q": "Who is the local health contact, and how do we get started?",
+   "a": "The Reading Board of Health handles town matters. For a free on-site assessment of your rooms and calendar, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); public listings for Pondmeadow Drive sites (market context, not clients); MassGIS utility layers; Reading Board of Health."
+}

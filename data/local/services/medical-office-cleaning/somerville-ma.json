@@ -1,0 +1,56 @@
+{
+  "meta": "Medical office cleaning in Somerville, MA: a dense walk-in city, older buildings, and a waiting room and restroom plan that matches the foot traffic.",
+  "answer": "Somerville packs 81,045 residents into 4.1 square miles, so a medical office here sees patients who walk in off the street, ride the train and bring the weather with them. Dory's Cleaning Services cleans physician practices in ZIPs 02143, 02144 and 02145, working from our Marlborough base 23.2 miles west, with a plan aimed at the waiting room, the restroom and the floor.",
+  "sections": [
+    {
+      "heading": "What a dense city does to a practice",
+      "paragraphs": [
+        "Somerville's healthcare is outpatient by design. The CHA Somerville Campus runs outpatient care with inpatient psychiatric services, the CHA Urgent Care Center took the place of the old emergency department in 2020, and Mass General Primary Care Assembly Row serves the Assembly Row area. The Mass General Brigham building at Assembly Row is corporate office space rather than a clinic, a distinction worth keeping straight.",
+        "Density changes the cleaning math. At roughly 19,800 residents per square mile, a mid-size practice can see a waiting room fill and empty many times a day, and the shared restroom is used by every one of those patients."
+      ]
+    },
+    {
+      "heading": "Older buildings, more hand contact",
+      "paragraphs": [
+        "Somerville's historic inventory lists 1,152 recorded buildings. If your suite is in an older building, expect manual door knobs instead of push plates, shared stairwells, narrow corridors and restrooms that serve more than one tenant. Each of those adds a hand-contact surface that a modern medical building would design out.",
+        "The scope should list them by name: stair rails, the street door, the elevator button panel if there is one, and the restroom lock and flush handle. Ask the bidder who cleans the shared areas, the landlord's crew or yours, and get that answer in writing so a common hallway does not fall between two contracts."
+      ]
+    },
+    {
+      "heading": "Floors and the waiting room",
+      "paragraphs": [
+        [
+          "Hard floors: damp-mopped daily, entry first, working toward the exam rooms so street grit is not carried inward.",
+          "Carpeted waiting areas: vacuumed with HEPA-filtered equipment and extracted on a set cycle.",
+          "Chair arms, the check-in counter and the sign-in tablet: cleaned and disinfected at every visit, with a midday refresh where volume calls for it.",
+          "Restrooms: at least daily, and more often in a high-volume practice."
+        ],
+        "A short midday restroom and waiting-room pass, paired with the full evening clean, is a common pattern for city practices. Your clinical staff still handle exam-table and cuff turnover between patients."
+      ]
+    },
+    {
+      "heading": "More on this service",
+      "paragraphs": [
+        "The full protocol, contact-time rules and survey findings are on our [medical office cleaning page](/services/medical-office-cleaning). Other healthcare services in the city are listed under [Somerville](/locations/somerville-ma), and practices next door can see [Cambridge](/services/medical-office-cleaning/cambridge-ma) and [Medford](/services/medical-office-cleaning/medford-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our landlord already cleans the lobby. What should our contract cover?",
+      "a": "Everything inside your suite, plus any shared space your patients use that the landlord's crew does not disinfect to a clinical standard. Ask both parties for their written scope and compare them line by line."
+    },
+    {
+      "q": "Which local office handles environmental health in Somerville?",
+      "a": "Somerville Health and Human Services. Licensure of clinics is a state function under 105 CMR 140, administered by the Massachusetts Department of Public Health."
+    },
+    {
+      "q": "How do we get a scope written?",
+      "a": "Start with the free on-site assessment. Call (978) 307-8107 and plan the visit for a time when someone can open every room, including any shared restroom or storage area."
+    }
+  ],
+  "derived": {
+    "19800": "81045 residents / 4.1 sq mi = about 19,767, rounded"
+  },
+  "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); MACRIS via MassGIS (historic inventory); Somerville Health and Human Services page; facility names are market context, not clients."
+}

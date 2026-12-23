@@ -1,0 +1,56 @@
+{
+ "meta": "Endoscopy and outpatient procedure cleaning in Worcester, MA: the procedure room, the recovery bays and the reprocessing room as three separate jobs.",
+ "answer": "Worcester's healthcare is shaped by an academic medical center, a teaching hospital and a medical school. For outpatient endoscopy suites in the city, Dory's Cleaning Services treats each suite as three jobs with different rules: the procedure room, the recovery bays and the room where scopes are reprocessed, where our crew cleans the space but never touches the scopes or the disinfection steps.",
+ "sections": [
+  {
+   "heading": "Worcester at a glance",
+   "paragraphs": [
+    "Worcester has 206,518 residents on 37.4 square miles and 16 ZIP codes, about 14.1 miles west of our Marlborough base. Its large institutions include UMass Memorial Medical Center across the University, Memorial and Hahnemann campuses, Saint Vincent Hospital, Fairlawn Rehabilitation Hospital and the UMass Chan Medical School campus. They are listed as context for the market, not as customers, and the UMass Memorial campus in Marlborough is a separate site outside the city.",
+    "Endoscopy is one of the outpatient settings this service is built for, so this page uses it as the worked example."
+   ]
+  },
+  {
+   "heading": "Why endoscopy is three rooms, not one",
+   "paragraphs": [
+    "In the procedure room, the patient lies on a stretcher beside a tower of video equipment, with suction, an IV pole and a monitor at the head. Fluid on the floor near the stretcher is common, and the tower is touched constantly by gloved hands. In recovery, patients rest in bays with rails, call devices and curtains. In reprocessing, used scopes move from a dirty sink through cleaning and high-level disinfection to storage, a flow your technicians control from start to finish.",
+    "A single checklist for all three blurs the boundaries. Separate lists keep them clear."
+   ]
+  },
+  {
+   "heading": "What the crew does in each",
+   "paragraphs": [
+    "Procedure room, after the last case:",
+    [
+     "Tower and monitor exteriors with products the equipment maker approves, no spraying into vents or ports.",
+     "Stretcher rails, mattress surface and controls, IV pole and suction cart exterior.",
+     "Light switches, keyboards and door plates, then the entire floor with attention around the stretcher."
+    ],
+    "Recovery: rails, call devices, chair arms and bedside tables in each bay, curtains changed on your schedule, floor last. Reprocessing: floors, walls where soiled and the outside of sinks and counters your technicians have released, cleaned from the clean side toward the dirty side with dedicated equipment. Scopes, drying cabinets' interiors and disinfection equipment are left to your staff."
+   ]
+  },
+  {
+   "heading": "Where to read more",
+   "paragraphs": [
+    "Survey questions, spill procedure and records are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in the city, see [Worcester services](/locations/worcester-ma). Nearby suites in [Shrewsbury](/services/ambulatory-outpatient/shrewsbury-ma) and [Auburn](/services/ambulatory-outpatient/auburn-ma) are on the same routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will your staff handle endoscopes at all?",
+   "a": "No. Scope cleaning, high-level disinfection and storage belong to trained reprocessing staff following each manufacturer's instructions. Our crew works around them."
+  },
+  {
+   "q": "Can one person clean the procedure room and the reprocessing room?",
+   "a": "Yes, if they finish the procedure room, switch to the reprocessing room's dedicated equipment and work that room clean side first."
+  },
+  {
+   "q": "Who is the local public health contact, and how do we start?",
+   "a": "The Worcester Division of Public Health is the city contact; clinic licensure rests with the state under 105 CMR 140. Call (978) 307-8107 to book a free on-site assessment."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); hospital and medical school public information (market context, not clients); Worcester Division of Public Health.",
+ "derived": {
+  "16": "count of ZIP codes listed for Worcester in the city fact sheet"
+ }
+}

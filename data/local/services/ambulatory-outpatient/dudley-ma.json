@@ -1,0 +1,49 @@
+{
+ "meta": "Dudley, MA has almost no clinical space on record. For directors running outpatient sites nearby: one training and records standard across locations.",
+ "answer": "Dudley's only healthcare listing in our research is a single family dental practice. UMass Memorial's full list of 202 locations has no Dudley address, and the nearest of those sites are in Webster. A facilities director reading an ambulatory cleaning page for Dudley most likely runs outpatient space across several towns, so the useful question is how to keep cleaning records consistent from one site to the next.",
+ "sections": [
+  {
+   "heading": "The honest picture",
+   "paragraphs": [
+    "Dudley has 11,921 residents in ZIP 01571, 28.1 miles southwest of our Marlborough base. No hospital-system outpatient site, urgent care, dialysis center or assisted living carries a Dudley address. Dudley Family Dental is the one clinical listing found, and it is named only to describe the town.",
+    "So this page is written for the regional manager whose map includes Dudley, Webster, Charlton and Oxford, not for a surgery center in town."
+   ]
+  },
+  {
+   "heading": "Training records are a survey item",
+   "paragraphs": [
+    "The CMS infection control worksheet for surgery centers names cleaning staff as a training category and asks for documentation that they were trained. Across several sites, those records drift: one location keeps them on paper, another keeps them nowhere. A scope that holds up should require, for every person assigned to each site:",
+    [
+     "Dated training on protective equipment, product handling and label contact times.",
+     "Spill response training, including gross blood spills.",
+     "Site-specific protocol training, since no two suites are laid out alike.",
+     "Competency sign-off and an annual refresh.",
+     "Records kept at the site, so they can be produced during a survey."
+    ]
+   ]
+  },
+  {
+   "heading": "One standard, many buildings",
+   "paragraphs": [
+    "Consistency does not mean identical rooms. It means one log format, one way of naming surfaces on the checklist, and one product list unless a site's equipment requires a different chemistry. Where a site differs, the difference should be written down rather than left to the cleaner on that route.",
+    "If your infection preventionist wants to teach part of the training, ask the vendor to build that session into onboarding at each site.",
+    "The terminal-clean detail is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Other cleaning in town is on [our Dudley page](/locations/dudley-ma), and nearby pages cover [Webster](/services/ambulatory-outpatient/webster-ma) and [Charlton](/services/ambulatory-outpatient/charlton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do training records really need to sit at each site?",
+   "a": "Surveyors ask for them during the visit. Records that live only at a vendor's office are hard to produce on the day."
+  },
+  {
+   "q": "Can one checklist cover sites of different sizes?",
+   "a": "Yes, if it names surfaces rather than rooms. A table, a light handle or a kick bucket is cleaned the same way in a large suite or a small one."
+  },
+  {
+   "q": "Who is the local health contact in Dudley?",
+   "a": "The Dudley Board of Health. To book the free on-site assessment for any site, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); UMass Memorial Health location list; town healthcare research (market context, not clients); CMS Exhibit 351, questions 19 to 19e."
+}

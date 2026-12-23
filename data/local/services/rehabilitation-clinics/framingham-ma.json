@@ -1,0 +1,52 @@
+{
+  "meta": "Rehabilitation clinic cleaning in Framingham, MA: sorting gym equipment into what can be disinfected and what cannot, plus a midday high-touch circuit.",
+  "answer": "Framingham holds a wide mix of rehab settings, from hospital-system outpatient therapy to independent PT gyms and nursing centers with rehab units. Dory's Cleaning Services is based in Marlborough, 6.5 miles northwest, and for Framingham clinics we start with a question most cleaning bids skip: which pieces of your equipment can be disinfected at all.",
+  "sections": [
+    {
+      "heading": "Framingham's rehab landscape",
+      "paragraphs": [
+        "Spaulding Outpatient Center Framingham and ATI Physical Therapy - Framingham represent the outpatient side. Casa de Ramana Rehabilitation and Nursing Center and St. Patrick's Manor run rehabilitation inside skilled nursing, which is a different setting with a different regulator. The medical offices along Route 9 add to that mix, in a city of 72,362 spread across five ZIP codes."
+      ]
+    },
+    {
+      "heading": "Start with an equipment inventory",
+      "paragraphs": [
+        "CDC's position is plain: if the manufacturer gives no cleaning and disinfection instructions for an item, that item is not suitable for use on more than one patient. In a PT gym, a surprising share of the floor fails that test. Walk the room with your cleaning vendor and sort every item into three groups:",
+        [
+          "Non-porous with instructions: vinyl plinths, coated dumbbells, steel parallel bars, treadmill rails. Clean, then disinfect on a schedule.",
+          "Porous or no instructions: open-cell foam rollers, fabric straps, cut resistance bands, cloth bolsters. Assign to one patient, cover with something launderable, or replace with a wipeable version.",
+          "Damaged: torn table vinyl, cracked mat covers, split ball skins. A tear exposes foam that cannot be disinfected, so the item comes out of service until repaired."
+        ],
+        "Keep the list with your cleaning policy and update it when new equipment arrives. It is one of the simplest documents you can show an assessor."
+      ]
+    },
+    {
+      "heading": "The midday circuit",
+      "paragraphs": [
+        "Most clinics are cleaned after the last appointment, because the gym is in use all day. The gap shows up between lunch and late afternoon, when plinth rails, cable grips and bike handles have been touched by a full morning of patients. CDC Core Practices 5b expects surfaces close to the patient to sit on a tighter schedule than the rest of the room.",
+        "A short circuit through the gym in the middle of the day covers those points without interrupting treatment. With Framingham 6.5 miles from our base, a midday visit is a practical line to add to the scope rather than an exception."
+      ]
+    },
+    {
+      "heading": "Read more",
+      "paragraphs": [
+        "Our [rehabilitation clinic cleaning page](/services/rehabilitation-clinics) covers the full gym protocol and the CDC checklist items behind it. For nursing, assisted living and other settings in the city, see [Framingham](/locations/framingham-ma). Nearby clinics can check our [Natick](/services/rehabilitation-clinics/natick-ma) and [Ashland](/services/rehabilitation-clinics/ashland-ma) pages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who wipes the plinth between patients, your crew or our therapists?",
+      "a": "Your therapists. Between-patient cleaning happens while the clinician is still in the room. The cleaning crew owns the end-of-day pass across every table, mat and piece of equipment, plus floors, restrooms and shared areas, and any midday circuit you add."
+    },
+    {
+      "q": "Is outpatient rehab in Framingham regulated the same way as rehab inside a nursing center?",
+      "a": "No. Outpatient clinics follow CDC outpatient guidance, with licensure under 105 CMR 140 where it applies and CARF accreditation for some. Rehab inside a skilled nursing center falls under long-term care rules, which our skilled nursing pages cover."
+    },
+    {
+      "q": "How do we get the equipment inventory started?",
+      "a": "Book the free on-site assessment at (978) 307-8107. Have the manufacturer's care instructions for your tables and mats on hand if you can find them."
+    }
+  ],
+  "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); CDC Infection Prevention Checklist for Outpatient Settings; CDC Core Infection Prevention and Control Practices; facility names are market context, not clients."
+}

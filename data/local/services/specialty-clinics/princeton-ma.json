@@ -1,0 +1,53 @@
+{
+ "meta": "Specialty clinic cleaning for Princeton, MA practices: who stocks soap, sanitizer, towels and liners, and why a soap dispenser should never be topped off.",
+ "answer": "Princeton has no medical office on record, so any specialty practice that opens here starts with an empty supply closet. Dory's Cleaning Services uses this page to settle a question most contracts skip: who buys and refills the soap, hand sanitizer, paper towels and trash liners, and how a refill should be done in a clinical room.",
+ "sections": [
+  {
+   "heading": "Princeton, honestly",
+   "paragraphs": [
+    "Princeton is a hill town of 3,495 people on 35.4 square miles, 18.2 miles northwest of our Marlborough base, and the public listings we checked list no healthcare facility in it. The nearest listed facilities are in [Leominster](/services/specialty-clinics/leominster-ma) and farther north. Searches for a transitional care center in Princeton return one in New Jersey. A specialist who opens a satellite office here, or who lives here and runs a suite nearby, is the reader this page has in mind."
+   ]
+  },
+  {
+   "heading": "Supplies are part of the scope",
+   "paragraphs": [
+    "A room can be clean and still fail a hand hygiene check because the soap ran out at noon. The contract should name an owner for each consumable:",
+    [
+     "Hand soap and alcohol-based sanitizer: purchased by the clinic, since the products must match your infection control policy and the dispenser brand.",
+     "Paper towels, toilet tissue and trash liners: either the clinic buys and the crew installs, or the vendor supplies at a stated grade. Both work if it is written down.",
+     "Exam-table paper, gloves and sharps containers: clinical stock, never part of a cleaning delivery.",
+     "Par levels: a short list per room of what should be full at opening, checked by the crew at close."
+    ]
+   ]
+  },
+  {
+   "heading": "How a refill should be done",
+   "paragraphs": [
+    "CDC hand hygiene guidance warns against adding soap to a partially empty bulk dispenser, because topping off can contaminate the soap. Sealed cartridges avoid that problem. With refillable units, the container is emptied, cleaned and dried before it is filled again.",
+    "Sanitizer dispensers get the same care: the nozzle and the push plate are high-touch surfaces, cleaned and disinfected on every nightly visit, and a sticky residue around the nozzle usually means a leaking cartridge to report. Towel dispensers next to the sink are wiped inside the opening, where splash collects.",
+    "Distance shapes the plan here. A practice this far out benefits from a written par list, so supplies are counted on each visit rather than discovered empty in the morning. Princeton also runs its own municipal light department, which is worth knowing if a winter outage ever leaves dispensers with electronic sensors unpowered."
+   ]
+  },
+  {
+   "heading": "More detail",
+   "paragraphs": [
+    "Our [specialty clinic cleaning page](/services/specialty-clinics) explains the full room method and documentation, and [our Princeton page](/locations/princeton-ma) covers the town in more depth."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should the cleaning vendor supply our paper goods?",
+   "a": "Either arrangement works, and it is worth comparing both in writing by grade and volume. What matters clinically is that soap and sanitizer match your policy and your dispensers, whoever buys the paper."
+  },
+  {
+   "q": "Our dispensers are touch-free. Do they need cleaning?",
+   "a": "Yes. The sensor window, the nozzle and the drip area collect residue and splash. They are wiped and disinfected on each visit, and dead batteries are reported on the log."
+  },
+  {
+   "q": "Who is Princeton's local health contact?",
+   "a": "The Princeton Board of Health. Clinic licensure belongs to the Massachusetts Department of Public Health. Call (978) 307-8107 for a free on-site assessment."
+  }
+ ],
+ "sources": "Census 2020 (population, land area); MassGIS (utility provider); CDC Guideline for Hand Hygiene in Health-Care Settings; Princeton Board of Health page."
+}

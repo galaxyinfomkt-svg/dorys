@@ -1,0 +1,54 @@
+{
+  "meta": "Assisted living cleaning in Canton, MA, focused on disinfectant contact time: the gap a CDC study found in many long-term care facilities.",
+  "answer": "Most failed disinfection in senior living is not about the wrong product. It is a surface wiped with the right product and left to dry before the label says it has worked. For a Canton residence, that is where we would start the conversation, because it is measurable and it is easy to get wrong.",
+  "sections": [
+    {
+      "heading": "What the CDC assessment found",
+      "paragraphs": [
+        "A CDC-protocol assessment of 438 long-term care facilities in 2020 found that 18.1% did not know the contact time for the disinfectants they used. Of those 438 sites, 206 were assisted living, and assisted living did worse than nursing homes on several controls in that study. The finding is specific: staff could not state the number of minutes a surface needs to stay visibly wet."
+      ]
+    },
+    {
+      "heading": "How a wipe falls short",
+      "paragraphs": [
+        "A dining table wiped with a lightly damp cloth can be dry in well under a minute. If the label on that bottle calls for a longer wet time, the table looks clean and smells clean, yet the kill claim on the label was never reached. The same thing happens on elevator buttons, handrails and the arms of common-room chairs, which are exactly the surfaces residents share most.",
+        "Three habits close the gap:",
+        [
+          "Keep the product list short, so every housekeeper knows the one or two numbers that matter.",
+          "Print the contact time where it is seen: on the bottle, on the cart, on the checklist.",
+          "Re-wet a surface that dries early instead of counting it as done."
+        ],
+        "During a supervisor round, the simplest check is to ask the housekeeper what the contact time is. If the answer comes without looking, the training stuck."
+      ]
+    },
+    {
+      "heading": "Canton's residences and local oversight",
+      "paragraphs": [
+        "Public listings show Brightview Canton, a senior living community with assisted living, and Cornerstone at Canton, an assisted living residence, along with Hellenic Nursing and Rehabilitation Center, which is a skilled nursing setting under different federal rules. we do not present them as sites we clean.",
+        "Canton sits about 24.8 miles southeast of our Marlborough base, in the South Shore region. Local environmental health questions go to the Canton Board of Health. Certification and state inspection of assisted living belong to the Executive Office of Elder Affairs."
+      ]
+    },
+    {
+      "heading": "Putting it in the contract",
+      "paragraphs": [
+        "A Canton director comparing housekeeping vendors should ask each one for its product list with EPA registration numbers and the label contact time for every disinfectant on it, plus the Safety Data Sheets. If a vendor cannot produce that before signing, it will not produce it during an outbreak either.",
+        "The full program is on our [assisted living cleaning page](/services/assisted-living-cleaning), and the other healthcare settings we work in around town are on [our Canton page](/locations/canton-ma). Residences in [Dedham](/services/assisted-living-cleaning/dedham-ma) and [Sharon](/services/assisted-living-cleaning/sharon-ma) are nearby."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a longer contact time a reason to switch products in our Canton residence?",
+      "a": "Sometimes. If a surface cannot practically stay wet that long, a product with a shorter label time for routine work makes sense, with the stronger one kept for illness outbreaks."
+    },
+    {
+      "q": "Does contact time apply inside resident apartments too?",
+      "a": "Yes, wherever a disinfectant is used, such as light switches, door handles and bathroom fixtures. Routine dusting and vacuuming in an apartment do not involve it."
+    },
+    {
+      "q": "Can someone check our current housekeeping against this?",
+      "a": "Dory's Cleaning Services offers a free on-site assessment and a written scope. Call (978) 307-8107."
+    }
+  ],
+  "sources": "CDC ICAR assessment of 438 long-term care facilities (PMC9489257); 651 CMR 12; Canton Board of Health; facility names are market context, not clients."
+}

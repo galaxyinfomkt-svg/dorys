@@ -1,0 +1,55 @@
+{
+  "meta": "Assisted living cleaning in Lexington, MA: who handles blood and body-fluid spills in resident apartments, and how the cleanup is done and recorded.",
+  "answer": "A fall in a bathroom, a nosebleed in the dining room, an incontinence accident in a hallway: every assisted living residence in Lexington will face body-fluid spills. The cleaning contract should answer three questions before the first one: who responds, with what protection and product, and how it is written down.",
+  "sections": [
+    {
+      "heading": "A standard OSHA enforces in this sector",
+      "paragraphs": [
+        "The OSHA Bloodborne Pathogens standard, 29 CFR 1910.1030, is not a hospital-only rule. Federal OSHA data for October 2024 through September 2025 show 9 citations under it across 3 inspections of assisted living facilities, and that standard carried the largest penalty total of any for the sector in that period. The usual findings concern the exposure control plan, contaminated laundry, regulated waste, surface decontamination and protective equipment."
+      ]
+    },
+    {
+      "heading": "Resident first, surface second",
+      "paragraphs": [
+        "When the spill involves a resident who is hurt or still in the room, care staff take charge of the person. Housekeeping comes in after, to the surface. That order should be written into the scope, because a well-meaning cleaner who arrives first may be tempted to help lift or move someone, which is not their role.",
+        "Once the area is clear, the environmental cleanup follows a fixed order:",
+        [
+          "Gloves and any other protection the residence's exposure control plan calls for.",
+          "Absorb the spill and pick up any sharp debris with a tool, not hands.",
+          "Clean the area to remove visible matter, since disinfectant does not work well through soil.",
+          "Apply an EPA-registered disinfectant and keep the surface wet for the full label time.",
+          "Bag waste according to the residence's regulated-waste policy, then remove gloves and wash hands.",
+          "Note the time, place and product on the log."
+        ]
+      ]
+    },
+    {
+      "heading": "Carpet, upholstery and soft surfaces",
+      "paragraphs": [
+        "Hard floors are straightforward. A carpeted corridor or a fabric dining chair is not, because fluid soaks below the surface. The scope should say what happens then: spot extraction with a disinfectant suited to fabric, or removal of the item and a written note to the director if it cannot be decontaminated. Guesswork here becomes an OSHA finding later."
+      ]
+    },
+    {
+      "heading": "Lexington context",
+      "paragraphs": [
+        "Lexington, home to 34,454 people and about 17.8 miles northeast of our Marlborough base, has Waterstone of Lexington among its senior living communities with assisted living, and CareOne at Lexington and Pine Knoll Nursing Center on the skilled nursing side. Local environmental health questions go to the Lexington Board of Health.",
+        "Our full approach is on the [assisted living cleaning page](/services/assisted-living-cleaning), and other settings in town are on [our Lexington page](/locations/lexington-ma). See also residences in [Bedford](/services/assisted-living-cleaning/bedford-ma) and [Arlington](/services/assisted-living-cleaning/arlington-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Whose exposure control plan covers the cleaner in our Lexington residence?",
+      "a": "Each employer needs its own. The vendor should have a plan for its employees and follow the residence's waste and laundry procedures on site."
+    },
+    {
+      "q": "What about soiled linen?",
+      "a": "Contaminated laundry follows the residence's own procedure. Housekeepers bag it as directed and do not sort it by hand."
+    },
+    {
+      "q": "Can you review how we handle spills today?",
+      "a": "Dory's Cleaning Services looks at it during a free on-site assessment. Call (978) 307-8107."
+    }
+  ],
+  "sources": "OSHA cited-standard data, NAICS 623312, Oct 2024 to Sep 2025; 29 CFR 1910.1030; Lexington Board of Health; facility names are market context, not clients."
+}

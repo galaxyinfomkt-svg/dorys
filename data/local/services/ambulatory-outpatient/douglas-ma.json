@@ -1,0 +1,47 @@
+{
+ "meta": "Douglas, MA has no surgery or procedure center on record. Guidance for small multi-tenant medical buildings on splitting cleaning duties fairly.",
+ "answer": "Douglas is a rural town of 8,983 people spread across 36.4 square miles, and the research behind this page found no surgery center, procedure suite or urgent care with a Douglas address. It does have a primary care office in a small multi-tenant medical building and two dental practices. This page is for owners and managers of buildings like that, where clinical tenants share hallways, restrooms and a front door.",
+ "sections": [
+  {
+   "heading": "Being straight about the Douglas market",
+   "paragraphs": [
+    "UMass Memorial Medical Group runs Douglas Primary Care in a small multi-tenant medical building, and Douglas Family Dental and Douglas Valley Dentistry serve the town. Searches for urgent care in Douglas return clinics in other towns. Douglas sits at about 613 feet of elevation in ZIP 01516, 22.7 miles southwest of our Marlborough base.",
+    "Those practices are named only to describe the setting. None is presented as a customer."
+   ]
+  },
+  {
+   "heading": "Who cleans what in a shared building",
+   "paragraphs": [
+    "In a building with more than one clinical tenant, the expensive mistakes happen in the spaces nobody leases alone. A clear split looks like this:",
+    [
+     "Tenant suites: exam rooms, treatment rooms and private offices, cleaned under each tenant's own contract and standard.",
+     "Common areas: entrance, corridors, stairs, shared restrooms and any elevator, cleaned under the landlord's contract.",
+     "The gray zone: a shared waiting room, a shared lab draw station, the janitor closet and the spot where waste is staged for pickup. Each of these needs one owner, named in the lease or the cleaning contract."
+    ],
+    "When two vendors work one building, ask both for their product lists. Two chemistries stored in one closet, or used on the same floor, should be checked for compatibility."
+   ]
+  },
+  {
+   "heading": "When a tenant starts doing procedures",
+   "paragraphs": [
+    "If a practice adds minor procedures, its suite moves closer to the ambulatory standard: cleaning and disinfection after each procedure, a terminal clean on days of use, a record per room and a written blood spill procedure. The common-area crew should then keep its mops and cloths out of that suite entirely.",
+    "The detail on terminal cleaning is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Dental and office cleaning in town is on [our Douglas page](/locations/douglas-ma), and nearby buildings can compare with [Webster](/services/ambulatory-outpatient/webster-ma) or [Sutton](/services/ambulatory-outpatient/sutton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there any ambulatory surgery in Douglas?",
+   "a": "None was found. The town's confirmed clinical space is primary care and dental, so this page addresses office buildings rather than surgery centers."
+  },
+  {
+   "q": "Should the landlord and tenants hire the same cleaning company?",
+   "a": "They do not have to. What matters is that every shared space has one named owner and that the products in use do not conflict."
+  },
+  {
+   "q": "Who is the local health contact?",
+   "a": "The Douglas Board of Health. For a free on-site assessment of the building, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); USGS (elevation); town healthcare research (market context, not clients); Douglas Board of Health page."
+}

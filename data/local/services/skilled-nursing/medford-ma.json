@@ -1,0 +1,53 @@
+{
+ "meta": "Skilled nursing cleaning in Medford, MA, built around wheelchairs, walkers and lifts: who cleans each part, how often, and what the log should show.",
+ "answer": "In a Medford skilled nursing building, many of the most handled shared surfaces roll. Wheelchair armrests, push handles, walker grips and the lift control pendant travel from resident room to dining room to therapy all day, and a housekeeping scope should name each of them, with an owner and a frequency, so nothing on wheels falls between nursing and environmental services.",
+ "sections": [
+  {
+   "heading": "Medford's care map, as we have it",
+   "paragraphs": [
+    "Medford is a city of 59,659 people on 8.1 square miles, 23.2 miles east of our Marlborough base. The facility list we keep for it is outpatient: Lawrence Memorial Hospital of Medford, part of Tufts Medicine, now operates as an outpatient and urgent care campus with no emergency department, alongside dental offices and physical therapy clinics. No nursing facility appears on that list, so this page is written for long-term care operators in and around Medford who want the mobility-equipment question settled before a surveyor raises it."
+   ]
+  },
+  {
+   "heading": "Why equipment on wheels gets missed",
+   "paragraphs": [
+    "When surveyors write up F880, the infection control tag, shared resident-care equipment is part of what they watch, and lifts and shower chairs are named in the finding next to glucometers. A wheelchair belongs to everyone and to no one. Nursing assumes housekeeping wiped it with the room; housekeeping assumes it left with the resident. A walker parked beside the bed gets cleaned on some days and skipped on others, depending on who noticed it.",
+    "The fix is administrative before it is chemical: an inventory of every mobility item on each unit, who cleans it, and when."
+   ]
+  },
+  {
+   "heading": "Splitting the fleet, item by item",
+   "paragraphs": [
+    [
+     "Personal wheelchair assigned to one resident: armrests, push handles, brake levers and the front of the seat rail on a scheduled day each week, and whenever it is visibly soiled. Fabric cushion covers follow the manufacturer's laundering instructions.",
+     "Shared transport chairs in common storage: wiped by the escorting staff member between residents, with a full housekeeping clean on a set day.",
+     "Walkers and canes: grips and crossbars belong on the daily room clean, because they are hand-contact surfaces.",
+     "Mechanical lifts: frame, mast and control pendant can be assigned to housekeeping once the manufacturer's cleaning instructions are on file; slings go to laundry under your linen policy.",
+     "Glucometers, blood-pressure cuffs and anything else used in direct care stay with nursing."
+    ]
+   ]
+  },
+  {
+   "heading": "Products, vinyl and the parts that wear out",
+   "paragraphs": [
+    "Vinyl armrest pads crack when a harsh product is used day after day, and a cracked pad can no longer be disinfected. Ask the vendor which product goes on upholstery and which on metal frames, and to show the label wet time for each. Torn pads belong on a written condition report for replacement, not wiped over and hoped for. Wheel rims and tires pick up whatever is on the corridor floor, so they come last in the sequence, with their own cloth.",
+    "The resident-room routine, discharge cleans and outbreak steps are on our [skilled nursing cleaning page](/services/skilled-nursing), and other healthcare services in the city are listed under [Medford](/locations/medford-ma). Operators a few minutes away can compare notes for [Malden](/services/skilled-nursing/malden-ma) and [Melrose](/services/skilled-nursing/melrose-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who wipes a wheelchair when a resident comes back from an outside appointment?",
+   "a": "Put it in writing. Many facilities have the escorting aide wipe armrests and handles at the door, with housekeeping covering the whole chair on its scheduled day. What matters is that each step has one name beside it."
+  },
+  {
+   "q": "Should the lifts on our Medford units appear on the housekeeping log?",
+   "a": "If housekeeping cleans them, yes, with date, product and initials. If nursing keeps them, the log should say so, so a surveyor reads a decision rather than a gap."
+  },
+  {
+   "q": "How do we start the inventory?",
+   "a": "Call (978) 307-8107 to book the free on-site assessment. The walkthrough is a good moment to count every chair, walker and lift on each unit and decide who owns it."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); CMS Health Deficiencies file, June 2026 refresh (F880); facility names are market context, not clients."
+}

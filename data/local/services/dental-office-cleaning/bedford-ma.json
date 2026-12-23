@@ -1,0 +1,58 @@
+{
+  "meta": "Dental office cleaning in Bedford, MA: the in-office lab corner, with its plaster dust, model trimmer slurry and pumice, cleaned without spreading it.",
+  "answer": "Bedford's two listed dental practices work in a town whose healthcare map is dominated by a federal VA medical campus and an Emerson Health outpatient center. Inside a general practice, the room most cleaning scopes overlook is the small lab: the counter with the model trimmer, the plaster bin and the polishing lathe, where gypsum dust and pumice travel well beyond the bench if they are cleaned the wrong way.",
+  "sections": [
+    {
+      "heading": "Bedford's dental setting",
+      "paragraphs": [
+        "Bedford is a town of 14,383 people, 17.4 miles northeast of our Marlborough base. The Edith Nourse Rogers Memorial Veterans' Hospital campus, about 179 acres, is by far the largest healthcare site in town, and Emerson Health runs an outpatient center here as well. The private dental side is smaller: Bedford Family & Laser Dentistry and Kennedy Family and Cosmetic Dentistry appear in our file."
+      ]
+    },
+    {
+      "heading": "Why the lab corner is different",
+      "paragraphs": [
+        "Many general practices pour and trim models in-house, even if crowns go out to a commercial lab. That work makes a fine gypsum dust that settles on every flat surface nearby and a gritty slurry from the trimmer's water stream. A dry broom or a feather duster lifts both into the air and carries them toward operatories, where dust on a light handle or tray is the last thing an assistant wants. Impressions also arrive here from patients' mouths, which makes the receiving spot on the lab counter a contamination point until the clinical team has disinfected them."
+      ]
+    },
+    {
+      "heading": "A sequence that keeps dust down",
+      "paragraphs": [
+        [
+          "Confirm with the team that impressions and models on the counter have been disinfected or moved before any wiping starts.",
+          "Damp-wipe the bench, shelves and the outside of the trimmer, lathe and vibrator; never dry-dust.",
+          "Vacuum the floor around the bench with a HEPA-filtered vacuum before any wet mopping, so plaster does not turn into paste.",
+          "Wipe the lab sink's outer surfaces and faucet handles; leave the plaster trap and drain to the practice or its plumber.",
+          "Empty general trash; alginate and stone scraps go in it only if the practice says so, since some offices bag them separately."
+        ],
+        "Pumice used on the lathe is often shared between cases, so the pan itself belongs to the clinical team's procedure. Housekeeping cleans around it and reports a spill."
+      ]
+    },
+    {
+      "heading": "Protecting the rest of the office",
+      "paragraphs": [
+        "The lab corner is cleaned before the operatories at the end of the day, so any dust that escapes settles before the clinical rooms are finished, not after. Cloths used in the lab stay in the lab. CDC guidance for dental settings treats the in-office lab as part of infection control, so the practice's written plan should name who handles lab surfaces and how often."
+      ]
+    },
+    {
+      "heading": "Further reading",
+      "paragraphs": [
+        "The full operatory and sterilization approach is on our [dental office cleaning page](/services/dental-office-cleaning); Bedford's other settings are on [the Bedford page](/locations/bedford-ma); nearby practices are discussed on the [Lexington](/services/dental-office-cleaning/lexington-ma) and [Burlington](/services/dental-office-cleaning/burlington-ma) pages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a cleaning crew handle the model trimmer?",
+      "a": "Only the outside surfaces, with the unit off. Clearing the trap, the wheel and the water line is clinical or maintenance work and stays with the practice."
+    },
+    {
+      "q": "Why does plaster dust matter if it is not infectious?",
+      "a": "It spreads, clogs vents and settles on clinical surfaces, and it can carry contamination from impressions that were not yet disinfected. Damp methods keep it where it started."
+    },
+    {
+      "q": "Who is the local health office for a Bedford practice?",
+      "a": "The Bedford Health Department handles local public health; dental practice standards come from the Massachusetts Board of Registration in Dentistry."
+    }
+  ],
+  "sources": "Census 2020; CDC Guidelines for Infection Control in Dental Health-Care Settings (2003); Bedford Health Department; facilities named are market context, not clients."
+}

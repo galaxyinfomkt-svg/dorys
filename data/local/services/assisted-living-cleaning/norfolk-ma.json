@@ -1,0 +1,58 @@
+{
+ "meta": "Assisted living cleaning for residences serving Norfolk, MA: mapping and logging every soap, towel and hand sanitizer station so none sits empty.",
+ "answer": "Norfolk has no assisted living or memory care residence inside its borders, so a Norfolk family choosing one looks across the line toward Wrentham, Walpole or Medfield. For those buildings, this page covers a housekeeping task that sounds minor and decides whether hand hygiene can happen at all: keeping soap, paper towels and sanitizer stocked at every station residents, staff and visitors use.",
+ "sections": [
+  {
+   "heading": "Norfolk, stated plainly",
+   "paragraphs": [
+    "Norfolk is a town of 11,662 people where 91% of homes are single-family houses. Its healthcare file holds a primary care office, two dental practices and two physical therapy clinics, and it says outright that the town has no assisted living, memory care, dialysis or urgent care. Dory's Cleaning Services is based in Marlborough, 19.5 miles away, and writes this page for the residences that take in Norfolk households from nearby."
+   ]
+  },
+  {
+   "heading": "An empty pump is an infection control gap",
+   "paragraphs": [
+    "Hand hygiene is the least costly control a residence owns, and it fails without a sound when a dispenser runs dry. In a CDC assessment of 438 long-term care facilities in 2020, 16.8% did no observational monitoring of hand hygiene at all, and assisted living trailed nursing homes on several controls. Watching care staff wash belongs to the residence. Making sure there is something to wash with usually lands on housekeeping, and it is one of the lines most often missing from a cleaning contract."
+   ]
+  },
+  {
+   "heading": "Put every station on the floor plan",
+   "paragraphs": [
+    [
+     "Sanitizer units at the main entrance, the dining room door, elevator landings and the activity room.",
+     "Soap and towel dispensers in shared restrooms, the salon and staff restrooms on the route.",
+     "Apartment bathrooms, only where the resident's service plan says housekeeping supplies them.",
+     "Units inside memory care, placed where the residence decides and checked for a secure mount."
+    ],
+    "Give each station a number, a product and a check frequency. Restrooms near the dining room deserve a check around each meal, when use peaks, while a little-used staff restroom may need only one pass a shift."
+   ]
+  },
+  {
+   "heading": "Refills, dates and the record",
+   "paragraphs": [
+    "Sanitizer cartridges carry an expiration date, and one past that date goes back to purchasing rather than into the wall. Pouring bulk soap into a half-empty reservoir, the habit called topping off, is discouraged in CDC hand hygiene guidance because it lets bacteria grow in the dispenser; sealed refills avoid the problem wherever the unit accepts them. A useful log lists station, time checked, refilled or not, and anything broken, such as a touch-free sensor that no longer dispenses or a towel unit that jams.",
+    "Who buys the supplies is a contract question. Some residences stock their own closets, some ask the vendor to, and either works if the scope names one party and a reorder point."
+   ]
+  },
+  {
+   "heading": "Further reading",
+   "paragraphs": [
+    "The broader method for residences is on our [assisted living cleaning page](/services/assisted-living-cleaning); the town's outpatient settings are on [the Norfolk page](/locations/norfolk-ma). Residences just over the line are covered on the pages for [Wrentham](/services/assisted-living-cleaning/wrentham-ma) and [Walpole](/services/assisted-living-cleaning/walpole-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is refilling dispensers really a cleaning task?",
+   "a": "It can sit with either side. What matters is that one named party checks every station on a schedule. Leaving it to whoever notices is how a dining room sanitizer stays empty from Friday night to Monday."
+  },
+  {
+   "q": "Should sanitizer be mounted inside a memory care wing?",
+   "a": "That is a clinical and safety call for the residence, since some residents may try to drink it. Housekeeping follows the placement the residence chooses and reports any unit that is loose, leaking or within reach where it should not be."
+  },
+  {
+   "q": "Who handles local health matters for a Norfolk property?",
+   "a": "The Norfolk Board of Health. Assisted living certification is a state matter handled by the Executive Office of Elder Affairs."
+  }
+ ],
+ "sources": "Census 2020; ACS 2020-2024 (housing type); CDC ICAR long-term care assessment 2020; CDC hand hygiene guidance; Norfolk Board of Health."
+}

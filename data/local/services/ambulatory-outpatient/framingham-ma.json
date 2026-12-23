@@ -1,0 +1,57 @@
+{
+ "meta": "Framingham, MA outpatient cleaning with a written blood spill procedure: contain, protect, absorb, disinfect for the full contact time, then log it.",
+ "answer": "Framingham is the closest large city to our Marlborough base, 6.5 miles to the southeast, and its outpatient care runs from Framingham Union Hospital out through the medical offices along Route 9. Every procedure suite in that band eventually meets the same moment: a large blood spill in the middle of a clinic day, and the question of whether anyone has the procedure in writing.",
+ "sections": [
+  {
+   "heading": "Framingham's outpatient spread",
+   "paragraphs": [
+    "Framingham is a city of 72,362 people on 25 square miles, with five ZIP codes from 01701 through 01705. Framingham Union Hospital, part of MetroWest Medical Center and owned by Tenet Healthcare, is the acute care anchor, and Spaulding Outpatient Center Framingham adds rehabilitation. The other MetroWest campus, Leonard Morse Hospital, is in Natick, not Framingham.",
+    "These are named to describe the market around outpatient suites in the city. None is presented as a customer."
+   ]
+  },
+  {
+   "heading": "A spill procedure has to exist on paper",
+   "paragraphs": [
+    "The CMS worksheet surveyors use in ambulatory surgery centers asks, in its own line, whether a procedure is in place to decontaminate gross spills of blood. A habit does not count, and neither does a cleaner who 'knows what to do'. The answer an inspector wants is a written procedure that staff have been trained on and a log showing it was followed.",
+    "Offices that are not surgery centers face the same practical risk. Blood on a procedure room floor is an exposure hazard for the next person through the door, whoever surveys the building."
+   ]
+  },
+  {
+   "heading": "The sequence, in order",
+   "paragraphs": [
+    [
+     "Restrict the area so nobody walks through the spill.",
+     "Put on protective equipment, including eye protection.",
+     "Absorb the bulk with a solidifier or absorbent pads.",
+     "Bag the material as regulated waste under your center's policy, for pickup by your medical waste hauler.",
+     "Clean the surface, then apply an EPA-registered disinfectant with a bloodborne pathogen claim and leave it wet for the full label contact time.",
+     "Never pick up sharps by hand; use the tool your policy names.",
+     "Log the time, location and product used."
+    ],
+    "Each step has a reason. Disinfecting before cleaning lets organic material shield what is underneath, and wiping before the label time is up leaves the surface only partly treated."
+   ]
+  },
+  {
+   "heading": "Who responds during clinic hours",
+   "paragraphs": [
+    "During the day, clinical staff often contain a spill first because they are already in the room. The cleaner then finishes the surface and the floor. The scope should say who does each part, so no one assumes the other already did it.",
+    "Our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient) covers terminal cleaning and survey expectations. For other settings in the city, see [Framingham healthcare cleaning](/locations/framingham-ma). Sites nearby can compare with [Natick](/services/ambulatory-outpatient/natick-ma) or [Ashland](/services/ambulatory-outpatient/ashland-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does the cleaner take the regulated waste away?",
+   "a": "No. Bagged spill material is regulated waste and leaves through your center's medical waste hauler. The cleaner removes general trash only."
+  },
+  {
+   "q": "What makes a disinfectant right for blood spills?",
+   "a": "An EPA registration with a bloodborne pathogen claim on the label, used for the full contact time printed there. The product list should show the registration number."
+  },
+  {
+   "q": "Who is the local health office?",
+   "a": "Framingham Public Health handles municipal matters; clinic licensure sits with the Massachusetts Department of Public Health. Call (978) 307-8107 for the free on-site assessment."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); city healthcare research (market context, not clients); CMS Exhibit 351, Section IV item D; Framingham Public Health page."
+}

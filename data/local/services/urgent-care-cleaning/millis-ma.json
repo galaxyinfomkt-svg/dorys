@@ -1,0 +1,57 @@
+{
+ "meta": "Urgent care cleaning in Millis, MA: an honest look at a town without a walk-in clinic, and how a small site should handle odor, restrooms and waste.",
+ "answer": "There is no urgent care center in Millis in our town records. Healthcare here is mostly senior living and residential care, plus two dental offices and a physical therapy clinic. This page is for anyone opening a walk-in or occupational health room in Millis, and it focuses on the problem small clinics underestimate most: odor, and the restroom and waste routines that cause it.",
+ "sections": [
+  {
+   "heading": "Millis, briefly",
+   "paragraphs": [
+    "Millis (ZIP 02054) is a Norfolk County town of 8,460 residents on 12 square miles, 15.3 miles southeast of our Marlborough office. Its listed care settings include The Residence at Charles Meadow and Willowbrook Manor Rest Home. They are named here as local context, not as accounts. A walk-in clinic in town would be small, which is exactly why the habits below matter: there is no large crew to hide a weak routine."
+   ]
+  },
+  {
+   "heading": "Odor is cited on its own",
+   "paragraphs": [
+    "Joint Commission reviewers treat an environment that is not clean and free of odors as a separate element (EC.02.06.01 EP 20, PE.01.01.01 EP 3 from January 2026), and it appears among their top Environment of Care opportunities for May 2024 to May 2025. Masking a smell with fragrance does not clear it. Finding the source does. In a walk-in clinic the sources tend to be the same few:",
+    [
+     "Trash held too long in a warm room, especially exam-room bins lined with used gowns and dressings.",
+     "Restroom floor grout and the base of the toilet, where mopping alone leaves residue behind.",
+     "Entry mats that stay soaked through winter.",
+     "Biohazard containers kept past their pickup date."
+    ]
+   ]
+  },
+  {
+   "heading": "Restroom and specimen routines",
+   "paragraphs": [
+    "Urgent care restrooms often double as collection points, with a pass-through to the lab side. Treat that hatch as a high-touch surface on both faces, cleaned on your daytime schedule and again at close. Restroom tools, cloths and mop heads stay in the restroom and never travel into an exam room. A periodic floor scrub with a deck brush, rather than a damp mop alone, is what reaches the grout lines that hold odor."
+   ]
+  },
+  {
+   "heading": "Waste: who carries what",
+   "paragraphs": [
+    "Regular trash leaves with the cleaning team every day, and more often in busy weeks. Sharps and regulated medical waste stay with your contracted hauler; the cleaning crew moves nothing from a sharps container. Put the pickup schedule for both in the scope so that a missed collection shows up in the log rather than in the air."
+   ]
+  },
+  {
+   "heading": "Further reading",
+   "paragraphs": [
+    "See the [urgent care cleaning service](/services/urgent-care-cleaning) for the full protocol, and [Millis](/locations/millis-ma) for senior living and dental settings in town. Neighboring pages for [Medfield](/services/urgent-care-cleaning/medfield-ma) and [Medway](/services/urgent-care-cleaning/medway-ma) describe clinics a short drive away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our clinic smells fine to us. Should we still worry?",
+   "a": "Staff get used to a smell within a shift. Ask someone who has not been in the building all day to walk through at opening, and check the trash holding area and restroom floor first."
+  },
+  {
+   "q": "Can air fresheners solve a waiting-room odor?",
+   "a": "They cover it briefly and can make a surveyor look harder. Removing the source, through waste pickup, floor scrubbing or replacing soaked matting, is the fix."
+  },
+  {
+   "q": "Who can we contact locally and how do we start?",
+   "a": "The Millis Board of Health covers local environmental health. For a free on-site assessment, call (978) 307-8107, Monday to Saturday."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS; Millis Board of Health; Joint Commission EoC data May 2024 to May 2025; facility names are market context, not clients."
+}

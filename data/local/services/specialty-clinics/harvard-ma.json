@@ -1,0 +1,54 @@
+{
+ "meta": "Specialty clinic cleaning for Harvard, MA: what to do with a device that arrived without cleaning instructions, and a written surface-by-surface matrix.",
+ "answer": "Harvard's healthcare listings show two dental practices and a physical therapy clinic, and no specialty clinic yet. Any specialist who opens in town will sooner or later receive a device that came without cleaning instructions, and that device is where cleaning plans most often fail. Dory's Cleaning Services, 11.1 miles south in Marlborough, treats it as a gap to close on paper before anyone wipes it.",
+ "sections": [
+  {
+   "heading": "Harvard's healthcare, honestly",
+   "paragraphs": [
+    "The confirmed offices in town are White Arch Dental, Reddy Family Dental and Connections Physical Therapy. There is no assisted living or memory care and no significant healthcare infrastructure beyond those. This page is for an administrator planning a specialty practice in Harvard or nearby; the names are context only. Neighboring practices are covered on the [Boxborough](/services/specialty-clinics/boxborough-ma) and [Ayer](/services/specialty-clinics/ayer-ma) pages."
+   ]
+  },
+  {
+   "heading": "When the manual says nothing",
+   "paragraphs": [
+    "A refurbished laser, an imported positioning device, an older piece moved from another office: all can arrive with no cleaning guidance at all. The safe sequence is short:",
+    [
+     "Ask the manufacturer or distributor for written instructions, and keep the request on file.",
+     "Until an answer arrives, the clinical owner decides how the device is cleaned between patients, and the cleaning crew does not touch it.",
+     "Do not assume a hospital-grade disinfectant is harmless to it. Coatings, plastics and seals fail quietly.",
+     "Tag the device as clinical only, and list it that way in the matrix.",
+     "Revisit it once instructions come in, and update the product list."
+    ]
+   ]
+  },
+  {
+   "heading": "Building the responsibility matrix",
+   "paragraphs": [
+    "Every surface and device in the suite should get five entries: who owns it, which product, which method, how often, and when it was last reviewed. In Massachusetts this is more than tidy housekeeping, because 105 CMR 140.211(B) requires diagnostic and therapeutic equipment to be disinfected after each use in line with recognized practice, and that duty sits with the clinic. The matrix lets the cleaning crew take what can safely be theirs and makes everything else visibly someone else's.",
+    "Sign it on both sides, the practice administrator and the vendor, and post the relevant rows in each room."
+   ]
+  },
+  {
+   "heading": "Keeping it current",
+   "paragraphs": [
+    "Three events should trigger a review: new equipment, a new disinfectant, or a new specialty added to the suite. A matrix written at opening and never touched again is how a gray zone comes back.",
+    "The full protocol is on our [specialty clinic cleaning page](/services/specialty-clinics), and other healthcare settings in town are listed under [Harvard services](/locations/harvard-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is it acceptable to use our usual disinfectant on a device with no instructions?",
+   "a": "That is a clinical risk decision for the practice, not something a cleaning crew should make. Until the maker answers, keep the device on the clinical-only list."
+  },
+  {
+   "q": "Who signs the responsibility matrix?",
+   "a": "The practice administrator and the cleaning vendor, with the clinical lead reviewing any device rows. Each signature means that party accepts the surfaces assigned to it."
+  },
+  {
+   "q": "Where do local health questions go in Harvard?",
+   "a": "To the Harvard Board of Health; clinic licensure sits with the Massachusetts Department of Public Health. For a free on-site walk-through, call (978) 307-8107."
+  }
+ ],
+ "sources": "105 CMR 140.211(B); Town of Harvard Board of Health page; facility names are market context, not clients."
+}

@@ -1,0 +1,60 @@
+{
+  "meta": "Urgent care cleaning in Stoneham, MA: step-by-step blood and vomit spill response in a waiting area, for walk-in care near the Montvale Avenue corridor.",
+  "answer": "Stoneham's healthcare is concentrated on Montvale Avenue, where outpatient specialty centers and medical office buildings share the road, but our records do not show a stand-alone urgent care center in town. For any walk-in practice operating in Stoneham, the moment that tests a cleaning program hardest is a blood or vomit spill in a waiting area with patients seated nearby. This page walks through how that response should run.",
+  "sections": [
+    {
+      "heading": "The corridor and the town",
+      "paragraphs": [
+        "Stoneham (ZIP 02180) fits 23,244 residents into 6 square miles, 24.8 miles east of our Marlborough base. Montvale Avenue carries at least three medical tenants. Across town, the listings include Mass Eye and Ear's Stoneham center, a Lahey outpatient practice site and Fresenius Medical Care of Stoneham, a dialysis center."
+      ]
+    },
+    {
+      "heading": "Spill response, in order",
+      "paragraphs": [
+        "Under OSHA's bloodborne pathogens standard (29 CFR 1910.1030), treat any body fluid as potentially infectious, whatever it looks like. The sequence matters more than the speed:",
+        [
+          "Clinical staff move patients away and handle anyone who is bleeding, under your exposure control plan.",
+          "The area is closed off with signage.",
+          "The cleaner puts on gloves, gown and eye protection before approaching.",
+          "Bulk material is absorbed with a solidifier and bagged according to your waste policy.",
+          "The surface is cleaned first, then wetted with a registered disinfectant suited to the hazard and left for its full label time. Vomit calls for the product your policy keeps for norovirus.",
+          "Upholstered seating that cannot be disinfected is taken out of use and reported for replacement.",
+          "The event goes in the log: time, place, product."
+        ]
+      ]
+    },
+    {
+      "heading": "Mistakes that turn a spill into a finding",
+      "paragraphs": [
+        "Reopening the area once it looks dry, before the label time has passed. Using the routine wipe on vomit. Handling a dropped sharp by hand, which should never happen; sharps belong to clinical staff. Leaving a fabric chair in service because nobody wrote it up. Each of these is avoidable when the spill kit, the product and the steps are agreed before the first incident."
+      ]
+    },
+    {
+      "heading": "Spill kits and where they live",
+      "paragraphs": [
+        "Keep a kit near the waiting area and another near triage, stocked with absorbent, bags, PPE and signage, and checked on a set schedule. A kit locked in a back closet costs minutes when patients are watching."
+      ]
+    },
+    {
+      "heading": "More on this service",
+      "paragraphs": [
+        "Our [urgent care cleaning page](/services/urgent-care-cleaning) covers the full protocol. Dental, dialysis and specialty settings in town are on the [Stoneham](/locations/stoneham-ma) page. Nearby: [Melrose](/services/urgent-care-cleaning/melrose-ma) and [Woburn](/services/urgent-care-cleaning/woburn-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who decides when a spill area can reopen?",
+      "a": "The written procedure should say: after cleaning, after the disinfectant's full label time, and after a visual check. Put the name of the role that signs off in the scope."
+    },
+    {
+      "q": "Should cleaning staff ever pick up a needle found on the floor?",
+      "a": "No. Sharps are handled by your clinical staff with the proper tools and container."
+    },
+    {
+      "q": "Who is the local health contact in Stoneham, and how do we start?",
+      "a": "The Stoneham Board of Health and Health Department. A free on-site assessment can be booked at (978) 307-8107."
+    }
+  ],
+  "sources": "U.S. Census Bureau 2020; USPS; OSHA 29 CFR 1910.1030; Stoneham Board of Health; facility names are market context, not clients."
+}

@@ -1,0 +1,59 @@
+{
+ "meta": "Dental office cleaning in Lancaster, MA: preparing a new or renovated operatory for its first patient, from construction dust to the final disinfecting pass.",
+ "answer": "Lancaster has two general dental practices in our file, in a town where many buildings are old enough to be renovated rather than replaced. When a practice adds an operatory, rebuilds a sterilization area or moves into new space, the cleaning between the contractor leaving and the first patient sitting down is a job of its own, with an order that matters as much as the products.",
+ "sections": [
+  {
+   "heading": "Lancaster in brief",
+   "paragraphs": [
+    "Lancaster is a town of 8,441 people, 11.4 miles northwest of our Marlborough base. Lancaster Dental and the practice of Dr. Heffernan and Dr. Bruneau are the two dental offices on our list, both general practices; the town also holds a skilled nursing facility, a residential care home and a physical therapy clinic. The Massachusetts Historical Commission inventory lists 516 buildings in Lancaster, 105 of them dated before 1800, which says something about the kind of space a practice may be renovating."
+   ]
+  },
+  {
+   "heading": "Why construction dust is a clinical problem",
+   "paragraphs": [
+    "Drywall and sanding dust is fine enough to slip into cabinet interiors, light fixtures and return-air grilles. If the dental unit is installed while that dust is still around, it ends up in chair upholstery seams, on the delivery arm and around suction ports. Dust also coats surfaces in a film that a disinfectant cannot work through, so a room that looks finished may not disinfect properly until the film is removed."
+   ]
+  },
+  {
+   "heading": "Three passes, in order",
+   "paragraphs": [
+    [
+     "Rough clean, before equipment arrives: debris out, high surfaces vacuumed with a HEPA vacuum, cabinets and drawers vacuumed inside, floors vacuumed and damp-mopped.",
+     "Detail clean, after equipment is set but before it is connected for patients: every surface wiped from ceiling to floor, with dental equipment handled only on its outer surfaces and only with the maker's approved products.",
+     "Final disinfecting pass, after the last trade has left: housekeeping surfaces cleaned and disinfected, the sterilization area done clean side first, and the floor last."
+    ],
+    "Between passes, the room stays closed. One electrician returning to adjust a fixture can undo a detail clean, so the schedule should leave room for a touch-up."
+   ]
+  },
+  {
+   "heading": "What stays with others",
+   "paragraphs": [
+    "Waterline commissioning, sterilizer validation and setting up the suction and compressor belong to the equipment technician and the clinical team. HVAC filters loaded during construction are changed by the mechanical contractor before the final pass, or dust keeps arriving from the vents. Housekeeping records what it cleaned, when, and anything it found still unfinished, such as an unsealed seam in a floor or a cabinet edge that cannot be wiped."
+   ]
+  },
+  {
+   "heading": "More information",
+   "paragraphs": [
+    "Our routine evening work is on the [dental office cleaning page](/services/dental-office-cleaning); Lancaster's other healthcare settings are on [the Lancaster page](/locations/lancaster-ma); practices nearby are discussed on the [Clinton](/services/dental-office-cleaning/clinton-ma) and [Leominster](/services/dental-office-cleaning/leominster-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the first patient be seen the day construction ends?",
+   "a": "Only if the three passes and the clinical team's equipment checks are complete. Rushing the final clean is how dust ends up in a new chair's seams."
+  },
+  {
+   "q": "Should the operatory be disinfected before or after equipment goes in?",
+   "a": "After. Disinfecting an empty room and then installing equipment brings dust and handling back into it."
+  },
+  {
+   "q": "Who is the local health office in Lancaster?",
+   "a": "The Lancaster Board of Health. Standards for dental practice come from the state Board of Registration in Dentistry."
+  }
+ ],
+ "sources": "Census 2020; MACRIS via MassGIS (historic inventory); CDC dental infection control guidance; Lancaster Board of Health; facilities named are market context, not clients.",
+ "derived": {
+  "1800": "year boundary of the MACRIS field datedBefore1800 (105 buildings)"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "meta": "Dental office cleaning for Princeton, MA: an honest note on a town with no listed dental office, and the scope a new or nearby practice should write.",
+ "answer": "Princeton (ZIP 01541) has no dental office in our town profile; the nearest healthcare facilities sit in Leominster and Gardner. This page is for a dentist planning a Princeton location and for practices in nearby towns whose patients drive in from Princeton, and it covers what a dental cleaning scope should hold from the first day.",
+ "sections": [
+  {
+   "heading": "Why we wrote a page for a town without a dental office",
+   "paragraphs": [
+    "Princeton is a hill town of 3,495 people spread over 35.4 square miles, almost entirely single-family homes. Search results that mention a Princeton care facility often point to Princeton, New Jersey, so we checked the local record rather than trusting a directory. What the record shows is a town with no dental chair of its own, where the nearest healthcare facilities are in Leominster and Gardner.",
+    "That gap is the reason a dentist might open here. If you are that dentist, the cleaning plan is easier to get right before the first patient than to repair after an inspection."
+   ]
+  },
+  {
+   "heading": "Set the split before the chairs arrive",
+   "paragraphs": [
+    "Every dental cleaning contract turns on one line: clinical contact surfaces versus housekeeping surfaces. Anything touched during care or hit by spatter belongs to your assistants between patients. Floors, walls, sinks, cabinet exteriors and the areas around the units belong to the cleaning crew, along with the terminal clean at night. Write that division into the schedule OSHA requires under 29 CFR 1910.1030(d)(4)(i), which the Board of Registration in Dentistry also adopts at 234 CMR 5.05(2).",
+    "A single-office practice tends to blur this line because the same two or three people do everything. That is when barriers stay on overnight and nobody checks the surface underneath."
+   ]
+  },
+  {
+   "heading": "Things a cleaning vendor should refuse",
+   "paragraphs": [
+    "A good dental cleaner says no to a short list of tasks, and you should hear that list in the first meeting:",
+    [
+     "treating or flushing dental unit waterlines, which must stay at 500 CFU/mL or fewer under the manufacturer's protocol",
+     "opening evacuation traps or pouring anything into suction lines",
+     "moving instruments, cassettes or pouches across the sterilization room",
+     "sorting regulated waste found in an ordinary bin, which should be left in place and reported"
+    ],
+    "What the crew should own instead is the full housekeeping pass, products used at the correct dilution and wet time, and a dated log for each operatory."
+   ]
+  },
+  {
+   "heading": "Distance and scheduling",
+   "paragraphs": [
+    "Princeton sits 18.2 miles northwest of our Marlborough base, so a nightly visit is planned as part of a route rather than as a one-off. Most dental offices are cleaned after the last patient. A practice with Saturday hours usually adds a weekend visit or an early Monday clean.",
+    "The method in full is on our [dental office cleaning page](/services/dental-office-cleaning), and other services for the town are listed under [Princeton](/locations/princeton-ma). Practices closer to the established offices can start with our pages for [Leominster](/services/dental-office-cleaning/leominster-ma) and [Holden](/services/dental-office-cleaning/holden-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We are still fitting out the office. Is it too early to talk about cleaning?",
+   "a": "No. Upholstery, cabinet finishes and flooring decide which disinfectants you can use without damage. Ask your supplier for the manufacturer's cleaning instructions for each surface before you order, and have the cleaning scope written against those instructions."
+  },
+  {
+   "q": "Which local office would we deal with?",
+   "a": "The Princeton Board of Health handles local environmental-health questions. Dental infection control itself is set by the Massachusetts Board of Registration in Dentistry under 234 CMR 5.05."
+  },
+  {
+   "q": "Is the assessment visit free for a practice that is not open yet?",
+   "a": "Yes. The on-site assessment is free whether the operatories are running or still empty. Call (978) 307-8107 to set a time."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); ACS 2020-2024 (housing); Princeton Board of Health page; CDC dental guidance (2016); 234 CMR 5.05; 29 CFR 1910.1030."
+}

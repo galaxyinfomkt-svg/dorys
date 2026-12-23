@@ -1,0 +1,57 @@
+{
+  "meta": "Urgent care cleaning in Sudbury, MA: cloth changes, color coding and clean-to-dirty order so restroom and lab-side germs stay out of exam rooms.",
+  "answer": "Sudbury sits 7.2 miles east of our Marlborough base, and its main healthcare site is Emerson Health Sudbury, an outpatient health center with imaging and a laboratory. Our records list no stand-alone urgent care center in town. For walk-in care in Sudbury, the habit that matters most is keeping contamination moving in one direction only: from clean rooms toward dirty ones, never back.",
+  "sections": [
+    {
+      "heading": "Sudbury's healthcare at a glance",
+      "paragraphs": [
+        "Sudbury (ZIP 01776) has 18,934 residents spread over 24.3 square miles of MetroWest. Besides the Emerson Health center, the town lists two dental practices. A clinic that pairs walk-in visits with lab draws carries one more risk than a plain exam suite: specimen handling areas and restrooms that sit a few steps from rooms where patients sit on tables."
+      ]
+    },
+    {
+      "heading": "How cross-contamination actually happens",
+      "paragraphs": [
+        "It rarely happens through a dramatic error. It happens when one cloth wipes a restroom grab bar and then an exam-room counter, or when a mop that finished the bathroom floor goes on to the triage area. The fixes are simple and need to be written into the scope so they survive a busy night:",
+        [
+          "A fresh cloth for every room, and a new one whenever a cloth has touched a restroom fixture.",
+          "Color coding: one color for restrooms, another for exam and triage, a third for the waiting area and offices, posted on the cart.",
+          "Restroom mops, buckets and brushes stay in the restroom zone.",
+          "Work order inside each room: high surfaces before low, cleanest areas before the sink and waste bin."
+        ]
+      ]
+    },
+    {
+      "heading": "Order of rooms for a closing clean",
+      "paragraphs": [
+        "Start where patients are most vulnerable and end where soil is heaviest. Exam rooms and triage come first, then the hallway, check-in and waiting area, then the lab draw station and specimen pass-through, and the restrooms last. Floors follow the same order, with a separate mop head for the restroom floor. Every room is logged with product and time."
+      ]
+    },
+    {
+      "heading": "The specimen pass-through",
+      "paragraphs": [
+        "A hatch between a restroom and the lab is touched from both sides by different people with gloves of uncertain history. Clean both faces and the frame on each daytime pass and at close, using a disinfectant your lab staff have confirmed will not damage the hatch material. The lab bench itself stays with lab staff."
+      ]
+    },
+    {
+      "heading": "Further detail",
+      "paragraphs": [
+        "See the full protocol on our [urgent care cleaning page](/services/urgent-care-cleaning) and other settings on the [Sudbury](/locations/sudbury-ma) page. Neighboring pages: [Wayland](/services/urgent-care-cleaning/wayland-ma) and [Maynard](/services/urgent-care-cleaning/maynard-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is color coding really necessary in a small clinic?",
+      "a": "It is one of the simplest controls available and the easiest one for a surveyor to see. In a small clinic, where one person may clean every room, it matters even more."
+    },
+    {
+      "q": "Who cleans the lab counter?",
+      "a": "Lab staff, under their own procedures. The cleaning scope should cover floors, walls, door hardware and the pass-through, and say so in writing."
+    },
+    {
+      "q": "Who is the local contact, and how do we schedule a walkthrough?",
+      "a": "The Sudbury Health Department and Board of Health handle local environmental health. Call (978) 307-8107 for a free on-site assessment."
+    }
+  ],
+  "sources": "U.S. Census Bureau 2020; USPS; Sudbury Health Department; facility names are market context, not clients."
+}

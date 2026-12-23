@@ -1,0 +1,55 @@
+{
+ "meta": "Concord, MA outpatient imaging and specialty suite cleaning: finish-safe products on scanners, lights and booms, and a written tool rule near MRI.",
+ "answer": "Concord's healthcare is built around Emerson Hospital and the outpatient services beside it, including a specialty care center and an MRI service. For a facilities director, outpatient cleaning in Concord is mostly an equipment question: which product is allowed on which finish, and which cleaning tools are allowed in which room.",
+ "sections": [
+  {
+   "heading": "Emerson's footprint",
+   "paragraphs": [
+    "Emerson Hospital, an acute care community hospital with an emergency department, is the anchor employer in Concord and the hub for the Nashoba and MetroWest corridor. Around it sit the Emerson Health Center for Specialty Care, Shields Health MRI at Emerson and the Clough Family Center for rehabilitative and sports therapies. Concord is 12.5 miles northeast of our Marlborough base, a town of 18,491 on 24.5 square miles.",
+    "These names describe the market. None is presented as a customer of Dory's Cleaning Services."
+   ]
+  },
+  {
+   "heading": "Finish first, product second",
+   "paragraphs": [
+    "Every piece of outpatient equipment has a manufacturer's cleaning instruction, and the instruction often limits which chemistries are safe. Pick the disinfectant before reading it and the damage shows up slowly: crazed plastic housings, labels that peel, a sticky film on touch screens, padding that cracks along the seams.",
+    "The order that avoids this is simple to write into a scope:",
+    [
+     "Collect the manufacturer's instructions for lights, booms, scanner covers, monitors and positioning pads.",
+     "Match each finish to an EPA-registered product that the instruction permits.",
+     "Record the product, its registration number and its label contact time on a single list.",
+     "Keep Safety Data Sheets for every product on that list where staff can reach them."
+    ]
+   ]
+  },
+  {
+   "heading": "Imaging rooms need a written equipment rule",
+   "paragraphs": [
+    "If a site includes an MRI suite, the scope should state which cleaning equipment may enter the scanner room and who on your staff screens it first, because ordinary carts, buckets and mop frames contain steel. The safest version keeps standard carts outside and brings in only items your MRI staff have cleared.",
+    "Patient-applied devices, such as ultrasound probes and coils, stay with clinical staff under your policy. The cleaner's job is the room around them: exterior equipment surfaces where the manufacturer allows it, counters, door hardware, light switches and the floor."
+   ]
+  },
+  {
+   "heading": "Scheduling beside a hospital",
+   "paragraphs": [
+    "Imaging and specialty suites near a hospital often run later than ordinary offices. The terminal clean belongs after the last patient, with a completion record for each room.",
+    "Full detail is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and other settings are covered on [our Concord page](/locations/concord-ma). Nearby sites can compare with [Acton](/services/ambulatory-outpatient/acton-ma) or [Lincoln](/services/ambulatory-outpatient/lincoln-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you clean ultrasound probes or MRI coils?",
+   "a": "No. Patient-applied devices are cleaned and disinfected by your clinical staff following the manufacturer's instructions. The environmental clean covers the room and equipment exteriors only."
+  },
+  {
+   "q": "How do we know a product will not damage our equipment?",
+   "a": "Ask for a product list that names, for each finish, the manufacturer instruction it was checked against, along with the EPA registration number and contact time."
+  },
+  {
+   "q": "Who is Concord's local health contact?",
+   "a": "The Concord Health Division. The free on-site assessment can be booked at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; town healthcare research (market context, not clients); equipment manufacturer instructions for use; Concord Health Division page."
+}

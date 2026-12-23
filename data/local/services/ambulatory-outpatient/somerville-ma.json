@@ -1,0 +1,54 @@
+{
+ "meta": "Outpatient procedure cleaning in Somerville, MA: moving clean equipment and soiled waste through shared elevators and corridors without crossing paths.",
+ "answer": "When a Somerville procedure suite shares a building with other tenants and the public, which is easy to imagine in a city this dense, the hardest part of the job moves outside the room: getting a clean cart in and soiled waste out through shared elevators and hallways, in an order that keeps the two from meeting.",
+ "sections": [
+  {
+   "heading": "Getting the local picture straight",
+   "paragraphs": [
+    "Somerville packs 81,045 residents into 4.1 square miles across ZIPs 02143, 02144 and 02145, about 23.2 miles east of our Marlborough base. Its main clinical anchor is the CHA Somerville Campus, an outpatient campus with inpatient psychiatric services run by Cambridge Health Alliance. Mass General Brigham's Assembly Row building is a corporate office, not a clinical site, and should not be counted as one. These names describe the market; none is a customer.",
+    "In a shared building, a procedure room can depend on the same freight elevator, loading door and daytime office corridors as everyone else."
+   ]
+  },
+  {
+   "heading": "The cart is the risk",
+   "paragraphs": [
+    "Inside a procedure room, the rules are clear: high to low, clean to dirty, the whole floor last. Outside it, a single housekeeping cart often carries fresh cloths on top and bagged waste below, rides the same elevator as the lunch delivery and parks in a hallway between rooms. By the time it reaches the last room of the night, it has touched every surface on the route.",
+    "That is not a cleaning failure anyone writes up by name, but it undoes the work done in the room, and it is the kind of thing an infection preventionist spots on a walk-through."
+   ]
+  },
+  {
+   "heading": "Separating the two flows",
+   "paragraphs": [
+    [
+     "Clean supplies travel up on a covered cart, before any waste is collected.",
+     "Rooms are cleaned with that cart parked outside the doorway, not inside the room.",
+     "General waste and linen go down on a separate trip, in closed bags, using the freight elevator or the route the building assigns.",
+     "Regulated waste stays where your facility's hauler collects it; housekeeping does not carry it through public areas.",
+     "Elevator buttons, door plates and corridor rails on the route are cleaned at the end, since both flows touched them."
+    ],
+    "The building manager usually controls elevator access after hours. The scope should name who opens which door and when, so the crew is not waiting in a lobby with an open cart."
+   ]
+  },
+  {
+   "heading": "More detail and neighboring suites",
+   "paragraphs": [
+    "Room-level sequence, survey questions and records are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For every setting we serve in the city, see [Somerville services](/locations/somerville-ma). Suites in [Cambridge](/services/ambulatory-outpatient/cambridge-ma) and [Medford](/services/ambulatory-outpatient/medford-ma) are a short distance away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our building has one elevator. Can clean and soiled still stay apart?",
+   "a": "Yes, by time rather than by space. Clean goes up first, waste comes down on a later trip, and the elevator panel is cleaned after the last run."
+  },
+  {
+   "q": "Who carries regulated medical waste out of the suite?",
+   "a": "Your facility's regulated waste hauler, under your own policy. Our crew handles general waste only and keeps it in closed bags while moving through the building."
+  },
+  {
+   "q": "Who is the city's health contact, and how do we start?",
+   "a": "Somerville Health and Human Services is the city contact. Call (978) 307-8107 to book a free on-site assessment that includes the route from the loading door to your rooms."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Cambridge Health Alliance and Mass General Brigham public information (market context, not clients); Somerville Health and Human Services."
+}

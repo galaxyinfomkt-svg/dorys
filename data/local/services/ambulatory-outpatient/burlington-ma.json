@@ -1,0 +1,59 @@
+{
+ "meta": "Burlington, MA outpatient suites run late when the case list runs late. A cleaning scope here should name an on-call start and a hard finish line.",
+ "answer": "Burlington, 20.9 miles northeast of Marlborough, is anchored by Lahey Hospital & Medical Center, a tertiary academic and teaching campus. Outpatient and procedure suites in a market like that keep long, unpredictable days. The most useful thing a cleaning scope can do here is say plainly what happens when the last case ends two hours late.",
+ "sections": [
+  {
+   "heading": "A tertiary campus sets the pace",
+   "paragraphs": [
+    "Lahey Hospital & Medical Center, part of Beth Israel Lahey Health, is open and still growing. An April 2026 Determination of Need covers 36 new medical and surgical beds and a new cardiac lab, approved because the campus runs above typical capacity. Burlington has 26,377 residents across ZIP codes 01803 and 01805, and the clinical traffic is far larger than the population suggests.",
+    "The hospital is named to describe the market around outpatient suites in town. It is not presented as a customer, and nothing here implies Dory's Cleaning Services works on that campus."
+   ]
+  },
+  {
+   "heading": "Why a fixed start time fails",
+   "paragraphs": [
+    "A terminal clean cannot begin until the last patient has left the room and the clinical team has cleared it. If the cleaner arrives at a set hour and the room is still in use, one of two bad things happens: the crew waits and then rushes, or the room is skipped and the log is filled in anyway. Neither shows up until a surveyor or an infection preventionist looks closely.",
+    "A workable scope uses three anchors instead of one clock time:",
+    [
+     "A release signal. The charge nurse or room lead tells the cleaner the room is free, with instruments, sterile supplies and regulated waste already handled.",
+     "An on-call start. The crew begins within an agreed window after release rather than at a printed hour.",
+     "A finish line. Every room is done, and its completion record signed, before the first case of the next day."
+    ]
+   ]
+  },
+  {
+   "heading": "Five questions to ask in writing",
+   "paragraphs": [
+    [
+     "What exactly does your terminal clean include, room by room?",
+     "How do you keep our sterile processing traffic flowing in one direction?",
+     "If our last case runs late, who starts, and how is the room released to you?",
+     "Which completion records will our surveyors see, and in what format?",
+     "How do you check quality, beyond a signature on a log?"
+    ],
+    "A vendor who answers the third question with a specific person and a specific signal has thought about procedure suites before. One who answers with an hour has not."
+   ]
+  },
+  {
+   "heading": "More on the service",
+   "paragraphs": [
+    "The full terminal-cleaning scope and the CMS surveyor questions behind it are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For dental, rehab and senior-living cleaning in town, see [Burlington healthcare cleaning](/locations/burlington-ma). Facilities with sites nearby can compare with [Woburn](/services/ambulatory-outpatient/woburn-ma) or [Bedford](/services/ambulatory-outpatient/bedford-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does 'room released' mean in practice?",
+   "a": "Clinical staff confirm that instruments, sterile packs and regulated waste are out or secured and that the room has no patient. Only then does the environmental clean start."
+  },
+  {
+   "q": "Can a late terminal clean slide into the next morning?",
+   "a": "It should not overlap the first case. The scope should state the latest acceptable finish and what happens if a room cannot be finished by then."
+  },
+  {
+   "q": "Who is the local health contact in Burlington?",
+   "a": "The Burlington Board of Health handles municipal matters; clinic licensure is with the Massachusetts Department of Public Health. To book the free on-site assessment, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); Massachusetts DPH Determination of Need, April 2026; town healthcare research (market context, not clients); CMS Exhibit 351."
+}

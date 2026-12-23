@@ -1,0 +1,54 @@
+{
+  "meta": "Medical office cleaning in Burlington, MA near a teaching hospital: device-heavy exam rooms, a written OSHA schedule and a clear split with your staff.",
+  "answer": "Burlington medical offices work next door to Lahey Hospital & Medical Center, a tertiary teaching campus, and specialty exam rooms often carry more equipment than a basic primary care room. Dory's Cleaning Services cleans physician offices in ZIPs 01803 and 01805 after hours, 20.9 miles northeast of our Marlborough base, with a scope written surface by surface.",
+  "sections": [
+    {
+      "heading": "A practice in a hospital town",
+      "paragraphs": [
+        "Burlington is a town of 26,377 people on 11.7 square miles, and the Lahey campus sets its rhythm. The campus is growing: an April 2026 Determination of Need covers 36 new med/surg beds and a new cardiac lab because the hospital runs above typical capacity. Practices near a campus like that can see patients who come straight from a hospital appointment.",
+        "What matters for your office is that a busy referral practice turns rooms all day."
+      ]
+    },
+    {
+      "heading": "Exam rooms with more to wipe",
+      "paragraphs": [
+        "Specialty rooms collect equipment: wall-mounted diagnostic sets, rolling carts, extra monitors, a keyboard on an arm, a scale with a height rod. Each one is a touch point that a generic janitorial checklist leaves out. Before you sign, walk one room with the bidder and count the surfaces together. The written scope should name them in groups so nothing drops off over time:",
+        [
+          "patient zone: exam table, paper-roll holder, chair arms, step stool",
+          "clinician zone: keyboard, mouse, screen bezel, rolling stool, sink handles",
+          "room exits: door handle, push plate, light switch, sanitizer dispenser",
+          "equipment: blood pressure cuff exterior, otoscope and ophthalmoscope housings, scale platform"
+        ],
+        "Electronics need a product their manufacturer allows. Ask which wipe the vendor will use on screens and keyboards, and confirm its label contact time is one the surface can actually stay wet for."
+      ]
+    },
+    {
+      "heading": "The written schedule is the first thing to fix",
+      "paragraphs": [
+        "OSHA requires every practice to hold a written cleaning schedule with a method of decontamination for each area, surface and type of soil, under 29 CFR 1910.1030(d)(4)(i). Between October 2024 and September 2025, federal OSHA cited that standard thirty-three times across twelve inspections of physicians' offices.",
+        "Your cleaning contract should produce that schedule as part of onboarding, with the product, dilution, wet time and frequency for each surface class, and the line where your medical assistants' between-patient wipe ends and the after-hours terminal clean begins."
+      ]
+    },
+    {
+      "heading": "Where to read more",
+      "paragraphs": [
+        "Our [medical office cleaning page](/services/medical-office-cleaning) covers the full protocol, color-coded cloths and the survey findings that trip up practices. For dental, rehab and specialty settings in town, see [Burlington](/locations/burlington-ma). Practices across the line can check our [Woburn](/services/medical-office-cleaning/woburn-ma) and [Lexington](/services/medical-office-cleaning/lexington-ma) pages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the cleaning crew start while our last clinic is still running?",
+      "a": "Yes, in the areas that have emptied. Most practices start with offices and consult rooms, which are the cleanest spaces, and finish in restrooms and the soiled utility room once the last patient has gone. Our working hours are Monday to Saturday, 5:00 AM to 7:00 PM."
+    },
+    {
+      "q": "We are affiliated with a large health system. Does its infection prevention policy apply to our cleaning?",
+      "a": "Often it does. Ask your system contact for the approved disinfectant list and any audit form they use, and have the cleaning scope match them. A vendor should adapt to your policy, not the other way around."
+    },
+    {
+      "q": "Who handles local environmental-health questions in town?",
+      "a": "The Burlington Board of Health. Clinic licensure is a state matter under 105 CMR 140, run by the Massachusetts Department of Public Health."
+    }
+  ],
+  "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Mass. DPH Determination of Need (April 2026); OSHA enforcement data Oct 2024 to Sep 2025; 29 CFR 1910.1030; Burlington Board of Health; facility names are market context, not clients."
+}

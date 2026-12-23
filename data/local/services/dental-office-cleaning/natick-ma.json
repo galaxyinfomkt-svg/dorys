@@ -1,0 +1,61 @@
+{
+  "meta": "Dental office cleaning in Natick, MA: an end-of-day pass sized to the day's aerosol, a one-way sterilization room, and a written split with your assistants.",
+  "answer": "A Natick dental practice needs a cleaner who knows where the hygienist's job ends. Dory's Cleaning Services covers dental offices in ZIP 01760 from Marlborough, 11.2 miles west, with an after-hours clean built for operatories, the sterilization room and the front desk, and a scope that leaves waterlines, suction traps and barriers with your clinical team.",
+  "sections": [
+    {
+      "heading": "The Natick dental picture",
+      "paragraphs": [
+        "Family practices such as Natick Family Dental and Boudreau Family Dental are general practices, the type that usually runs several operatories, a sterilization room and a busy reception counter. The larger campus in town no longer anchors general care either: the Leonard Morse site of MetroWest Medical Center is being converted fully to behavioral health, so routine dental and medical visits in Natick happen in private offices rather than in a hospital setting.",
+        "For a practice manager that means the environmental side of infection control rests on your own written plan, and on whoever comes in after the last patient leaves."
+      ]
+    },
+    {
+      "heading": "Aerosol decides the surface list",
+      "paragraphs": [
+        "High-speed handpieces and ultrasonic scalers throw spatter well past the bracket table. A cleaner who wipes only the counters your assistants already wiped is repeating their work and missing the rest. The end-of-day list that actually matches a dental day looks like this:",
+        [
+          "light arms, the delivery unit sides and the base of the chair",
+          "cabinet fronts and drawer pulls at and above chair height",
+          "the X-ray tube head housing and the sensor holder exterior",
+          "operatory keyboards and mice, under whatever cover your team uses",
+          "the floor around and beneath the chair, worked from the back wall toward the door"
+        ],
+        "Surfaces under barriers get cleaned and disinfected on that pass too, after your team strips the barriers at close. If a counter shows visible blood, the product has to step up to an intermediate-level disinfectant with a tuberculocidal claim, after the soil is wiped off first."
+      ]
+    },
+    {
+      "heading": "One direction through the sterilization room",
+      "paragraphs": [
+        "This is where a general janitor does the most harm. Pouches, cassettes and instruments must never travel from the dirty receiving side to the clean storage side in a cleaner's hands. Your scope should say, in plain words, that the clean side is wiped first with its own cloth, the dirty side last with a different one, and nothing is moved to make room. Anything left in an odd place is reported, not relocated.",
+        "Instrument reprocessing, waterline treatment and evacuation trap changes stay with trained staff. Ask any bidder to put that boundary in writing. A vendor who offers to flush your lines is offering something that can damage the unit."
+      ]
+    },
+    {
+      "heading": "What to ask before you hire",
+      "paragraphs": [
+        [
+          "Which product will you use near our upholstery and unit finishes, and what is its label contact time?",
+          "How will the clean side of our sterilization room stay clean while you work?",
+          "What happens when you find blood-soaked gauze in a regular trash can?",
+          "Can our written cleaning schedule cover both the OSHA requirement and the Board of Registration in Dentistry rules at 234 CMR 5.05?"
+        ],
+        "Our [dental office cleaning page](/services/dental-office-cleaning) lays out the full method and the CDC dental guidance behind it. For every healthcare service we offer in town, see [Natick locations](/locations/natick-ma). Offices just over the town line can read our [Wellesley](/services/dental-office-cleaning/wellesley-ma) and [Framingham](/services/dental-office-cleaning/framingham-ma) pages."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We see patients until early evening. When would the cleaning happen?",
+      "a": "After the last patient, so the clean reflects that day's aerosol. Our hours run Monday to Saturday, 5:00 AM to 7:00 PM, and a practice with Saturday hours usually pairs that with an early Monday clean before the first chair is seated."
+    },
+    {
+      "q": "Who inspects a Natick dental office for infection control?",
+      "a": "The Massachusetts Board of Registration in Dentistry sets the infection control rules at 234 CMR 5.05, which point to the CDC dental guidelines and the OSHA bloodborne pathogens standard. The Natick Health Department handles local environmental-health matters."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Book the free on-site assessment at (978) 307-8107. Have your product list and your current between-patient routine ready so the scope can be written around what your assistants already do."
+    }
+  ],
+  "sources": "U.S. Census Bureau and USPS (ZIP); Natick Health Department page; CDC Summary of Infection Prevention Practices in Dental Settings (2016); 234 CMR 5.05; facility names are market context, not clients."
+}

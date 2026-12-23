@@ -1,0 +1,53 @@
+{
+  "meta": "Assisted living cleaning around Littleton, MA: how a residence should supervise a housekeeping vendor's hand hygiene and PPE, and what to file.",
+  "answer": "Littleton has no assisted living or memory care residence of its own, so this page is written for directors in nearby towns such as Westford, Acton, Ayer and Groton. Its subject is a quiet weak spot in senior living: nobody watching whether cleaning staff actually wash their hands and change gloves.",
+  "sections": [
+    {
+      "heading": "Littleton in context",
+      "paragraphs": [
+        "Littleton has 10,141 residents and sits about 13.5 miles north of our Marlborough base. Its healthcare listings show Life Care Center of Nashoba Valley, a skilled nursing facility, and an Emerson Health urgent care center, with no assisted living, memory care or dialysis in town. Local environmental health is handled by the Littleton Health Department."
+      ]
+    },
+    {
+      "heading": "A policy no one checks",
+      "paragraphs": [
+        "In a CDC-protocol assessment of 438 long-term care facilities in 2020, 16.8% did no observational auditing of hand hygiene and protective equipment. A written policy existed, but no one watched to see whether staff followed it. Assisted living did worse than nursing homes on several controls in that study.",
+        "That gap applies to housekeeping as much as to care. A cleaner who moves from a shared restroom to a dining table in the same pair of gloves undoes the work of both."
+      ]
+    },
+    {
+      "heading": "Dividing the job sensibly",
+      "paragraphs": [
+        "Auditing care staff is a residence function tied to its own infection control plan, and a vendor signing off on it would not hold up. What a residence can and should require is that the vendor supervise its own people and put that on paper. Useful clauses in a housekeeping contract include:",
+        [
+          "Periodic observed rounds of cleaning staff by a vendor supervisor, with the date and what was checked.",
+          "Glove changes between apartments and between restroom and non-restroom surfaces, stated in the procedure.",
+          "Hand hygiene on entering and leaving each apartment.",
+          "Written notice to the director when the vendor sees a problem in a common area that the residence should address.",
+          "Copies of the observation records available to the residence for its own infection control file."
+        ]
+      ]
+    },
+    {
+      "heading": "Further reading",
+      "paragraphs": [
+        "Our approach to senior residences is set out on the [assisted living cleaning page](/services/assisted-living-cleaning). Other healthcare settings we serve in town are on [our Littleton page](/locations/littleton-ma), and residences in [Westford](/services/assisted-living-cleaning/westford-ma) and [Acton](/services/assisted-living-cleaning/acton-ma) are close by."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should our residence audit the cleaning vendor directly?",
+      "a": "You can spot-check, but the vendor should run its own observation program and share the records. That keeps responsibility for its employees where it belongs."
+    },
+    {
+      "q": "Does PPE differ between apartments and common areas?",
+      "a": "Gloves are standard in both. Extra protection depends on the task, such as a body-fluid cleanup, and on what the residence's plan calls for during an outbreak."
+    },
+    {
+      "q": "How do we start a conversation with Dory's Cleaning Services?",
+      "a": "Call (978) 307-8107 to book a free on-site assessment. Our founder, Jeneva Thomas, spent 22 years in clinical settings before founding the company."
+    }
+  ],
+  "sources": "CDC ICAR assessment of 438 long-term care facilities (PMC9489257); Census 2020 (population); Littleton Health Department; facility names are market context, not clients."
+}

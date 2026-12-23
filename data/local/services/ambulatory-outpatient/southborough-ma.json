@@ -1,0 +1,55 @@
+{
+ "meta": "Outpatient imaging and procedure cleaning in Southborough, MA: scanner tables, contrast injectors and the rules a crew follows near an MRI magnet.",
+ "answer": "Southborough's outpatient care leans toward diagnostics: a freestanding radiology and imaging center and a large multi-specialty medical office building sit in a town of 10,450 people about 3.4 miles south of our Marlborough base. Imaging rooms are outpatient procedure space in their own right, with IV access, contrast and patients lying on shared tables, and they need a scope written for their equipment.",
+ "sections": [
+  {
+   "heading": "What Southborough has on record",
+   "paragraphs": [
+    "The confirmed list for ZIP 01772 includes New England Imaging Center, a freestanding radiology site, and Reliant Medical Group in Southborough, a large multi-specialty office building whose own page states it has no urgent care. There is no hospital or rehabilitation hospital in town. Names here describe the market; none is a customer.",
+    "Because imaging is a real share of the local picture, this page uses it as the example. The same thinking applies to any outpatient room where a patient lies on equipment that cannot be wiped like a counter."
+   ]
+  },
+  {
+   "heading": "Why a scanner room is not an exam room",
+   "paragraphs": [
+    "A CT or X-ray table is touched by every patient's skin and often by blood from an IV start. Its pad, rails and positioning sponges carry the same risk as a procedure table, but they sit on a machine whose covers and controls have manufacturer cleaning rules. Contrast injectors, lead aprons on their hangers and the technologist's control console add surfaces a general office crew never sees.",
+    "An MRI suite adds a safety rule above all the others. Magnetic objects are a serious hazard near the scanner, so the imaging team, not the cleaning crew, decides which carts, mops, buckets and tools may enter the magnet room, and the crew works only with what has been cleared."
+   ]
+  },
+  {
+   "heading": "A scope for imaging space",
+   "paragraphs": [
+    [
+     "Scanner table pads, rails and positioning aids, with products the equipment maker approves.",
+     "Injector exteriors and IV poles, leaving tubing and syringes to clinical staff.",
+     "Lead apron surfaces and hangers on a set schedule, wiped rather than soaked.",
+     "Control console keyboards, mice and phones on the technologist side.",
+     "Changing rooms, lockers for patient belongings and the waiting area.",
+     "MRI room cleaning only with equipment the imaging team has cleared, and only when they open the room."
+    ],
+    "Rooms are cleaned high to low and clean to dirty, with the floor last, and every room gets a signed record. Being close to our base can make it practical to start after the last scan rather than at a fixed hour."
+   ]
+  },
+  {
+   "heading": "Where to read more",
+   "paragraphs": [
+    "Procedure-room protocol and survey questions are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town, see [our Southborough page](/locations/southborough-ma). Nearby suites in [Westborough](/services/ambulatory-outpatient/westborough-ma) and [Hopkinton](/services/ambulatory-outpatient/hopkinton-ma) follow the same approach."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will your crew go into the MRI room on its own?",
+   "a": "No. The imaging team decides when the room is open and which equipment may enter. The crew waits for that clearance every time."
+  },
+  {
+   "q": "Who cleans the scanner table between patients?",
+   "a": "Your technologists, under your policy, because it happens during the day between scans. The night crew does the full clean after the last patient."
+  },
+  {
+   "q": "Who is the local health contact, and how do we begin?",
+   "a": "The Southborough Board of Health is the town contact. A free on-site assessment can be booked at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); public facility listings, including Reliant's own site page (market context, not clients); Southborough Board of Health."
+}

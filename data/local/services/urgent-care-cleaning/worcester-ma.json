@@ -1,0 +1,61 @@
+{
+ "meta": "Urgent care cleaning in Worcester, MA: one standard across several walk-in sites, glove and hand hygiene discipline for the crew, and coverage across 16 ZIPs.",
+ "answer": "Worcester is the largest city we serve, with 206,518 residents across 16 ZIP codes and a hospital base that includes UMass Memorial Medical Center and Saint Vincent Hospital. When a walk-in operator runs more than one site, the cleaning problem changes: the goal becomes the same standard at every location, whichever cleaner is on shift. Dory's Cleaning Services writes Worcester urgent care scopes for that kind of consistency.",
+ "sections": [
+  {
+   "heading": "The city in context",
+   "paragraphs": [
+    "Worcester covers 37.4 square miles, about 14.1 miles west of our Marlborough base. Its healthcare base includes the University, Memorial and Hahnemann campuses of UMass Memorial Medical Center, Saint Vincent Hospital, Fairlawn Rehabilitation Hospital and the UMass Chan Medical School campus, plus dental practices. They are named here to describe the market, not as accounts. The Worcester Division of Public Health handles local environmental health."
+   ]
+  },
+  {
+   "heading": "One standard, several addresses",
+   "paragraphs": [
+    "When a site manager oversees two or three clinics, the weak point is drift: each site slowly develops its own habits. Build the scope so drift is visible:",
+    [
+     "One room-by-room checklist used at every site, with local notes only where layouts differ.",
+     "One product list, with EPA registration numbers and contact times, so a cleaner moving between sites never meets an unfamiliar bottle.",
+     "A shared log format, so you can compare sites side by side.",
+     "A coverage pool trained on all your sites instead of staff tied to one, so a call-out at one clinic does not strip another.",
+     "A regular quality round at each site, written up the same way."
+    ]
+   ]
+  },
+  {
+   "heading": "The crew's own hand hygiene and gloves",
+   "paragraphs": [
+    "Joint Commission ranked lapses in standard precautions first among its top infection control observations for ambulatory care in 2023 (IC.02.01.01 EP 2): hand hygiene missed after glove removal and PPE misused. Most of that finding concerns clinical staff, but a cleaner who wipes a restroom and then opens an exam-room door with the same gloves creates the same risk. The scope should require glove changes between rooms and after any restroom or spill task, hand hygiene each time gloves come off, and no gloved hands on door handles in corridors."
+   ]
+  },
+  {
+   "heading": "Cold, long winters",
+   "paragraphs": [
+    "At 484 feet, Worcester averages 138 nights a year at or below freezing and 33 days that stay below it. Multi-site operators should set a single winter matting and entry plan and apply it at every location, so no site falls behind when salt season starts."
+   ]
+  },
+  {
+   "heading": "Where to go next",
+   "paragraphs": [
+    "The full protocol and the survey citations behind it are on our [urgent care cleaning page](/services/urgent-care-cleaning). For rehabilitation, dental and other settings, see [Worcester](/locations/worcester-ma). Sites in nearby [Shrewsbury](/services/urgent-care-cleaning/shrewsbury-ma) and [Auburn](/services/urgent-care-cleaning/auburn-ma) can run on the same checklist."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We run clinics in Worcester and the next town over. Can one contract cover both?",
+   "a": "It can, provided the scope lists each address, its hours and its layout notes, and the product list and log format stay the same across sites."
+  },
+  {
+   "q": "How would we know if one site is slipping?",
+   "a": "Compare the logs and the quality round write-ups side by side. Gaps in a log or repeated issues at one address are the early signal."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Book a free on-site assessment for each site at (978) 307-8107, Monday to Saturday, 5:00 AM to 7:00 PM."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS; NOAA RCC-ACIS 1991-2020; USGS; Worcester Division of Public Health; Joint Commission 2023 ambulatory infection control observations; facility names are market context, not clients.",
+ "derived": {
+  "16": "count of zipCodes listed in data/facts/worcester-ma.json"
+ }
+}

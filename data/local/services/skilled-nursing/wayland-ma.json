@@ -1,0 +1,53 @@
+{
+  "meta": "Skilled nursing and long-term care cleaning for Wayland, MA: an outbreak surge clause for norovirus and influenza season, agreed before winter.",
+  "answer": "Wayland's care buildings are assisted living and memory care communities rather than skilled nursing facilities, so this page speaks to long-term care operators in and around town who want an outbreak plan settled before the cold months. Dory's Cleaning Services works from Marlborough, 9.8 miles west, and treats outbreak surge as a staffing commitment written into the contract.",
+  "sections": [
+    {
+      "heading": "Getting Wayland's map right",
+      "paragraphs": [
+        "Three senior living communities anchor care in town: Sunrise of Wayland, Carriage House at Lee's Farm and The Residence at Paine Estate, the last being the former Traditions of Wayland in the same building under a new name. All three offer assisted living and memory care. No medical or outpatient facility is confirmed in Wayland.",
+        "If you run a skilled nursing building nearby, see the pages for [Sudbury](/services/skilled-nursing/sudbury-ma) and [Framingham](/services/skilled-nursing/framingham-ma) as well."
+      ]
+    },
+    {
+      "heading": "Winter sets the outbreak calendar",
+      "paragraphs": [
+        "NOAA normals for the center of Wayland show about 132 nights a year at or below freezing and roughly 27 days when the temperature never climbs above it. Residents spend those weeks indoors, together, in dining rooms and activity rooms. That is the setting where norovirus and influenza travel quickly, and where a cleaning contract written for an ordinary Tuesday stops being enough."
+      ]
+    },
+    {
+      "heading": "What the surge clause should spell out",
+      "paragraphs": [
+        [
+          "Trigger and boundary: who declares the outbreak and which unit it covers. That is the infection preventionist's decision, never the vendor's.",
+          "Frequency: high-touch disinfection in the affected unit moves from once a day to a stated number of rounds per shift, written as a number rather than as more often.",
+          "Product: one carrying a norovirus claim from EPA List N, or a List K sporicidal if C. difficile is involved, with the label wet time on the product sheet.",
+          "Equipment: carts, mop heads and cloths kept inside the affected wing so nothing rolls between units.",
+          "Ending: precautions lift when the infection preventionist says so, and the log records the date."
+        ]
+      ]
+    },
+    {
+      "heading": "Rehearse it while the building is quiet",
+      "paragraphs": [
+        "A clause that nobody has tested tends to fail on its first night. In autumn, walk the outbreak route with the vendor: where the dedicated cart parks, where bagged soiled linen waits, which bathrooms several residents share. Dining tables, handrails and activity-room items deserve first attention, because residents from many rooms meet there several times a day.",
+        "The full outbreak protocol, including discharge cleans and the C. difficile sequence, is on our [skilled nursing cleaning page](/services/skilled-nursing). Other healthcare work in town is listed under [Wayland services](/locations/wayland-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a memory care neighborhood need a different outbreak routine?",
+      "a": "Often it does. Residents may move between rooms and lounges on their own, so shared surfaces across the whole neighborhood get the extra rounds, not only individual rooms. The wellness director or infection preventionist sets the boundary."
+    },
+    {
+      "q": "Why would our everyday disinfectant change during an outbreak?",
+      "a": "The routine product may not carry a norovirus claim at a contact time your staff can hold, and a standard quaternary does not kill C. difficile spores. Ask for the outbreak product, its EPA registration number and its wet time in writing before the season."
+    },
+    {
+      "q": "Who is the local public health contact in Wayland?",
+      "a": "The Wayland Board of Health and Health Department. For a walk-through of your building and a written surge plan, the on-site assessment is free; call (978) 307-8107, Monday to Saturday."
+    }
+  ],
+  "sources": "NOAA RCC-ACIS climate normals 1991-2020; Town of Wayland Health Department page; EPA Lists N and K; facility names are market context, not clients."
+}

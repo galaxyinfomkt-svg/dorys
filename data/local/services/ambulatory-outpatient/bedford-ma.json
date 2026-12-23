@@ -1,0 +1,57 @@
+{
+ "meta": "Bedford, MA outpatient cleaning built around pre-op and recovery bays: rails, call devices, curtains and bay floors on a written daily schedule.",
+ "answer": "In most outpatient centers the procedure room gets the attention and the recovery bays get whatever time is left. A cleaning scope for an outpatient suite in Bedford should treat pre-op and recovery as patient care space in their own right, because that is how a surveyor reads them. Bedford is 17.4 miles northeast of our Marlborough base.",
+ "sections": [
+  {
+   "heading": "Bedford's healthcare map",
+   "paragraphs": [
+    "The largest healthcare site in town by far is the Edith Nourse Rogers Memorial Veterans' Hospital, a federal VA medical center on a campus of roughly 179 acres that serves Middlesex and Essex counties. Emerson Health also runs a hospital-affiliated outpatient health center in Bedford. For a town of 14,383 people on 13.7 square miles, that is a lot of clinical floor space.",
+    "Both are named only to describe the market. This page is written for directors of outpatient and procedure suites in and around ZIP 01730, and nothing here suggests a working relationship with either campus."
+   ]
+  },
+  {
+   "heading": "Why the bay, not the room, is the weak point",
+   "paragraphs": [
+    "A recovery bay turns as often as the procedure room it serves, but it rarely gets a checklist of its own. Nurses wipe the stretcher between patients under your policy. The contractor's job is the full daily clean, and the items most often missed in that clean are predictable:",
+    [
+     "Stretcher and bed rails, including the underside where hands actually grip.",
+     "Nurse call devices and the cords that hang from them.",
+     "Monitor housings, mounting arms and the cables that run to the floor.",
+     "IV poles from the hooks to the wheel base.",
+     "Overbed tables, top and underside.",
+     "The hand sink, soap and sanitizer dispensers in or beside the bay.",
+     "The floor under the stretcher, which only gets cleaned when the stretcher is moved."
+    ]
+   ]
+  },
+  {
+   "heading": "Curtains and cords",
+   "paragraphs": [
+    "Privacy curtains are changed on your schedule, not the cleaner's, so the scope should say who records the change date and where. Between changes, the front edge people grab to pull the curtain is a touch surface like any rail.",
+    "Call cords and monitor cables should be wiped from the device end toward the floor. Wiping upward drags whatever sits on the floor back toward the patient."
+   ]
+  },
+  {
+   "heading": "Fitting the work to a case day",
+   "paragraphs": [
+    "Terminal cleaning starts after the last case, so the evening start time moves with your schedule. If case end times vary from day to day, ask whether the vendor can start on call rather than at a fixed hour, and how the bays are handled when the procedure room is released late.",
+    "The full scope for procedure rooms, sterile processing and recovery is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town, see [healthcare cleaning in Bedford](/locations/bedford-ma). Nearby sites can compare notes with [Burlington](/services/ambulatory-outpatient/burlington-ma) and [Concord](/services/ambulatory-outpatient/concord-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do recovery bays need their own cleaning record?",
+   "a": "They should. The CMS surveyor worksheet asks whether patient care surfaces are cleaned regularly, after spills and when visibly soiled, and recovery is patient care area. A separate bay log answers that directly."
+  },
+  {
+   "q": "Does this page apply to the VA hospital?",
+   "a": "No. The VA medical center is mentioned because it shapes Bedford's healthcare market. The guidance here is for outpatient and procedure suites in the area."
+  },
+  {
+   "q": "Who is the local health contact?",
+   "a": "The Bedford Health Department handles municipal health matters; clinic licensure sits with the Massachusetts Department of Public Health. To arrange the free on-site assessment, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); town healthcare research (market context, not clients); CMS Exhibit 351; Bedford Health Department page."
+}

@@ -1,0 +1,51 @@
+{
+  "meta": "Urgent care cleaning in Hopkinton, MA: how an outside crew fits a hospital-affiliated walk-in clinic's policies, product list and split of duties.",
+  "answer": "Hopkinton's most visible walk-in option is Milford Regional Urgent Care in Hopkinton, tied to a hospital that is now part of UMass Memorial Health. When a clinic answers to a health system, the cleaning contractor has to fit that system's infection prevention policy rather than bring its own. Dory's Cleaning Services writes Hopkinton urgent care scopes with that fit spelled out line by line.",
+  "sections": [
+    {
+      "heading": "Health-system rules come first",
+      "paragraphs": [
+        "Hopkinton (ZIP 01748) has 18,758 residents on 26.2 square miles and lies 8.4 miles south of our Marlborough base. Its healthcare is mostly urgent care and primary care offices, with dental practices, two physical therapy clinics and an assisted living residence nearby.",
+        "A site manager in an affiliated clinic usually inherits three things from the parent system: an approved disinfectant list, an isolation policy, and an infection preventionist who expects records in a certain format. A vendor that arrives with its own product preferences creates friction on day one. The better order is to read your system's list first and build the cleaning plan around it."
+      ]
+    },
+    {
+      "heading": "Drawing the line between clinical staff and cleaning staff",
+      "paragraphs": [
+        "Joint Commission ranked high-level disinfection and sterilization of reusable instruments first among its most frequently cited higher-risk requirements for 2023 (IC.02.02.01 EP 2). That work needs device-specific competency, and it belongs with your clinicians. Writing the split down prevents the gray zone where each side assumes the other did it.",
+        [
+          "Clinical team: reusable instruments, patient-contact devices such as pulse oximeters and cuffs, sharps, medication areas, specimens, and the call that a room is clear.",
+          "Cleaning team: environmental surfaces once a room is handed over, the waiting area, restrooms, triage chairs, floors, waste carried to your holding area, and spill cleanup.",
+          "Shared: the signal that a room is ready again, and the log both sides can read."
+        ]
+      ]
+    },
+    {
+      "heading": "Isolation rooms and the product on the shelf",
+      "paragraphs": [
+        "When your policy flags a suspected C. difficile or norovirus patient, the room needs a terminal clean with the sporicidal product your system approves, held until staff release it. Routine turns use a faster product. Keeping the two separate, in labeled bottles and on the checklist, is what stops the wrong one from being used under time pressure."
+      ]
+    },
+    {
+      "heading": "Before you sign in Hopkinton",
+      "paragraphs": [
+        "Ask any vendor to show its product list with EPA registration numbers next to your approved list and to mark every mismatch. Ask how room handoffs will be signaled during peak hours. Ask to see a sample end-of-day log. The full protocol is on our [urgent care cleaning page](/services/urgent-care-cleaning); other healthcare settings in town are under [Hopkinton](/locations/hopkinton-ma). Affiliated sites nearby, such as [Milford](/services/urgent-care-cleaning/milford-ma) and [Medway](/services/urgent-care-cleaning/medway-ma), face the same questions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Our health system already has an approved disinfectant list. Will you use it?",
+      "a": "The scope should start from your list. If a listed product's label time is too long for your turn pace, raise that with your infection preventionist rather than letting a vendor substitute quietly."
+    },
+    {
+      "q": "Who is the local health contact in Hopkinton?",
+      "a": "Hopkinton Health Services, which serves as the town's Board of Health."
+    },
+    {
+      "q": "How do we book a walkthrough?",
+      "a": "Call (978) 307-8107 for the free on-site assessment. Bring your system's product list and isolation policy so the written scope can match them."
+    }
+  ],
+  "sources": "U.S. Census Bureau 2020; USPS; Hopkinton Health Services; Joint Commission 2023 higher-risk requirements; facility names are market context, not clients."
+}

@@ -1,0 +1,52 @@
+{
+ "meta": "Skilled nursing cleaning in Stoughton, MA, for rooms receiving residents from long-term acute care: precautions, preparation and the first clean.",
+ "answer": "Stoughton is home to a long-term acute care hospital, and patients who leave that level of care for a nursing facility tend to be medically complex. For skilled nursing operators in and near Stoughton, the room that receives them should be prepared, and the first daily clean planned, with the infection preventionist's instructions in hand before the resident arrives.",
+ "sections": [
+  {
+   "heading": "Stoughton's healthcare, current",
+   "paragraphs": [
+    "Stoughton is a town of 29,281 on 16.1 square miles, 27.8 miles southeast of Marlborough. Its main sites are PAM Health Specialty Hospital of Stoughton, a long-term acute care hospital, and Signature Healthcare's multi-specialty outpatient office. New England Sinai Hospital closed permanently in April 2024 and no longer operates. No nursing facility appears on our record for the town, so this page is for operators in Stoughton's area, including Canton, Sharon and Randolph."
+   ]
+  },
+  {
+   "heading": "Why the arrival matters",
+   "paragraphs": [
+    "A resident coming from long-term acute care may arrive on contact or other transmission-based precautions, with wounds, drains or a recent tracheostomy, and with more equipment than a typical admission. If housekeeping learns about precautions only when the sign goes up, the first clean happens in the wrong order or with the wrong product. Surveyors citing F880 note isolation precautions not implemented, and the gap often opens on day one."
+   ]
+  },
+  {
+   "heading": "Before and after the resident arrives",
+   "paragraphs": [
+    [
+     "Before arrival: a full discharge-standard clean of the room, with the precaution status confirmed by nursing so the right product is already on the cart.",
+     "PPE stocked at the door and a dedicated waste container ready, if precautions apply.",
+     "First daily clean: scheduled last on the unit round where the plan allows, with cloths and mop heads used once and not returned to the bucket.",
+     "Equipment the resident brings: who cleans it, and with what, decided before it is plugged in.",
+     "When precautions end: a terminal clean on your infection preventionist's call, not on housekeeping's judgment."
+    ],
+    "For a suspected C. difficile case, the product moves to an EPA List K sporicide at its full label wet time."
+   ]
+  },
+  {
+   "heading": "Questions for the scope",
+   "paragraphs": [
+    "Ask how the vendor will learn about incoming precautions, how the cart is stocked for them, and how the log shows that the first clean followed the plan. The wider routine is on our [skilled nursing cleaning page](/services/skilled-nursing). Other services are under [Stoughton](/locations/stoughton-ma), and neighboring operators can read [Canton](/services/skilled-nursing/canton-ma) and [Randolph](/services/skilled-nursing/randolph-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is New England Sinai Hospital still open?",
+   "a": "No. It closed permanently in April 2024. Long-term acute care in Stoughton is now PAM Health Specialty Hospital of Stoughton."
+  },
+  {
+   "q": "Does an arriving resident on precautions change the cleaning schedule?",
+   "a": "Often, yes. The room may move to the end of the round and switch products. Your infection preventionist sets both."
+  },
+  {
+   "q": "How do we plan for these admissions?",
+   "a": "Call (978) 307-8107 for the free on-site assessment, and bring your admissions process so the hand-off to housekeeping can be written in."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); CMS Health Deficiencies file, June 2026 refresh (F880); facility names are market context, not clients."
+}

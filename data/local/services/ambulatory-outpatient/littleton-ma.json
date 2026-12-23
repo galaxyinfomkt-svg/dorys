@@ -1,0 +1,53 @@
+{
+ "meta": "Littleton, MA has no surgery center on record. For urgent care and office procedure rooms here: who handles sharps, regulated waste and trash.",
+ "answer": "Littleton's outpatient care, as far as our research shows, is one urgent care center alongside a skilled nursing facility and a few private practices. There is no surgery center or endoscopy suite in town. This page is for the procedure rooms that do exist, and it focuses on the part of the job that most often goes vague in a cleaning contract: waste.",
+ "sections": [
+  {
+   "heading": "What Littleton has",
+   "paragraphs": [
+    "Emerson Health Urgent Care Littleton is the town's outpatient center. Life Care Center of Nashoba Valley provides skilled nursing, and Nashoba Family Dentists and KINISI Physical Therapy & Sports Performance round out the list. Littleton has 10,141 residents in ZIP 01460, 13.5 miles north of our Marlborough base.",
+    "Those names describe the local market. None is presented as a customer of Dory's Cleaning Services."
+   ]
+  },
+  {
+   "heading": "Three waste streams, three owners",
+   "paragraphs": [
+    "An urgent care procedure room produces three kinds of waste, and each should have a named owner in the scope:",
+    [
+     "Sharps containers. Clinical staff close, seal and replace them. A cleaner never reaches into one, presses down on the contents or moves an open container.",
+     "Regulated medical waste. Red-bag material stays inside your center's system and leaves with your medical waste hauler. A cleaner does not consolidate or carry it unless your policy assigns and trains them for that task.",
+     "General waste. Ordinary trash and recycling are removed by the cleaning crew, with liners replaced."
+    ],
+    "Most waste problems come from the middle category, when a full red bag sits in a room at closing time and nobody is sure whose job it is to move it."
+   ]
+  },
+  {
+   "heading": "The procedure room after the last patient",
+   "paragraphs": [
+    "Urgent care procedure rooms handle lacerations, drainage and splinting, so the evening clean should look more like an ambulatory terminal clean than an office wipe-down. Work high to low, from the exam light and its arm to the table, cart exteriors, kick bucket and step stool, and finish with the entire floor. Each room gets its own signed completion record.",
+    "A loose sharp found during cleaning is a stop point. The cleaner leaves it in place, tells clinical staff under your policy, and logs where it was found."
+   ]
+  },
+  {
+   "heading": "More detail",
+   "paragraphs": [
+    "The full protocol is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For skilled nursing and dental cleaning in town, see [our Littleton page](/locations/littleton-ma). Nearby sites can compare with [Westford](/services/ambulatory-outpatient/westford-ma) and [Acton](/services/ambulatory-outpatient/acton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What should happen if a cleaner finds a needle on the floor?",
+   "a": "Leave it, keep others away, call clinical staff to remove it with the proper tool, and record the location. Sharps are never picked up by hand."
+  },
+  {
+   "q": "Can the cleaning crew take red bags out to storage?",
+   "a": "Only if your policy assigns that task and the crew has been trained for it. Otherwise regulated waste stays with your staff and your hauler."
+  },
+  {
+   "q": "Who is the local health contact?",
+   "a": "The Littleton Health Department. For the free on-site assessment, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); town healthcare research (market context, not clients); Littleton Health Department page."
+}

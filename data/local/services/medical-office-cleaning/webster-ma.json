@@ -1,0 +1,54 @@
+{
+  "meta": "Medical office cleaning in Webster, MA near the Thompson Road hospital and office cluster: blood spills, sharps containers and a log that holds up.",
+  "answer": "The core of Webster's medical activity sits on Thompson Road, where a hospital campus with an emergency department, a multi-specialty office building and a dialysis center share one address cluster. Dory's Cleaning Services cleans physician offices in ZIP 01570 from our Marlborough base, 25.5 miles to the northeast, and this page focuses on what happens when a crew finds blood, glass or a full sharps box after hours.",
+  "sections": [
+    {
+      "heading": "The Thompson Road cluster",
+      "paragraphs": [
+        "The UMass Memorial Health Harrington Hospital Webster Campus, Reliant Medical Group Webster and the South County Dialysis Center are the anchors, with dental practices such as Webster Lake Dental nearby. Harrington's main inpatient hospital is in Southbridge; the Webster campus carries the emergency department and inpatient psychiatric units.",
+        "A practice near an emergency department and a dialysis unit can see patients with wounds, lines and fresh blood draws. That raises the odds that an evening crew will meet something more than routine dust."
+      ]
+    },
+    {
+      "heading": "A spill found after close",
+      "paragraphs": [
+        "OSHA is direct about timing. Under 29 CFR 1910.1030(d)(4)(ii)(A), contaminated surfaces are decontaminated after procedures, immediately after a spill, and at the end of the shift. During clinic hours, that is your staff. After close, your vendor's crew should know the sequence without being told:",
+        [
+          "put on gloves and the eye protection the product label calls for",
+          "absorb and remove the visible material first",
+          "apply an EPA-registered disinfectant and keep it wet for the full label time",
+          "dispose of the waste the way your practice directs, and log the spill with room and time"
+        ],
+        "Broken glass from a vial or tube is never picked up by hand. Paragraph (d)(4)(ii)(D) requires a brush and dustpan, tongs or forceps, and the fragments go into a puncture-resistant container you designate."
+      ]
+    },
+    {
+      "heading": "Sharps and red bags",
+      "paragraphs": [
+        "A cleaning crew should not seal, move or swap your sharps containers, and it should not transport regulated medical waste. That work belongs to your staff and your contracted waste hauler. What a crew can do is note a container close to its fill line, a lid that does not close, or a box missing its biohazard label, and put that in the morning report so it is fixed before patients arrive.",
+        "Ask every bidder to show you what that report looks like. A blank checklist with a signature tells you little; a line that says which room, what was found and who was told tells you a lot."
+      ]
+    },
+    {
+      "heading": "Where to go next",
+      "paragraphs": [
+        "The full method is on our [medical office cleaning page](/services/medical-office-cleaning). Dental and other healthcare services in town are on the [Webster](/locations/webster-ma) page, and practices to the north and east can see [Oxford](/services/medical-office-cleaning/oxford-ma) and [Dudley](/services/medical-office-cleaning/dudley-ma)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you take away our sharps containers when they are full?",
+      "a": "No. Sharps and red-bag waste are handled by your staff and your medical waste vendor under Massachusetts rules. The cleaning log flags containers that are near full or not closing properly."
+    },
+    {
+      "q": "Which local office handles health questions in Webster?",
+      "a": "The Webster Board of Health and Health Department. Clinic licensure is a state matter under 105 CMR 140, run by the Massachusetts Department of Public Health."
+    },
+    {
+      "q": "How does a Webster practice begin?",
+      "a": "With a free on-site assessment. Call (978) 307-8107. Bring your spill procedure and your waste hauler's instructions so the scope lines up with both."
+    }
+  ],
+  "sources": "USPS (ZIP); Webster Board of Health page; OSHA 29 CFR 1910.1030(d)(4); CDC Infection Prevention Checklist for Outpatient Settings; facility names are market context, not clients."
+}

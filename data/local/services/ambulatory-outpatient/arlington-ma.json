@@ -1,0 +1,59 @@
+{
+ "meta": "Arlington, MA outpatient procedure room cleaning: a written line between clinical tasks and housekeeping, terminal cleans and a record per room.",
+ "answer": "Arlington has no hospital, so outpatient procedures here happen in office suites such as the hospital-affiliated medical offices at 22 Mill Street. In rooms like those, the hard part of cleaning is rarely the mop. It is writing down, surface by surface, what the clinical team owns and what the cleaning contractor owns, and that is where an Arlington scope should start.",
+ "sections": [
+  {
+   "heading": "A town of office suites, not operating floors",
+   "paragraphs": [
+    "Arlington fits 46,308 residents into 5.1 square miles across ZIP codes 02474 and 02476, yet there is no operating hospital inside town limits. Symmes Hospital closed in 1999 and its site is housing today. The nearest hospitals are in Cambridge and in Winchester. Arlington itself sits about 20.5 miles east of our Marlborough base.",
+    "What Arlington does have is outpatient care: primary care, specialty visits and the occasional minor procedure room tucked into a medical office building. Facility names on this page describe the local market. None is presented as a customer."
+   ]
+  },
+  {
+   "heading": "Drawing the line between clinical work and environmental cleaning",
+   "paragraphs": [
+    "Most cleaning failures in a small procedure suite are ownership failures. A surface nobody was assigned to stays dirty, and the log looks fine. Sorting every item into one of three groups before the contract starts removes most of that risk:",
+    [
+     "Stays with your clinical team: instruments, trays and sterile packs, patient-applied devices, anything inside a sterilizer, and regulated medical waste, which leaves with your contracted medical waste hauler.",
+     "Belongs to the cleaning scope: the procedure table frame and base, light handles and arms, monitor housings and cable runs, IV poles down to the casters, scrub sink handles, door push plates, light switches and the entire floor.",
+     "Needs a named owner either way: the table pad between patients, kick buckets, step stools and the exterior of any cart that lives in the room."
+    ],
+    "The third group is where trouble collects. When the medical assistant assumes the evening cleaner wipes the kick bucket, and the cleaner assumes it is clinical equipment, nobody touches it for a month."
+   ]
+  },
+  {
+   "heading": "The evening clean, written so a surveyor can follow it",
+   "paragraphs": [
+    "After the last patient, a procedure room should be worked high to low and clean to dirty, finishing with the whole floor instead of the visible path around the table. Sterile supplies on open shelving are not the cleaner's to rearrange; if a shelf has to be cleared to reach the surface behind it, a staff member moves the items.",
+    "Every room should end the night with its own signed completion record. Surveyors in the ambulatory world ask two separate questions, one about cleaning after each procedure and one about the full terminal clean each day of use, and a single line reading 'suite cleaned' answers neither. The complete protocol sits on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient)."
+   ]
+  },
+  {
+   "heading": "Settle these before signing in Arlington",
+   "paragraphs": [
+    [
+     "Which items on the three-group list does the vendor's checklist name, and which does it leave out?",
+     "How does the cleaner reach a surface behind sterile stock without handling it?",
+     "What happens to the room record if a late patient pushes the evening clean back?",
+     "Who in your office signs off that a room was released for cleaning?"
+    ],
+    "For dental, rehab and other healthcare cleaning in town, see [our Arlington page](/locations/arlington-ma). Practices with a second office nearby can compare scope with [Belmont](/services/ambulatory-outpatient/belmont-ma) or [Winchester](/services/ambulatory-outpatient/winchester-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there an ambulatory surgery center in Arlington?",
+   "a": "The research behind this page found none. Arlington's outpatient care sits in medical offices and primary care, so this page is written for minor procedure and treatment rooms inside office buildings."
+  },
+  {
+   "q": "Who handles health questions locally, and who licenses clinics?",
+   "a": "The Arlington Health Department is the municipal contact. Clinic licensure belongs to the Massachusetts Department of Public Health under 105 CMR 140."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Book the free on-site assessment by calling (978) 307-8107, Monday to Saturday between 5:00 AM and 7:00 PM, and ask that the written scope name each surface and its owner."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); town healthcare research (market context, not clients); CMS Exhibit 351; Arlington Health Department page."
+}

@@ -1,0 +1,54 @@
+{
+ "meta": "Specialty clinic cleaning in Framingham, MA: the cleaning records a practice should be able to pull when a DPH surveyor or AAAHC reviewer asks.",
+ "answer": "When a Massachusetts DPH surveyor or an AAAHC reviewer walks a Framingham specialty clinic, cleaning is judged by what the practice can show. Dory's Cleaning Services, based in Marlborough 6.5 miles to the northwest, keeps its side of those records so the practice administrator can pull them when asked, and so the paper matches what actually happens in the rooms.",
+ "sections": [
+  {
+   "heading": "A hospital city with a band of offices",
+   "paragraphs": [
+    "Framingham is a city of 72,362 residents. Framingham Union Hospital, part of MetroWest Medical Center, anchors its care, and a dense band of outpatient practices sits in the medical offices along Route 9, alongside rehabilitation sites such as Spaulding Outpatient Center Framingham. None of the facilities named is a customer."
+   ]
+  },
+  {
+   "heading": "Records that answer a surveyor's questions",
+   "paragraphs": [
+    [
+     "A room and equipment-area checklist for each room, showing what is cleaned and how often.",
+     "A product list with each EPA registration number and the label contact time actually used.",
+     "Safety Data Sheets for every product on the premises, including the ones your staff use.",
+     "Signed service logs by date, tied to rooms rather than to the building as a whole.",
+     "The responsibility matrix that shows which surfaces are clinical and which are environmental."
+    ],
+    "Those records belong to the clinic and stay on site."
+   ]
+  },
+  {
+   "heading": "Where the paper usually falls short",
+   "paragraphs": [
+    "The CDC outpatient checklist asks whether products are used to the maker's dilution, storage, shelf-life and contact time. Common gaps follow from that list: a bottle on the shelf that is missing from the product list; a contact time on the list that does not match the current label; an expired or undated dilution; a log signed for the building with no room detail. Each one is small, and each one tells a reviewer the program runs on habit.",
+    "Two Massachusetts rules also get looked at in person. 105 CMR 140.211(B) requires diagnostic and therapeutic equipment to be disinfected after each use, and 105 CMR 140.206 requires labeled cleaning compounds in a locked utility closet."
+   ]
+  },
+  {
+   "heading": "Run your own mock walk",
+   "paragraphs": [
+    "Pick one procedure room at random and ask four questions: who cleaned it last night, with which product, how long the surface stayed wet, and where the Safety Data Sheet is. If anyone has to guess, the records need work before a reviewer arrives.",
+    "Our [specialty clinic cleaning page](/services/specialty-clinics) covers the protocol behind these records. Other services in the city are under [Framingham services](/locations/framingham-ma), and practices nearby are covered on the [Natick](/services/specialty-clinics/natick-ma) and [Ashland](/services/specialty-clinics/ashland-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there a required format for a clinic's cleaning log?",
+   "a": "The format is the clinic's choice. What matters is that the log, the product list and the practice in the room agree, and that each entry shows a room, a date and a signature."
+  },
+  {
+   "q": "Do our own staff's products belong on the list?",
+   "a": "Yes. A surveyor sees one clinic, not two teams, so every disinfectant on the premises should appear with its registration number, contact time and Safety Data Sheet."
+  },
+  {
+   "q": "Who handles local public health matters in Framingham?",
+   "a": "Framingham Public Health. For a walk through your rooms and records, the on-site assessment is free; call (978) 307-8107."
+  }
+ ],
+ "sources": "105 CMR 140.206 and 140.211(B); CDC Infection Prevention Checklist for Outpatient Settings, Section II; Census 2020 (population); City of Framingham Public Health page; facility names are market context, not clients."
+}
