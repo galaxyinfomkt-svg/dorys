@@ -1,0 +1,52 @@
+{
+ "meta": "Specialty clinic cleaning in Westborough, MA: a zone map for large multi-specialty buildings, color-coded cloths and one log per room type.",
+ "answer": "Westborough sits 6.2 miles southwest of our Marlborough base, and its outpatient care is anchored by a large multi-specialty medical building. For specialty clinic cleaning in Westborough, Dory's Cleaning Services starts with a zone map: every room type gets its own product set, cloth color and log line, so nothing travels from a procedure room into a consult room.",
+ "sections": [
+  {
+   "heading": "Large buildings, many specialties",
+   "paragraphs": [
+    "The town holds 21,567 residents across 20.6 square miles and three ZIP codes, 01580 through 01582. Its healthcare list includes Whittier Rehabilitation Hospital Westborough, Westborough Behavioral Healthcare Hospital, the Reliant Medical Group Westborough multi-specialty medical office building, dental offices and an outpatient physical therapy clinic. For a specialty practice, the relevant model is the big multi-specialty building: long corridors, many disciplines, and a cleaning plan that has to stay consistent across dozens of rooms."
+   ]
+  },
+  {
+   "heading": "Building the zone map",
+   "paragraphs": [
+    "A zone map is a floor plan colored by room type. It answers, before anyone picks up a cloth, which rules apply in each space.",
+    [
+     "Green zone, offices and consult rooms: high-touch pass, trash, floor.",
+     "Blue zone, exam rooms and eye lanes: exam chair, light handles, keyboards, sink and dispenser surfaces, with device housings wiped only where the maker's instructions allow.",
+     "Red zone, procedure and minor-surgery rooms: cleaned last in the run, dedicated cloths and mop heads, contaminated work surfaces decontaminated at end of shift.",
+     "Yellow zone, restrooms and soiled workrooms: their own equipment, never carried into patient rooms."
+    ],
+    "The colors are only a convention, and any clear scheme works. What matters is that microfiber and mop heads are color-matched to zones and laundered separately, so a red-zone cloth never reaches a consult desk."
+   ]
+  },
+  {
+   "heading": "Keeping the plan identical across shifts",
+   "paragraphs": [
+    "Consistency is the hard part in a large building. A written cleaning schedule tied to location, surface and procedure is what the OSHA bloodborne pathogens standard asks employers to keep, and it is also the document that lets a new attendant clean the third floor the same way as the first. Signed logs per zone close the loop: the room, the time, the product and anything the practice needs to fix, such as a torn chair cover or a dispenser that no longer works."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "The device responsibility matrix and Massachusetts survey findings are on the [specialty clinic cleaning page](/services/specialty-clinics). Other healthcare settings in town appear under [Westborough services](/locations/westborough-ma), and nearby practices are covered on the [Shrewsbury](/services/specialty-clinics/shrewsbury-ma) and [Northborough](/services/specialty-clinics/northborough-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We have one floor in a big building. Is a zone map still worth it?",
+   "a": "Yes. Even a single floor with consult rooms, two procedure rooms and a soiled workroom benefits from a one-page map the whole team can read."
+  },
+  {
+   "q": "Can our own staff use the same color scheme?",
+   "a": "That is the idea. When clinical staff and the cleaning crew follow one scheme, a cloth left in the wrong room is easy to spot."
+  },
+  {
+   "q": "What is the local contact, and how do we schedule an assessment?",
+   "a": "The Westborough Board of Health and Public Health Department handle local matters. The on-site assessment is free; call (978) 307-8107, Monday to Saturday."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); public healthcare listings for Westborough; 29 CFR 1910.1030(d)(4); Westborough Board of Health page."
+}

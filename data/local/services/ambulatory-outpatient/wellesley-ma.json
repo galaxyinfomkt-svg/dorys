@@ -1,0 +1,56 @@
+{
+ "meta": "Surgery center cleaning in Wellesley, MA: splitting the between-case turnover from the nightly terminal clean so neither one is quietly skipped.",
+ "answer": "Wellesley (ZIP 02482) is home to the Newton-Wellesley Outpatient Surgery Center and an ambulatory care center of the same name, so procedure-room cleaning here is judged by surgery center rules. The federal surveyor worksheet asks two separate questions, one about cleaning after each case and one about a terminal clean every day of use, and a center has to be able to answer yes to both.",
+ "sections": [
+  {
+   "heading": "Two questions, two different jobs",
+   "paragraphs": [
+    "CMS Exhibit 351, the infection control worksheet surveyors carry into an ambulatory surgery center, lists the turnover after each surgical or invasive procedure as item A and the daily terminal clean as item B. A 'no' on either one is cited as a deficient practice. Doing the first well does not cover the second, and many cleaning contracts blur them into one line.",
+    "The cleaner fix is to write them as two scopes with two owners. Between cases, the perioperative team usually turns the room: table, arm boards, positioning gear, lights, the contaminated patch of floor and the waste. The terminal clean after the last case is a separate, longer job that an evening crew can own completely."
+   ]
+  },
+  {
+   "heading": "What the evening terminal clean should cover",
+   "paragraphs": [
+    "Ask any bidder to put the order in writing. A sound version runs high to low and clean to dirty:",
+    [
+     "Ceiling-mounted lights and booms, wiped with a product the equipment maker approves for that finish.",
+     "Anesthesia cart and machine exteriors, monitors, cables and IV poles.",
+     "The table, its controls and the pads, then kick buckets and step stools.",
+     "Walls where soiled, door push plates, scrub sink handles and light switches.",
+     "The entire floor, moved out from under fixed equipment rather than mopped around it."
+    ],
+    "Pre-op and recovery bays get their own list: bay rails, call devices, the counters nurses chart on, and curtains on whatever change schedule your policy sets."
+   ]
+  },
+  {
+   "heading": "Keeping the two scopes from drifting",
+   "paragraphs": [
+    "A surveyor is checking more than a clean surface; the question underneath is whether anyone can show who did what, and when. If the day team turns rooms and the night crew does the terminal clean, each needs its own sign-off sheet, and the sheets should meet at a handoff: the time of the last case, rooms released, anything spilled or left for the night crew.",
+    "Exhibit 351 also asks for proof that cleaning staff were trained in infection control. That record belongs to whoever employs the cleaners, and a vendor should hand it over without being chased."
+   ]
+  },
+  {
+   "heading": "A note on the setting",
+   "paragraphs": [
+    "Wellesley's healthcare is mostly outpatient and hospital-affiliated. Newton-Wellesley Hospital itself stands in Newton; the Wellesley sites are its satellites, alongside Mass General Brigham offices on Worcester Street. We cite these names to describe the market around a suite, never as accounts. From Marlborough the drive is about 14 miles east.",
+    "Room sequence, spill procedure and survey paperwork are covered on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Other settings in town are on [our Wellesley page](/locations/wellesley-ma), and procedure suites in [Needham](/services/ambulatory-outpatient/needham-ma) and [Natick](/services/ambulatory-outpatient/natick-ma) are close."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the same company do both the turnover and the terminal clean?",
+   "a": "It can, but most centers keep turnover with their own perioperative staff because it happens mid-schedule. Whoever does each job, it needs a separate checklist and signature."
+  },
+  {
+   "q": "What if our last case runs late?",
+   "a": "The written plan should say how the evening crew learns that rooms are released and whether rooms can be cleaned one at a time as cases finish."
+  },
+  {
+   "q": "Who is the local contact, and how do we begin?",
+   "a": "The Wellesley Health Department handles local environmental health. To start, call (978) 307-8107 and ask for the free on-site assessment."
+  }
+ ],
+ "sources": "CMS Exhibit 351, ASC Infection Control Surveyor Worksheet; U.S. Census Bureau 2020; USPS (ZIP); public facility listings; Wellesley Health Department page."
+}

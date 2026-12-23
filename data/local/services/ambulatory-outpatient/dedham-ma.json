@@ -1,0 +1,51 @@
+{
+ "meta": "Outpatient procedure cleaning in Dedham, MA: what changes when a practice adds minor procedures, from blood spill steps to the terminal clean.",
+ "answer": "Dedham has no hospital and no confirmed ambulatory surgery center, and since Norwood Hospital closed in 2020 residents travel to Needham, Milton or further for hospital care. What the town does have is primary care and independent practices, and some of them run minor procedures. For those rooms, Dory's Cleaning Services starts with one question a surveyor will also ask: is there a written procedure for a gross blood spill?",
+ "sections": [
+  {
+   "heading": "When an office becomes a procedure site",
+   "paragraphs": [
+    "A family medicine office that adds skin biopsies, joint injections or wound care has changed its cleaning needs, even if the floor plan looks the same. Body fluid reaches surfaces it never did before: the procedure chair, the instrument tray stand, the floor beside the waste bin, the sink apron. A nightly dusting and trash run built for exam rooms will not cover that.",
+    "The practices in Dedham sit in a mix of Beth Israel Lahey Health primary care and independent offices. Facility names here only describe the setting; the cleaning standard below applies to any of them."
+   ]
+  },
+  {
+   "heading": "A spill procedure on paper, not in someone's head",
+   "paragraphs": [
+    "CMS Exhibit 351, Section IV item D, asks whether a procedure exists to decontaminate gross blood spills. The answer has to be a document. A workable one reads like this:",
+    [
+     "Close off the area and keep patients and visitors out of it.",
+     "Put on gloves, gown and eye protection before going near the spill.",
+     "Absorb the bulk with a solidifier or absorbent pads, never by wiping it around.",
+     "Bag the material as regulated waste under your practice's policy; it leaves with your regulated-waste hauler, not in general trash.",
+     "Clean the surface, then apply an EPA-registered disinfectant that carries a bloodborne pathogen claim and keep it wet for the full label time.",
+     "Leave sharps alone by hand; use the tongs or dustpan your clinical team provides.",
+     "Log the time, location and product used."
+    ],
+    "Clinical staff usually handle a spill during patient hours. The cleaning contractor's role is to know the same steps, carry the right products, and make sure anything found after hours gets the same treatment."
+   ]
+  },
+  {
+   "heading": "The nightly close of a procedure room",
+   "paragraphs": [
+    "After the final procedure, work the room from the ceiling fixtures down to the floor, clean areas first and the area around the chair last. Light handles, the stool, the tray stand, the counter and the sink handles each need disinfectant contact for the label time. Then the full floor, moving the chair to reach under it. One signature per room per night keeps the record honest.",
+    "Our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient) covers the full terminal-clean scope. Dedham lies 20.2 miles east of our Marlborough base; [our Dedham page](/locations/dedham-ma) lists the other healthcare settings in town. Neighboring practices in [Needham](/services/ambulatory-outpatient/needham-ma) and [Norwood](/services/ambulatory-outpatient/norwood-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our medical assistants already clean up spills. Why does the contractor need the procedure too?",
+   "a": "Because spills are not always found during clinic hours. Whoever finds one after close should follow the same written steps your staff use."
+  },
+  {
+   "q": "Who do we contact locally about environmental health?",
+   "a": "The Dedham Board of Health and Health Department. Clinic licensure and surveys sit with the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Call (978) 307-8107 for a free on-site assessment of your procedure room and a written scope afterward."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; town facility research; CMS Exhibit 351 Section IV item D; Dedham Board of Health page."
+}

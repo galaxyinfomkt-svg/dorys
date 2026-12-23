@@ -1,54 +1,52 @@
 {
- "meta": "Urgent care cleaning in Ayer, MA: isolation-room turns, a respiratory-season staffing plan and a winter entrance plan for walk-in clinics with no local ER.",
- "answer": "Since Ayer lost its hospital in 2024, a walk-in clinic is often the first stop for a sick resident, and the town has no emergency department to share the load. Dory's Cleaning Services, 15.3 miles south in Marlborough, cleans urgent care and walk-in sites serving Ayer with plans for the weeks when volume and respiratory illness climb together.",
+ "meta": "Urgent care cleaning in Ayer, MA: planning a walk-in or occupational health site after the hospital closed, from the specimen restroom to the cleaning log.",
+ "answer": "Ayer has no urgent care center in its current healthcare listings, and its hospital closed for good in August 2024. Dory's Cleaning Services, 15.3 miles south in Marlborough, writes this page for the operator who opens a walk-in or occupational health clinic in Ayer next, with the cleaning decisions that should be made before the doors open.",
  "sections": [
   {
-   "heading": "A walk-in door with no ER behind it",
+   "heading": "The gap after August 2024",
    "paragraphs": [
-    "Ayer has 8,479 residents on 8.9 square miles, ZIP 01432. The emergency facility UMass Memorial is building will open in Groton in 2027, not in Ayer, and the Groton Road medical office building is the clinical cluster that remains. Names are context only. For a site manager the practical effect is a waiting room that fills with patients whose illness nobody has named yet, which makes it the room with the most unknowns in the building.",
-    "That is why the shared seating, the check-in counter and the restroom handles get more passes in our plan than any single exam room."
+    "Nashoba Valley Medical Center closed permanently on 31 August 2024, and no emergency department replaced it in Ayer. UMass Memorial is building a satellite emergency facility in neighboring Groton, due in 2027. What remains in town is a nephrology clinic, a dental office, an assisted living residence, a skilled nursing and rehabilitation center, and the Groton Road medical office building. For 8,479 residents on 8.9 square miles, ZIP 01432, any walk-in clinic that opens will be carrying demand that used to have a hospital behind it."
    ]
   },
   {
-   "heading": "When an exam room needs more than a turn",
+   "heading": "Decisions to make before opening day",
    "paragraphs": [
-    "A routine turn and a terminal clean are different jobs and should be written as different jobs. Your clinical staff decide which room needs isolation handling; our crew follows a fixed order once the room is released:",
+    "A new site sets its habits in the first month. Four choices shape everything after:",
     [
-     "Bag and remove trash and linen from the room before any wiping starts.",
-     "Clean visible soil, then disinfect high surfaces down to the exam table, rails, stool, switches and door hardware.",
-     "Use the product your policy names for the suspected organism, and leave every surface wet for its full label time.",
-     "Mop last, working toward the door, and log the room, product and time."
-    ],
-    "Sharps and regulated waste stay with your staff and your hauler."
+     "Products: pick a routine disinfectant whose label contact time fits the pace at which you expect to turn rooms, and keep a separate sporicidal product for the rooms your policy flags.",
+     "Who cleans what during hours: clinical staff on patient-contact devices, a cleaning attendant on the waiting room, restrooms and check-in.",
+     "Storage: a locked closet for chemicals, labeled containers, a cart that is never left unattended in a patient corridor.",
+     "Records: a room-turn checklist and an end-of-day log from the first shift, not added after a survey."
+    ]
    ]
   },
   {
-   "heading": "Respiratory season, planned in July",
+   "heading": "Occupational health and the specimen restroom",
    "paragraphs": [
-    "Volume can climb fast in winter. Rather than renegotiate under pressure, the scope can carry a seasonal line that adds waiting-room and restroom passes during your busiest weeks and drops them in spring. The change is agreed once, in writing, before it is needed."
+    "Walk-in sites in smaller towns often take employer work too: pre-employment physicals, injury visits and specimen collection. That turns one restroom into a collection room with a pass-through, and it needs its own routine. The pass-through door and shelf, the faucet and flush handle, the grab bars and the floor around the toilet are cleaned and disinfected several times a day during busy hours and fully at close. Specimen cups, labels and chain-of-custody materials are your staff's and are never moved by the cleaning side. Restroom cloths and mop heads stay in the restroom.",
+    "Physical-exam rooms for employer visits fill in short bursts, so the same contact-time rule applies there: a surface wiped and dried early is not disinfected."
    ]
   },
   {
-   "heading": "Cold and wet at the threshold",
+   "heading": "Pages that go with this one",
    "paragraphs": [
-    "NOAA normals give the center of Ayer about 136 nights a year at or below freezing and roughly 31 days that never rise above it. Matting and entry floor care belong in the plan from late fall, with salt residue removed before it dulls vinyl or makes the floor slick.",
-    "The full room-turn method is on our [urgent care cleaning page](/services/urgent-care-cleaning). For other healthcare settings in town, see the [Ayer locations page](/locations/ayer-ma), and for the neighbor that will host the new emergency facility, see [Groton](/services/urgent-care-cleaning/groton-ma)."
+    "The full room-turn method and the Joint Commission findings most often cited in ambulatory care are on the [urgent care cleaning page](/services/urgent-care-cleaning). Other settings in town are on the [Ayer locations page](/locations/ayer-ma), and the neighbor that will host the new emergency facility has its own [Groton urgent care page](/services/urgent-care-cleaning/groton-ma); clinics to the west are on the [Shirley](/services/urgent-care-cleaning/shirley-ma) page."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Can the isolation-room order be printed for our staff?",
-   "a": "Yes. We leave it as a one-page sheet so your team and ours follow the same sequence on every shift."
+   "q": "We have not opened yet. Is an assessment useful this early?",
+   "a": "It is most useful now. The free on-site assessment can review the closet, the restroom layout and the product list while changes are still easy."
   },
   {
-   "q": "Who handles local health questions for an Ayer clinic?",
-   "a": "The Ayer Board of Health covers local matters; the Massachusetts Department of Public Health licenses and surveys clinics."
+   "q": "Who is the local health contact for a clinic in Ayer?",
+   "a": "The Ayer Board of Health. Clinic licensure and surveys come from the Massachusetts Department of Public Health."
   },
   {
-   "q": "How is the first visit arranged?",
-   "a": "Call (978) 307-8107. The on-site assessment is free, and you get a written scope that names each room and who cleans it."
+   "q": "Who runs Dory's Cleaning Services?",
+   "a": "Founder and CEO Jeneva Thomas, who brings 22 years of clinical experience. Reach the office at (978) 307-8107, Monday to Saturday, 5:00 AM to 7:00 PM."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS 1991-2020; Ayer Board of Health page; facility names are market context, not clients."
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); public reporting on the Nashoba Valley Medical Center closure and the planned Groton facility; Joint Commission ambulatory data; Ayer Board of Health page."
 }

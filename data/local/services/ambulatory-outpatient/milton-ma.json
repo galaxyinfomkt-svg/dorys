@@ -1,55 +1,55 @@
 {
-  "meta": "Ambulatory and outpatient cleaning in Milton, MA: how monitor cables, IV poles and recovery call devices get cleaned after the last case of the day.",
-  "answer": "In Milton (ZIP 02186) most surgical work is tied to Beth Israel Deaconess Hospital in Milton, a 100-bed community hospital with a 24-hour emergency department. This page is for the procedure suites and physician offices around it, where the part of a room most often missed after the last case is the equipment that hangs, rolls or trails on the floor.",
-  "sections": [
-    {
-      "heading": "Who this page is written for in Milton",
-      "paragraphs": [
-        "Milton is a town of 28,630 people on 13 square miles, about 25.1 miles east of our Marlborough base. The confirmed healthcare list for town is short: the hospital, which belongs to Beth Israel Lahey Health, two general dental practices and two outpatient physical therapy clinics. No freestanding surgery center is on record.",
-        "So the honest audience is narrower than a big-city page would suggest: a physician group adding a minor procedure room, an outpatient suite opening near the hospital campus, or a facilities director comparing environmental cleaning bids for a room where invasive work happens. Whatever the setting, the same blind spot shows up on inspection."
-      ]
-    },
-    {
-      "heading": "Cords, poles and call buttons",
-      "paragraphs": [
-        "Night crews are trained on flat surfaces. A table, a counter and a floor are easy to see and easy to sign off. The items that slip are the ones without a flat face: lead wires coiled on a monitor hook, pressure cables lying across the floor where they were dropped, an IV pole whose wheeled base has rolled through every corner of the room, and the call device clipped to a recovery bay rail.",
-        "Each of those is handled by gloved hands during a case and then ignored, because it does not look dirty. The scope should name them one by one, or they will not be done."
-      ]
-    },
-    {
-      "heading": "The equipment layer, item by item",
-      "paragraphs": [
-        [
-          "Monitor housings, mounting arms and screens, with a product the monitor maker approves for the screen coating.",
-          "Cables wiped from the device end toward the patient end, never soaked, with connector heads left to your clinical team.",
-          "IV poles from the top hook down the shaft to the base and each caster, since the base is effectively part of the floor.",
-          "Pre-op and recovery bay rails, call devices and the cords that feed them.",
-          "Anesthesia cart exteriors and drawer pulls, with nothing inside the drawers touched."
-        ],
-        "Two rules sit behind that list. Products must be compatible with each finish, so the crew follows the equipment manufacturers' cleaning instructions rather than one bottle for everything. And nothing gets unplugged, moved off its mount or reset by housekeeping; if a cable is in the way, the crew cleans around it and notes it on the room record."
-      ]
-    },
-    {
-      "heading": "Where the division of labor falls",
-      "paragraphs": [
-        "Between cases, your perioperative team turns the room. After the last case, the terminal clean runs high to low and clean to dirty and finishes with the entire floor, including under the table and the spots where the poles were parked. Each room gets its own signed completion record.",
-        "The full procedure-room sequence and the survey questions behind it are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town, see [our Milton page](/locations/milton-ma). Suites in [Quincy](/services/ambulatory-outpatient/quincy-ma) and [Dedham](/services/ambulatory-outpatient/dedham-ma) are on nearby routes."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Will your crew unplug monitors to reach the cables?",
-      "a": "No. Unplugging, moving or resetting medical devices stays with your clinical or biomedical staff. The crew cleans what is released to it and writes down anything it could not reach, so you can see the gap the next morning."
-    },
-    {
-      "q": "Does this page cover the operating rooms inside the hospital in Milton?",
-      "a": "The hospital is named only to describe the local market. This page speaks to outpatient suites and offices doing procedures, and to anyone writing a cleaning scope for one."
-    },
-    {
-      "q": "Who handles health matters locally, and how do we start?",
-      "a": "The Milton Health Department is the town contact, while clinic licensure sits with the Massachusetts Department of Public Health under 105 CMR 140. Call (978) 307-8107 to book a free on-site assessment."
-    }
-  ],
-  "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); hospital public information (market context, not a client); Milton Health Department page; 105 CMR 140."
+ "meta": "Ambulatory and outpatient cleaning in Milton, MA: how monitor cables, IV poles and recovery call devices get cleaned after the last case of the day.",
+ "answer": "In Milton (ZIP 02186) most surgical work is tied to Beth Israel Deaconess Hospital in Milton, a 100-bed community hospital with a 24-hour emergency department. This page is for the procedure suites and physician offices around it, where the part of a room most often missed after the last case is the equipment that hangs, rolls or trails on the floor.",
+ "sections": [
+  {
+   "heading": "Who this page is written for in Milton",
+   "paragraphs": [
+    "Milton is a town of 28,630 people on 13 square miles, about 25.1 miles east of our Marlborough base. The confirmed healthcare list for town is short: the hospital, which belongs to Beth Israel Lahey Health, two general dental practices and two outpatient physical therapy clinics. No freestanding surgery center is on record.",
+    "So the honest audience is narrower than a big-city page would suggest: a physician group adding a minor procedure room, an outpatient suite opening near the hospital campus, or a facilities director comparing environmental cleaning bids for a room where invasive work happens. Whatever the setting, the same blind spot shows up on inspection."
+   ]
+  },
+  {
+   "heading": "Cords, poles and call buttons",
+   "paragraphs": [
+    "Night crews are trained on flat surfaces. A table, a counter and a floor are easy to see and easy to sign off. The items that slip are the ones without a flat face: lead wires coiled on a monitor hook, pressure cables lying across the floor where they were dropped, an IV pole whose wheeled base has rolled through every corner of the room, and the call device clipped to a recovery bay rail.",
+    "Each of those is handled by gloved hands during a case and then ignored, because it does not look dirty. The scope should name them one by one, or they will not be done."
+   ]
+  },
+  {
+   "heading": "The equipment layer, item by item",
+   "paragraphs": [
+    [
+     "Monitor housings, mounting arms and screens, with a product the monitor maker approves for the screen coating.",
+     "Cables wiped from the device end toward the patient end, never soaked, with connector heads left to your clinical team.",
+     "IV poles from the top hook down the shaft to the base and each caster, since the base is effectively part of the floor.",
+     "Pre-op and recovery bay rails, call devices and the cords that feed them.",
+     "Anesthesia cart exteriors and drawer pulls, with nothing inside the drawers touched."
+    ],
+    "Two rules sit behind that list. Products must be compatible with each finish, so the crew follows the equipment manufacturers' cleaning instructions rather than one bottle for everything. And nothing gets unplugged, moved off its mount or reset by housekeeping; if a cable is in the way, the crew cleans around it and notes it on the room record."
+   ]
+  },
+  {
+   "heading": "Where the division of labor falls",
+   "paragraphs": [
+    "Between cases, your perioperative team turns the room. After the last case, the terminal clean runs high to low and clean to dirty and finishes with the entire floor, including under the table and the spots where the poles were parked. Each room gets its own signed completion record.",
+    "The full procedure-room sequence and the survey questions behind it are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town, see [our Milton page](/locations/milton-ma). Suites in [Quincy](/services/ambulatory-outpatient/quincy-ma) and [Dedham](/services/ambulatory-outpatient/dedham-ma) are on nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will your crew unplug monitors to reach the cables?",
+   "a": "No. Unplugging, moving or resetting medical devices stays with your clinical or biomedical staff. The crew cleans what is released to it and writes down anything it could not reach, so you can see the gap the next morning."
+  },
+  {
+   "q": "Does this page cover the operating rooms inside the hospital in Milton?",
+   "a": "The hospital is named only to describe the local market. This page speaks to outpatient suites and offices doing procedures, and to anyone writing a cleaning scope for one."
+  },
+  {
+   "q": "Who handles health matters locally, and how do we start?",
+   "a": "The Milton Health Department is the town contact, while clinic licensure sits with the Massachusetts Department of Public Health under 105 CMR 140. Call (978) 307-8107 to book a free on-site assessment."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); hospital public information; Milton Health Department page; 105 CMR 140."
 }

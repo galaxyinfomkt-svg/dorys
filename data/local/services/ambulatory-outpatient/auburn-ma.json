@@ -1,0 +1,59 @@
+{
+ "meta": "Endoscopy and outpatient procedure suite cleaning in Auburn, MA: dirty-to-clean flow around reprocessing, nightly terminal clean, room-level records.",
+ "answer": "Auburn has no hospital, yet it does have The Endoscopy Center, an ambulatory endoscopy and surgery center, beside a large Reliant multi-specialty building. For an endoscopy unit the hardest cleaning question is rarely the procedure room itself. It is the scope reprocessing space next door, where a cleaner walking the wrong direction can undo the separation your technicians work all day to keep.",
+ "sections": [
+  {
+   "heading": "Endoscopy changes the floor plan you clean",
+   "paragraphs": [
+    "A colonoscopy or upper GI suite has three linked zones: the procedure room, the recovery bays and a reprocessing room where flexible scopes are decontaminated and dried. Each zone gets soiled differently. Procedure rooms collect splash low on cabinets and around the table base. Recovery bays collect hand contact on rails and call devices. The reprocessing room is defined by its direction of travel, soiled side to clean side, and the CDC Infection Prevention Checklist for Outpatient Settings (Section II item C) expects that one-way flow to be visible.",
+    "Housekeeping often breaks it without anyone noticing: one cart, one mop head and one bucket move from the decontamination sink to the drying cabinet and back."
+   ]
+  },
+  {
+   "heading": "How the reprocessing room should be scoped",
+   "paragraphs": [
+    "Put these points in writing before the first night, whoever does the work:",
+    [
+     "The clean side is done first and the soiled side last, and the cleaner leaves without walking back through.",
+     "Cloths, mop heads and buckets used on the soiled side never cross to the clean side the same night.",
+     "Scopes, trays, brushes and leak testers are not handled by environmental staff. If an item blocks a surface, a technician moves it.",
+     "Sink exteriors, counters your staff release, floors and waste get cleaned; the inside of reprocessors and drying cabinets belongs to your team and the manufacturer's instructions."
+    ],
+    "Getting this right on paper matters because a surveyor who finds housekeeping touching devices has a far bigger finding to write than a dusty shelf."
+   ]
+  },
+  {
+   "heading": "The procedure room after the last case",
+   "paragraphs": [
+    "Between patients, your nurses and techs turn the room. After the final case of the day the room needs a terminal clean, which CMS Exhibit 351 asks about separately from the between-case turn. In an endoscopy room, pay attention to the video tower and monitor arms, the light handles, the stretcher frame and wheels, kick buckets, and the floor along the cabinet toe-kicks where splash dries unseen. Work high to low and finish with the whole floor, the area under the stretcher included.",
+    "Auburn sits 18.1 miles southwest of our Marlborough base, along the same corridor as [Millbury](/services/ambulatory-outpatient/millbury-ma) and [Worcester](/services/ambulatory-outpatient/worcester-ma). Our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient) lists the full terminal-clean scope and the survey questions behind it."
+   ]
+  },
+  {
+   "heading": "Questions to settle with any vendor in town",
+   "paragraphs": [
+    [
+     "Who on your staff releases the reprocessing room each evening, and who signs that it was cleaned in the right order?",
+     "Which disinfectant goes on the video tower and monitor housings, and does the equipment maker allow it?",
+     "How is a late final case handled so the terminal clean still happens that night?"
+    ],
+    "Other healthcare settings around town, from dental practices to physical therapy clinics, are covered on [our Auburn page](/locations/auburn-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does the endoscopy reprocessing room need its own cleaning equipment?",
+   "a": "It should. Separate cloths, mop heads and buckets for the soiled side keep contamination from traveling to where clean scopes dry and wait."
+  },
+  {
+   "q": "Who is our local public health contact in Auburn?",
+   "a": "The Auburn Board of Health, part of the town's Public Health Division. Clinic licensure and surveys sit with the Massachusetts Department of Public Health under 105 CMR 140 and with your accreditor."
+  },
+  {
+   "q": "How do we get a written scope for our suite?",
+   "a": "Book the free on-site assessment by calling (978) 307-8107. Our founder, Jeneva Thomas, brings 22 years of clinical experience to how a procedure suite should be cleaned."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; town facility research; CDC Infection Prevention Checklist for Outpatient Settings; CMS Exhibit 351; Auburn Board of Health page."
+}

@@ -1,0 +1,50 @@
+{
+ "meta": "Outpatient and diagnostic facility cleaning in Fitchburg, MA: why surveyors ask for cleaning-staff training records, and what those records should show.",
+ "answer": "Fitchburg's hospital-owned campus, the former Burbank site run by UMass Memorial, now operates as an outpatient and diagnostic campus with no emergency department and no inpatient beds. In a setting like that, the question that catches outpatient centers off guard is not about a dirty room. It is the surveyor asking for written proof that the people who clean were trained in infection control.",
+ "sections": [
+  {
+   "heading": "The outpatient picture along Nichols Road",
+   "paragraphs": [
+    "The UMass Memorial outpatient campus, the Simonds-Sinon Regional Cancer Center and the Community Health Connections health center give this city of 41,946 people a heavier outpatient load than its size suggests. None of it is a hospital emergency department, and that matters for cleaning: the busy hours are scheduled clinic hours, and procedure, imaging and treatment rooms close at predictable times, which makes a nightly terminal clean plannable.",
+    "Fitchburg is 22.2 miles northwest of our Marlborough base."
+   ]
+  },
+  {
+   "heading": "Why training paper is a survey item",
+   "paragraphs": [
+    "CMS Exhibit 351, questions 19, 19b, 19d and 19e, lists cleaning staff as a category the center must train in infection control and asks for documentation that it happened. The link to 42 CFR 416.51(b) is what makes it serious, because the infection control program is a Condition for Coverage. A center with a clean building and no training file can still be cited.",
+    "Training records that hold up usually show:",
+    [
+     "The employee's name and the date of each session.",
+     "Topics covered: PPE, product handling and label contact times, blood spill response, and the site's own protocols.",
+     "A competency sign-off, meaning someone watched the person do the work correctly, not only attend a talk.",
+     "An annual refresh date.",
+     "Where the record is kept, ideally on site so it can be produced during a survey without calling anyone."
+    ]
+   ]
+  },
+  {
+   "heading": "Applying it to a contracted crew",
+   "paragraphs": [
+    "When cleaning is contracted, the training obligation does not disappear; it gets shared. Write into the contract who delivers the general infection control content, who covers anything specific to your building, and who keeps the file. Many infection preventionists prefer to teach the site-specific part themselves, such as which rooms are released when and how the soiled utility room is handled.",
+    "Ask any contractor bidding on your building to show a sample training record before signing. Personnel turnover is the other trap: a replacement cleaner who starts on a Tuesday needs a record before working in patient care space, not at the next annual review.",
+    "The full ambulatory scope, from terminal cleaning to recovery bays, is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). See [our Fitchburg page](/locations/fitchburg-ma) for other care settings here, or nearby work in [Leominster](/services/ambulatory-outpatient/leominster-ma) and [Lunenburg](/services/ambulatory-outpatient/lunenburg-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does the Fitchburg campus have an emergency room?",
+   "a": "No. The Fitchburg campus is outpatient only. UMass Memorial's emergency departments operate at its other HealthAlliance campuses."
+  },
+  {
+   "q": "Who is the municipal health contact?",
+   "a": "The Fitchburg Health Department. Clinic licensure under 105 CMR 140 belongs to the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "Who leads the walkthrough of our facility?",
+   "a": "The free on-site assessment is booked at (978) 307-8107. The company is led by founder Jeneva Thomas, who has 22 years of clinical experience."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; city facility research; CMS Exhibit 351 questions 19-19e; 42 CFR 416.51(b); Fitchburg Health Department page."
+}

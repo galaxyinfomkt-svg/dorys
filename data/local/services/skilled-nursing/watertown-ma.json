@@ -1,0 +1,65 @@
+{
+ "meta": "Skilled nursing cleaning near Watertown, MA: splitting tag F880 into the housekeeping share and the nursing share so each can be proven.",
+ "answer": "Infection control is the most-cited tag in American nursing homes, and only part of it belongs to housekeeping. For long-term care operators near Watertown, Dory's Cleaning Services, 19.2 miles west in Marlborough, breaks tag F880 into what environmental services owns and what stays clinical, so a facility can answer for each half separately.",
+ "sections": [
+  {
+   "heading": "Watertown's healthcare today",
+   "paragraphs": [
+    "Watertown packs 35,329 residents into 4 square miles and has no hospital of its own; the nearest one is across the line in Cambridge. Its newer infrastructure is outpatient: the Beth Israel Lahey Health Care Center in Watertown opened in August 2024 and added urgent care in May 2025, and Atrius Health Watertown is a large multi-specialty building. No skilled nursing facility is listed in town, so this page speaks to operators in Belmont, Newton, Waltham and the other close neighbors."
+   ]
+  },
+  {
+   "heading": "The size of F880",
+   "paragraphs": [
+    "In the June 2026 CMS data, F880 was cited at 7,377 of 13,841 facilities nationally, 53.3%, and at 152 of 296 in Massachusetts, 51.4%, on their most recent standard health survey. Surveyors write what they see: missed hand hygiene, precautions not in place, shared equipment not disinfected between residents, linen handled badly. A single citation can bundle a nursing lapse with a cleaning lapse."
+   ]
+  },
+  {
+   "heading": "Who owns which part",
+   "paragraphs": [
+    "Housekeeping's share, when it is written into the contract:",
+    [
+     "disinfection of environmental surfaces in rooms, bathrooms and common areas",
+     "non-critical shared items assigned by name, such as shower chairs or lifts in common storage",
+     "the cleaning order inside an isolation room and the PPE worn for it",
+     "bagging and moving soiled linen correctly",
+     "cart discipline: clean and dirty kept apart, nothing stored on the floor"
+    ],
+    "Nursing's share, which no contractor can absorb:",
+    [
+     "hand hygiene between residents",
+     "starting and stopping isolation precautions",
+     "glucometers, blood-pressure cuffs, thermometers and other direct-care devices"
+    ]
+   ]
+  },
+  {
+   "heading": "Proving the housekeeping half",
+   "paragraphs": [
+    "A surveyor's question is usually some form of: how do you know? The housekeeping answer is a room-level log with date, time, initials and the product used, a current product list with EPA registration numbers and contact times, and records of staff training on product handling. With those on file, the infection preventionist can show what environmental services did and focus any corrective plan where it belongs.",
+    "The split should be signed by both the Director of Nursing and the cleaning contractor. An item nobody signed for is the one that gets cited."
+   ]
+  },
+  {
+   "heading": "Where to read more",
+   "paragraphs": [
+    "Product chemistry, outbreak surges and the wider tag list are on the [skilled nursing cleaning overview](/services/skilled-nursing). Other services in the town appear on the [Watertown page](/locations/watertown-ma), and nearby operators can read [Belmont](/services/skilled-nursing/belmont-ma) or [Newton](/services/skilled-nursing/newton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We were cited at F880. Will a new cleaning contract fix it?",
+   "a": "Only the environmental portion. Read the surveyor's statement line by line and separate observations about surfaces and linen from those about hand hygiene and devices."
+  },
+  {
+   "q": "Who is the local health contact in Watertown?",
+   "a": "The Watertown Health Department. Nursing homes are surveyed by the Massachusetts Department of Public Health under 105 CMR 150 and against CMS requirements."
+  },
+  {
+   "q": "Can the split be drafted during the walkthrough?",
+   "a": "Yes. Book the free on-site assessment at (978) 307-8107 and bring your most recent survey statement."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; CMS Health Deficiencies file, June 2026 refresh (F880, 42 CFR 483.80); Watertown Health Department."
+}

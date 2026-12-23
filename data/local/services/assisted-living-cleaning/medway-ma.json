@@ -1,0 +1,55 @@
+{
+ "meta": "Assisted living and memory care cleaning in Medway, MA: who audits hand hygiene and gloves, and what a cleaning vendor's own records should show.",
+ "answer": "Medway's residence for older adults is Whitney Place at Medway, which offers assisted living and memory care. Hand hygiene and glove use come up in every infection control conversation there, and a clear split helps: the residence audits its own care staff, while a cleaning vendor should audit, and document, its own housekeepers.",
+ "sections": [
+  {
+   "heading": "The Medway setting",
+   "paragraphs": [
+    "Medway, ZIP 02053, is a town of 13,115 on 11.5 square miles, about 14.5 miles southeast of our Marlborough base. Alongside Whitney Place, the town has a Main Street medical office building with Milford Regional family medicine, pediatrics, women's health and sports medicine, plus an urgent care and an imaging site. We name these places for context only."
+   ]
+  },
+  {
+   "heading": "A gap the data shows",
+   "paragraphs": [
+    "When CDC-protocol teams assessed 438 long-term care facilities in 2020, 16.8% did no observational auditing of hand hygiene and PPE at all. A written policy existed; nobody watched whether staff followed it. Assisted living did worse than nursing homes on several controls in that study.",
+    "It is tempting to ask the cleaning contractor to fill that gap. It should not. Observing care staff is part of the residence's infection control plan, and a vendor signing off on nurses and aides would not hold up to a state reviewer's questions."
+   ]
+  },
+  {
+   "heading": "What a vendor's own audit should cover",
+   "paragraphs": [
+    "Ask the cleaning company for supervisor observation records on its housekeepers, kept on site and dated. Each round can check a short list:",
+    [
+     "Hands cleaned on entering and leaving each apartment, and after removing gloves.",
+     "Gloves changed between apartments, never worn from one door to the next.",
+     "Gloves off before touching elevator buttons, door handles or the cart's clean shelf.",
+     "Cloths changed between apartments and between restroom and kitchenette within one apartment.",
+     "Correct PPE chosen for the isolation sign on a door during an outbreak."
+    ],
+    "Misses get written down with the correction. A record that never shows a miss is a record nobody is really keeping."
+   ]
+  },
+  {
+   "heading": "Memory care adds one more rule",
+   "paragraphs": [
+    "On a memory care wing, consistency is protective in its own right. The same housekeepers, on the same days, at times the care team chooses, keep residents calmer and make lapses easier to spot. If a housekeeper sees something a care staff member should know, such as a resident's untouched meal tray or an unfamiliar bruise, the housekeeper reports it to the nurse on duty and goes no further.",
+    "Our complete method is on the [assisted living cleaning page](/services/assisted-living-cleaning). Settings we cover in Medway are on [our Medway page](/locations/medway-ma); residences in [Holliston](/services/assisted-living-cleaning/holliston-ma) and [Franklin](/services/assisted-living-cleaning/franklin-ma) are a few miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the vendor's observation records go into our infection control binder?",
+   "a": "Yes. They document the housekeeping staff only, which makes them a fair addition to the residence's own program records."
+  },
+  {
+   "q": "Should housekeepers wear gloves for every task?",
+   "a": "Gloves suit cleaning chemicals and soiled surfaces. The key is changing them between apartments and cleaning hands each time they come off."
+  },
+  {
+   "q": "Who is the local contact, and how do we begin?",
+   "a": "The Medway Board of Health handles local matters. Call (978) 307-8107 to schedule a free on-site assessment."
+  }
+ ],
+ "sources": "CDC ICAR assessment of 438 long-term care facilities, 2020 (PMC9489257); 651 CMR 12; U.S. Census Bureau 2020; USPS (ZIP); public facility listings; Medway Board of Health page."
+}

@@ -1,0 +1,47 @@
+{
+ "meta": "Outpatient and sterile processing area cleaning in Peabody, MA: where housekeeping stops, so devices and instruments stay with trained technicians.",
+ "answer": "Peabody is a two-system city. Beth Israel Lahey Health runs Lahey Medical Center, Peabody, the city's only hospital and emergency room, and its offices cluster on Essex Center Drive, while Mass General Brigham sits along Centennial Drive and Corporate Way. In the outpatient centers spread across those corridors, the cleaning question that carries the most risk is a boundary: what housekeeping must never touch.",
+ "sections": [
+  {
+   "heading": "Peabody in numbers that matter here",
+   "paragraphs": [
+    "The city has 54,481 residents across 16.2 square miles, 32.4 miles northeast of our Marlborough base. Beyond the hospital, the Sophia Gordon Cancer Center, North Shore Physicians Group's multispecialty offices, Salem Hospital primary and specialty care offices and a Spaulding outpatient rehabilitation site form a large suburban medical office cluster."
+   ]
+  },
+  {
+   "heading": "The line around sterile processing",
+   "paragraphs": [
+    "Any outpatient center that reprocesses instruments has a room where devices are decontaminated, inspected, packaged and sterilized. Everything inside that workflow belongs to trained sterile processing personnel following each manufacturer's instructions for use. An environmental cleaner who rinses a tray, moves a sterile pack or wipes the inside of a sterilizer has stepped into a process they are not trained or authorized for, and a surveyor who sees it will write a much more serious finding than any dusty shelf.",
+    "A clear scope spells out both sides of the line:",
+    [
+     "Cleaners handle: floors, walls, sink exteriors, counters your technicians have cleared and released, carts, and general waste.",
+     "Cleaners may handle, only with written permission: exterior panels of sterilizers and washers, where the manufacturer permits it.",
+     "Cleaners never handle: instruments, trays, sterile packs, chemical indicators, sterilizer chambers, or high-level disinfection equipment."
+    ],
+    "If an item blocks a surface, the cleaner asks a technician to move it. That single habit prevents most boundary errors."
+   ]
+  },
+  {
+   "heading": "Order of work in the department",
+   "paragraphs": [
+    "Sterile processing is laid out to move one way, from contaminated to clean. The cleaning should respect that. Start on the clean and sterile storage side, finish in decontamination, use separate cloths and mop heads for the soiled area, and leave without walking back through. The CDC outpatient infection prevention checklist expects this one-directional flow to be visible in practice.",
+    "The full ambulatory scope, including procedure rooms and recovery bays, is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For the city's other healthcare settings, see [our Peabody page](/locations/peabody-ma). Outpatient work in [Danvers](/services/ambulatory-outpatient/danvers-ma) and [Lynn](/services/ambulatory-outpatient/lynn-ma) sits on either side of the city."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the cleaning crew wipe down our sterilizers?",
+   "a": "Only the exterior, only where the manufacturer allows it, and only if your sterile processing lead has authorized it in writing."
+  },
+  {
+   "q": "Who is the municipal health contact?",
+   "a": "The Peabody Health Department. Clinic licensure under 105 CMR 140 rests with the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "How do we arrange a walkthrough?",
+   "a": "Call (978) 307-8107 to book the free on-site assessment. Have your sterile processing lead join so the boundary is agreed on the spot."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); Beth Israel Lahey Health and Mass General Brigham public listings; CDC Infection Prevention Checklist for Outpatient Settings; Peabody Health Department page."
+}

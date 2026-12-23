@@ -1,0 +1,54 @@
+{
+ "meta": "Specialty clinic cleaning in Beverly, MA: an equipment map for dermatology, eye, ENT, orthopedic and allergy rooms, and the utility closet rules.",
+ "answer": "In a specialty practice, the hardest cleaning question is not which product to use but which surfaces the cleaning staff may touch at all. For dermatology, ophthalmology, ENT, orthopedic and allergy suites in Beverly, Dory's Cleaning Services, 39 miles west in Marlborough, recommends a written equipment map for every room, agreed with the practice administrator before the first night.",
+ "sections": [
+  {
+   "heading": "Beverly's specialty setting",
+   "paragraphs": [
+    "Beverly is a North Shore city of 42,670 residents on 15.1 square miles, in ZIP 01915. Beverly Hospital, an acute care community hospital and Level III trauma center, anchors local care, and Beth Israel Lahey Health's Beverly Medical Associates runs a multi-site physician group. The medical offices cluster along Herrick Street and at the Cummings Center."
+   ]
+  },
+  {
+   "heading": "One map per room",
+   "paragraphs": [
+    "Every procedure or exam room gets a short sheet listing its equipment and, for each piece, who cleans what. Typical lines by discipline:",
+    [
+     "Dermatology: procedure chair and light handles are environmental; lasers, dermatoscopes and cryotherapy devices stay with clinical staff under the manufacturer's instructions.",
+     "Ophthalmology: housekeeping may clean the exterior of a slit lamp table and the stool; chin rests, forehead rests and tonometer tips are reprocessed by staff between patients.",
+     "ENT: exam chair, cabinet tops and sink are environmental; scopes and specula are semi-critical items that need at least high-level disinfection and are never touched by cleaning staff.",
+     "Orthopedics: casting room floors, counters and positioning aids can be assigned; splint saws and imaging plates stay clinical.",
+     "Allergy: injection room counters, chairs and refrigerator exteriors are environmental; vials and trays are not."
+    ],
+    "Anything not on the sheet is left alone and noted on the log. That is how a gray zone becomes a decision instead of a habit."
+   ]
+  },
+  {
+   "heading": "The utility closet is in the regulation",
+   "paragraphs": [
+    "Massachusetts clinic licensure, 105 CMR 140, reaches into the housekeeping closet itself. Section 140.206 expects cleaning compounds to be clearly labeled and kept in a locked utility closet, with a service sink with hot and cold water for emptying and cleaning housekeeping equipment. Section 140.204 separates clean supply storage from the soiled workroom.",
+    "In practice, that means mop water is never poured into a hand sink or a clinical sink, chemicals stay locked rather than on an open shelf in a hallway, and the cleaning cart never parks in the clean supply room."
+   ]
+  },
+  {
+   "heading": "Further reading",
+   "paragraphs": [
+    "Products, contact times and the full room order are explained on the [specialty clinic cleaning page](/services/specialty-clinics). Other healthcare cleaning in the city appears on [our Beverly page](/locations/beverly-ma), and suites nearby are covered on the [Danvers](/services/specialty-clinics/danvers-ma) and [Salem](/services/specialty-clinics/salem-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our suite has no service sink. Is that a problem?",
+   "a": "105 CMR 140.206 calls for one in the utility closet. Raise it with your building owner, and in the meantime agree where mop water goes so it never reaches a hand-washing or clinical sink."
+  },
+  {
+   "q": "Who updates the equipment map when we buy a new device?",
+   "a": "The practice administrator, with the manufacturer's cleaning instructions in hand. The cleaning staff should not start on a new device until its line is on the sheet."
+  },
+  {
+   "q": "Who handles local health questions in Beverly?",
+   "a": "The Beverly Health Department. Clinic licensing is handled by the Massachusetts Department of Public Health. A free on-site assessment can be booked at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); 105 CMR 140.204 and 140.206; CDC Infection Prevention Checklist for Outpatient Settings."
+}

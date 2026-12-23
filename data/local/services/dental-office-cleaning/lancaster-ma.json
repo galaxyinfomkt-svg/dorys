@@ -52,7 +52,7 @@
    "a": "The Lancaster Board of Health. Standards for dental practice come from the state Board of Registration in Dentistry."
   }
  ],
- "sources": "Census 2020; MACRIS via MassGIS (historic inventory); CDC dental infection control guidance; Lancaster Board of Health; facilities named are market context, not clients.",
+ "sources": "Census 2020; MACRIS via MassGIS (historic inventory); CDC dental infection control guidance; Lancaster Board of Health.",
  "derived": {
   "1800": "year boundary of the MACRIS field datedBefore1800 (105 buildings)"
  }

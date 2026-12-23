@@ -15,10 +15,10 @@
     "Suppose the procedure room turns between cases faster than the label contact time of the product on the shelf. Wiping harder does not help, and neither does a second wipe. The surface either stays wet for the stated time or the label claim does not apply. Under 42 CFR 416.51(a), a contact time cut short is a documented failure, not a judgment call.",
     "The honest levers are product selection and sequencing:",
     [
-      "Choose an EPA-registered product whose label time fits the realistic gap between cases, for the organisms your infection preventionist names.",
-      "Keep a separate sporicidal product for rooms that need one, used when the case calls for it, not as the everyday default.",
-      "Wet the large surfaces early in the routine so they reach their time while the smaller items are being done, instead of wiping the table last.",
-      "Check each product against the table, light and monitor makers' instructions, so the choice does not damage the finishes it is meant to protect."
+     "Choose an EPA-registered product whose label time fits the realistic gap between cases, for the organisms your infection preventionist names.",
+     "Keep a separate sporicidal product for rooms that need one, used when the case calls for it, not as the everyday default.",
+     "Wet the large surfaces early in the routine so they reach their time while the smaller items are being done, instead of wiping the table last.",
+     "Check each product against the table, light and monitor makers' instructions, so the choice does not damage the finishes it is meant to protect."
     ],
     "If the numbers still do not work for your schedule, that should be said before the contract is signed, not discovered during a case."
    ]
@@ -51,5 +51,5 @@
    "a": "The Medfield Board of Health. Clinic licensure sits with the Massachusetts Department of Public Health. Book the free on-site assessment at (978) 307-8107."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population, land area); town facility research (market context, not clients); 42 CFR 416.51(a); CMS Exhibit 351; Medfield Board of Health page."
+ "sources": "U.S. Census Bureau 2020 (population, land area); town facility research; 42 CFR 416.51(a); CMS Exhibit 351; Medfield Board of Health page."
 }

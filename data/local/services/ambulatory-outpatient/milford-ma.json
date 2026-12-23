@@ -1,0 +1,48 @@
+{
+ "meta": "Outpatient and cancer-center-area cleaning in Milford, MA: sorting general trash from regulated waste so the cleaning crew never mixes the streams.",
+ "answer": "Milford's healthcare is anchored by UMass Memorial Health's Milford Regional Medical Center, renamed after the October 2024 acquisition, and the Dana-Farber Brigham Cancer Center at Milford Regional. Outpatient treatment rooms in a cancer care and procedure setting produce several waste streams at once. Before anyone talks about disinfectants, a cleaning scope here has to settle which bag goes where and who carries it out.",
+ "sections": [
+  {
+   "heading": "The local setting in brief",
+   "paragraphs": [
+    "Milford is a town of 30,379 people, 13 miles south of our Marlborough base. Besides the hospital and its affiliated cancer center, the town has dental groups and physical therapy clinics. This page does not describe how the hospital or the cancer center operate; the guidance here is for the outpatient practices and procedure rooms that hire their cleaning independently."
+   ]
+  },
+  {
+   "heading": "Four streams, four owners",
+   "paragraphs": [
+    "Most waste mistakes in outpatient care come from a cleaner treating every bin the same. A practical scope separates them:",
+    [
+     "General waste: paper, packaging, breakroom trash. This is the cleaning crew's job, removed nightly.",
+     "Regulated medical waste: items saturated with blood or body fluids, in red bags. It stays sealed in the designated holding area and leaves with your regulated-waste hauler. The crew does not open, combine or relocate these bags beyond what your policy allows.",
+     "Sharps: containers are closed and swapped by clinical staff. Loose sharps found on a floor or counter are never picked up by hand; the finder uses tongs or a dustpan and reports it.",
+     "Hazardous drug waste, where treatment involves it, follows your pharmacy and safety program, never general cleaning routines."
+    ],
+    "Writing the four streams into the contract, with the owner of each, prevents the most common failure: a red bag ending up in a regular dumpster because it was sitting next to the trash."
+   ]
+  },
+  {
+   "heading": "Cleaning around the bins",
+   "paragraphs": [
+    "Waste areas still need cleaning. Holding room floors, bin lids and the wall behind the soiled utility sink collect splash and residue. Clean them with a disinfectant at its full label contact time, but leave sealed containers where your staff placed them. If a regulated waste container is overfull or leaking, the right step is to stop and notify the clinical lead, not to repack it.",
+    "In procedure rooms, the kick bucket is a special case. It is emptied by the clinical team after each case; the cleaning crew disinfects the bucket and its frame during the terminal clean.",
+    "The full outpatient scope is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For every healthcare setting covered in town, see [our Milford page](/locations/milford-ma). Nearby practices in [Hopedale](/services/ambulatory-outpatient/hopedale-ma) and [Hopkinton](/services/ambulatory-outpatient/hopkinton-ma) are a short drive."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will the cleaning crew take our red bags out?",
+   "a": "Not unless your policy assigns that step. Regulated medical waste normally stays in the holding area for your regulated-waste hauler."
+  },
+  {
+   "q": "Who is the local public health contact?",
+   "a": "The Milford Health Department. Clinic licensure under 105 CMR 140 belongs to the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "How do we set up a walkthrough?",
+   "a": "Call (978) 307-8107 for a free on-site assessment. Bring your waste policy so the scope matches it line by line."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); UMass Memorial Health and Dana-Farber public information; town facility research; Milford Health Department page."
+}

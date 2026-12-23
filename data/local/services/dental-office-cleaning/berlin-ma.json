@@ -1,0 +1,59 @@
+{
+ "meta": "Dental office cleaning for Berlin, MA: there is no dental practice in town yet, so here is what a new or nearby office should put in its cleaning scope.",
+ "answer": "Berlin is a town of 3,158 with no dental practice or other significant healthcare building of its own, so residents see dentists in Hudson, Clinton or Northborough. This page is written for two readers: a dentist thinking about opening near Berlin, and a nearby practice that wants its first cleaning scope written correctly from day one.",
+ "sections": [
+  {
+   "heading": "Where Berlin's healthcare actually is",
+   "paragraphs": [
+    "Berlin sits 5 miles northwest of our Marlborough base. The closest commercial healthcare is at Highland Commons, which straddles the Berlin and Hudson line; the Emerson urgent care there is branded Hudson. Anyone searching for a dentist \"in Berlin\" will land in a neighboring town, and that is where the guidance below applies today."
+   ]
+  },
+  {
+   "heading": "Writing a scope for a new practice",
+   "paragraphs": [
+    "A new office has an advantage: nothing is a habit yet. The cleaning scope can be written to match the infection prevention plan instead of being patched into it later. It should state, room by room:",
+    [
+     "which surfaces are clinical contact surfaces, cleaned between patients by the dental team, and which are housekeeping surfaces, cleaned in the evening",
+     "how the sterilization area is entered, in what order its sides are cleaned and what is never touched",
+     "which disinfectant is used, at what dilution and for what wet time",
+     "where general trash ends and regulated waste, sharps and amalgam begin",
+     "what the end-of-visit log records and who signs it"
+    ],
+    "Writing that split down also answers OSHA's requirement for a written cleaning schedule and decontamination method under 29 CFR 1910.1030(d)(4)(i), which Massachusetts adopts for dental practices at 234 CMR 5.05(2)."
+   ]
+  },
+  {
+   "heading": "Finishes that change the product list",
+   "paragraphs": [
+    "Before choosing disinfectants, check the manufacturer's care instructions for the chairs, delivery units and cabinetry. Some upholstery and plastics tolerate one chemistry and crack or cloud with another. Matching products to finishes at the start avoids replacing equipment early, and it means the product list on file is the one the crew actually uses."
+   ]
+  },
+  {
+   "heading": "Scheduling a small office",
+   "paragraphs": [
+    "Dental offices are almost always cleaned after the last patient, so the evening clean reflects the full day's aerosol. A small practice with Saturday hours usually needs either a weekend visit or an early Monday clean, and it is easier to decide that before opening than after the first busy month."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "The full protocol is on our [dental office cleaning page](/services/dental-office-cleaning), and what we know about care settings near Berlin is on [our Berlin page](/locations/berlin-ma). Practices close by are discussed under [Hudson](/services/dental-office-cleaning/hudson-ma) and [Clinton](/services/dental-office-cleaning/clinton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is there a dental office in Berlin, MA?",
+   "a": "Not one we have been able to verify. Residents generally travel to practices in Hudson, Clinton or Northborough."
+  },
+  {
+   "q": "When should a new practice settle its cleaning scope?",
+   "a": "Before the first patient, alongside the infection prevention plan. Retrofitting a scope after habits form is harder than writing it once."
+  },
+  {
+   "q": "Who regulates dental practices in Massachusetts?",
+   "a": "The Board of Registration in Dentistry, under 234 CMR. Local public-health matters in town go to the Berlin Board of Health."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; OSHA 29 CFR 1910.1030; 234 CMR 5.05; CDC dental infection prevention summary (2016); Berlin Board of Health."
+}

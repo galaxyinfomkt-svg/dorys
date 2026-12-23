@@ -1,0 +1,48 @@
+{
+ "meta": "Outpatient campus cleaning in Medford, MA: daytime coverage for spills and visible soil, not only after-hours terminal cleaning, in shared buildings.",
+ "answer": "Lawrence Memorial Hospital of Medford still carries the word hospital, but it closed its inpatient medical and ICU beds in 2017 and its emergency department in 2018. Today the Tufts Medicine campus works as an outpatient and urgent care site with ambulatory surgery. A campus that mixes walk-in patients and scheduled procedures needs cleaning during the day, not only after the last case.",
+ "sections": [
+  {
+   "heading": "Getting the campus description right",
+   "paragraphs": [
+    "Calling this site a full-service hospital, or implying it has an ER, would mislead anyone planning care or services in Medford. It is an outpatient campus. The rest of the city's 59,659 residents are served by dental offices, physical therapy clinics and private practices, spread over 8.1 square miles, 23.2 miles east of our Marlborough base."
+   ]
+  },
+  {
+   "heading": "Three triggers, only one of them scheduled",
+   "paragraphs": [
+    "CMS Exhibit 351, Section IV item C, asks whether surfaces in patient care areas are cleaned and disinfected on a regular basis, when spills occur, and when visibly contaminated. Read closely, that is three separate triggers. The first fits a schedule. The other two happen whenever they happen, often in the middle of a busy clinic day, and a contract built only around evening terminal cleaning leaves them uncovered.",
+    "On a shared outpatient campus the daytime risks cluster in predictable places:",
+    [
+     "Waiting rooms used by walk-in patients and surgical families at the same time.",
+     "Public restrooms near urgent care, which soil fast and get used by people who are sick.",
+     "Pre-op and recovery areas, where dressings and fluids reach rails and floors.",
+     "Corridors and elevator call buttons connecting the different services."
+    ]
+   ]
+  },
+  {
+   "heading": "Deciding who covers the day",
+   "paragraphs": [
+    "There are two workable models. In one, clinical staff handle spills and visible soil during hours and the contractor does nightly and periodic work. In the other, a cleaning attendant is on site during operating hours with a defined round and a way to be called to a spill. Either works if the contract names it. What fails is the unspoken assumption that somebody else will deal with it.",
+    "Whichever model you choose, write down how a spill call is made, who responds, which product is used and where the event is logged. Recovery bay turnover belongs in the scope with the same detail as a procedure room, since surveyors treat the bay as patient care space.",
+    "Our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient) covers the full scope. For other healthcare settings in the city, see [our Medford page](/locations/medford-ma). Neighboring outpatient work in [Malden](/services/ambulatory-outpatient/malden-ma) and [Somerville](/services/ambulatory-outpatient/somerville-ma) is close."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is daytime cleaning really needed if the center is terminally cleaned every night?",
+   "a": "Usually yes. Spills and visible contamination are their own survey triggers, and they do not wait for the evening shift."
+  },
+  {
+   "q": "Who is Medford's municipal health contact?",
+   "a": "The Medford Health and Human Services Department. Clinic licensure and surveys belong to the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "Can the assessment cover both daytime and night coverage?",
+   "a": "Yes. Ask for both models to be written up as separate options during the free on-site assessment; call (978) 307-8107 to book it."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); Tufts Medicine public information on Lawrence Memorial Hospital of Medford; CMS Exhibit 351 Section IV item C; Medford Health and Human Services page."
+}

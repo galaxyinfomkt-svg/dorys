@@ -1,0 +1,54 @@
+{
+ "meta": "Specialty clinic cleaning in Sharon, MA: dermatology procedure rooms, specimen fixatives and regulated waste, and who handles each one.",
+ "answer": "Sharon's listed healthcare is small and independent, two dental offices and no hospital or hospital-run campus, so a dermatology or other specialty practice here writes its own cleaning rules. For a skin practice, the hard part of those rules is waste: specimen fixatives, sharps from injections and used cryotherapy supplies. Dory's Cleaning Services serves Sharon (ZIP 02067) from Marlborough, 24.9 miles to the northwest.",
+ "sections": [
+  {
+   "heading": "Independent practice country",
+   "paragraphs": [
+    "Sharon has 18,575 residents spread over 23.4 square miles, and the nearest hospital-scale care is in Foxborough and Norwood. No specialty clinic appears in the listings we check for the town itself, so this page speaks to the specialist who practices here independently or is planning to. Without a health system's environmental services team behind the suite, every detail of who handles what has to be written down by the practice."
+   ]
+  },
+  {
+   "heading": "The dermatology room at the end of the day",
+   "paragraphs": [
+    "A dermatology procedure room is used for biopsies, excisions, injections and freezing, sometimes all in one afternoon. The nightly clean should follow a fixed order:",
+    [
+     "Start with trash. General waste goes; sharps containers, specimen containers and anything labeled as regulated stay exactly where they are.",
+     "Clean the surfaces that show soil, then disinfect the procedure table frame, the cart top, the light handle and the counter with the product on the scope's list, keeping each wet for its label contact time.",
+     "Wipe the cryotherapy unit's exterior only if the maker's instructions allow the product; otherwise leave it to staff and note it.",
+     "Finish with door hardware, switches, sink and dispensers, then damp-mop the floor under the table."
+    ],
+    "That room is cleaned last in the suite, with cloths and a mop head that do not travel to the consult rooms."
+   ]
+  },
+  {
+   "heading": "Fixatives and waste: the clinic's, not the cleaner's",
+   "paragraphs": [
+    "Skin biopsies are usually placed in containers of fixative, often formalin, which is a hazardous chemical. Massachusetts clinic licensure, 105 CMR 140.211(F), puts proper handling and disposal of hazardous and infectious waste on the clinic, through its waste vendor. A cleaning crew should never consolidate, pour out, move or bag those containers, and the same goes for sharps and expired topical medications.",
+    "What the crew can do is keep the storage area itself clean and report anything staged incorrectly, such as a specimen container left on a counter or a sharps container past its fill line. That report on the night log is often the first place a waste problem is caught.",
+    "Housekeeping chemicals sit apart from all of it, labeled and locked, as 105 CMR 140.206 expects."
+   ]
+  },
+  {
+   "heading": "Read next",
+   "paragraphs": [
+    "The full method lives on the [specialty clinic cleaning page](/services/specialty-clinics); other healthcare settings in town are on the [Sharon page](/locations/sharon-ma). Specialty suites in [Norwood](/services/specialty-clinics/norwood-ma) and [Foxborough](/services/specialty-clinics/foxborough-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will the cleaners take out our specimen containers or sharps?",
+   "a": "They should not. Those belong to your waste vendor under Massachusetts clinic rules. General trash and recycling are the only waste a cleaning visit removes."
+  },
+  {
+   "q": "Is there a hospital in Sharon?",
+   "a": "No hospital, surgery center or hospital-affiliated campus is confirmed in town. The closest hospital-scale care is in Foxborough and Norwood."
+  },
+  {
+   "q": "How do we get started?",
+   "a": "Call (978) 307-8107 for a free on-site assessment. Local public health matters go to the Sharon Health Department."
+  }
+ ],
+ "sources": "Census 2020; USPS (ZIP); public provider listings; 105 CMR 140.206 and 140.211(F)."
+}

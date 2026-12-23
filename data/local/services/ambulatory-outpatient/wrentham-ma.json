@@ -1,7 +1,9 @@
 {
  "meta": "Ambulatory and outpatient cleaning in Wrentham, MA: endoscopy-style suites with a procedure room, a scope reprocessing room and recovery chairs.",
  "answer": "An endoscopy suite is really three rooms with three different cleaning rules: the procedure room, the reprocessing room where scopes are handled, and the recovery area. Dory's Cleaning Services, based in Marlborough about 23 miles northwest of Wrentham, writes a separate sequence for each, because the mistakes that matter happen when one routine is stretched across all three.",
- "derived": {"23": "22.6 miles from the Wrentham fact sheet, rounded"},
+ "derived": {
+  "23": "22.6 miles from the Wrentham fact sheet, rounded"
+ },
  "sections": [
   {
    "heading": "Getting Wrentham's map right",
@@ -20,10 +22,10 @@
    "paragraphs": [
     "Scopes, cleaning brushes, leak testers and the automated reprocessor are your trained staff's work under each manufacturer's instructions. Our crew does not handle any of it. What we clean is the room around that work, and the CDC outpatient checklist sets the rule: traffic runs one way, from soiled to clean.",
     [
-      "Clean side first: drying cabinets' exteriors, clean counters your technicians have cleared, storage shelving fronts.",
-      "Dirty side last: sink exteriors and surrounding counters released to us, the floor around the decontamination sink, waste.",
-      "Separate cloths and a separate mop head for the dirty side, never carried back.",
-      "Nothing moved to reach a surface; if a tray or scope is in the way, the area is left and reported."
+     "Clean side first: drying cabinets' exteriors, clean counters your technicians have cleared, storage shelving fronts.",
+     "Dirty side last: sink exteriors and surrounding counters released to us, the floor around the decontamination sink, waste.",
+     "Separate cloths and a separate mop head for the dirty side, never carried back.",
+     "Nothing moved to reach a surface; if a tray or scope is in the way, the area is left and reported."
     ]
    ]
   },
@@ -49,5 +51,5 @@
    "a": "The Wrentham Board of Health. Clinic licensure sits with the Massachusetts DPH under 105 CMR 140. For a free walkthrough, call (978) 307-8107."
   }
  ],
- "sources": "Census 2020 (population, land area); USPS (ZIP); Wrentham Board of Health; CDC Infection Prevention Checklist for Outpatient Settings; facility names are market context, not clients."
+ "sources": "Census 2020 (population, land area); USPS (ZIP); Wrentham Board of Health; CDC Infection Prevention Checklist for Outpatient Settings."
 }

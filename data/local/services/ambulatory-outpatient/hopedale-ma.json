@@ -14,12 +14,12 @@
     "Because the terminal clean begins after the last case, the core of an outpatient contract is an evening crew. That covers the daily terminal clean. It does not cover what happens between the first patient and the last, when a restroom is soiled, a recovery bay needs attention or a waiting room fills up during a long list.",
     "A procedure center has three ways to handle those daytime needs:",
     [
-      "Clinical staff absorb it. This works at low volume but pulls nurses away from patients and is easy to leave undocumented.",
-      "A cleaning attendant on site during operating hours covers restrooms, waiting areas, corridors and released recovery bays, and responds to spills under a written procedure.",
-      "A hybrid: a shorter daytime shift during the busiest block plus the full evening clean."
+     "Clinical staff absorb it. This works at low volume but pulls nurses away from patients and is easy to leave undocumented.",
+     "A cleaning attendant on site during operating hours covers restrooms, waiting areas, corridors and released recovery bays, and responds to spills under a written procedure.",
+     "A hybrid: a shorter daytime shift during the busiest block plus the full evening clean."
     ],
     "Whichever model you pick, put it in writing. Surveyors ask whether surfaces are cleaned when visibly soiled, not only on a schedule, and the answer should name a person."
-  ]
+   ]
   },
   {
    "heading": "When case end times move",
@@ -48,5 +48,5 @@
    "a": "The Hopedale Board of Health. Licensure and surveys are with the Massachusetts DPH. For a free walkthrough with founder Jeneva Thomas, call (978) 307-8107."
   }
  ],
- "sources": "U.S. Census Bureau 2020; town facility research (market context, not clients); CMS Exhibit 351 Section IV item C."
+ "sources": "U.S. Census Bureau 2020; town facility research; CMS Exhibit 351 Section IV item C."
 }

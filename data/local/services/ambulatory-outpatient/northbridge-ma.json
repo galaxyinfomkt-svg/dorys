@@ -15,12 +15,12 @@
     "Each department finishes its day at a different time and carries a different kind of soil. Imaging rooms are mostly dust and fingerprints on equipment. A lab draw area carries blood contact. Urgent care exam rooms see coughs, wounds and the occasional isolation patient. Therapy gyms collect sweat on mats and handles. If the team cleans them in the order the lights go out, the same cart and mop can travel from the dirtiest area to the cleanest.",
     "A better plan sorts the night by risk and by release time together:",
     [
-      "Sterile or clean supply rooms and any procedure room first, with dedicated cloths, as soon as each is released.",
-      "Imaging rooms next, with products checked against each equipment maker's instructions.",
-      "Lab draw stations, chairs and counters, using a product with a bloodborne pathogen claim for its full label time.",
-      "Therapy areas: mats, rails, weights and handles.",
-      "Urgent care exam rooms, restrooms and soiled utility rooms last, with separate cloths and mop heads.",
-      "Shared waiting rooms and corridors to close, then the entrance."
+     "Sterile or clean supply rooms and any procedure room first, with dedicated cloths, as soon as each is released.",
+     "Imaging rooms next, with products checked against each equipment maker's instructions.",
+     "Lab draw stations, chairs and counters, using a product with a bloodborne pathogen claim for its full label time.",
+     "Therapy areas: mats, rails, weights and handles.",
+     "Urgent care exam rooms, restrooms and soiled utility rooms last, with separate cloths and mop heads.",
+     "Shared waiting rooms and corridors to close, then the entrance."
     ]
    ]
   },
@@ -52,5 +52,5 @@
    "a": "Call (978) 307-8107 for the free on-site assessment. Bring each department's closing time and we will propose the order in writing."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population); town facility research (market context, not clients); CDC outpatient infection prevention guidance; Northbridge Board of Health page."
+ "sources": "U.S. Census Bureau 2020 (population); town facility research; CDC outpatient infection prevention guidance; Northbridge Board of Health page."
 }

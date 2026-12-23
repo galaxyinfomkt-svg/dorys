@@ -46,7 +46,7 @@
    "a": "To the Arlington Health Department. State-level clinic oversight belongs to the Massachusetts Department of Public Health. To have Jeneva Thomas walk your gym at no charge, call (978) 307-8107."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Arlington fact file (facilities, no hospital); CDC outpatient guidance; facility names are market context, not clients.",
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Arlington fact file (facilities, no hospital); CDC outpatient guidance.",
  "derived": {
   "9080": "46,308 residents / 5.1 sq mi = 9,080 per sq mi"
  }

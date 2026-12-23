@@ -1,0 +1,49 @@
+{
+ "meta": "Specialty outpatient center cleaning in Lexington, MA: matching each disinfectant to the equipment maker's instructions and keeping the product list current.",
+ "answer": "Lexington has no hospital, but it has a dense set of system-run outpatient buildings: the Lahey Outpatient Center on Hayden Avenue, Mass Eye and Ear's specialty center, and Beth Israel Lahey primary care on Hartwell Avenue. Specialty outpatient rooms are full of equipment with delicate finishes, so the first cleaning decision is chemical. Which disinfectant is allowed on which surface, and who wrote that down?",
+ "sections": [
+  {
+   "heading": "Two avenues, one pattern",
+   "paragraphs": [
+    "Hartwell Avenue hosts at least two separate medical buildings run by health systems, and Lahey's center sits on Hayden Avenue, a different road that people often mix up with it. Across these sites the rooms are specialist rooms: exam lanes, diagnostic suites, minor procedure rooms. They hold optics, touchscreens, coated plastics and padded upholstery, each with a maker's cleaning instruction that limits what can touch it.",
+    "Lexington lies 17.8 miles northeast of our Marlborough base, in a town of 34,454 residents."
+   ]
+  },
+  {
+   "heading": "Compatibility before speed",
+   "paragraphs": [
+    "A disinfectant that works on a countertop can cloud a lens, crack a cable jacket or strip the coating from a touchscreen. The damage is slow, so it rarely gets traced back to the cleaning product. A careful onboarding goes room by room:",
+    [
+     "List every piece of equipment the cleaning crew is expected to wipe, by make and model where possible.",
+     "Pull the manufacturer's cleaning instructions for each, or ask your biomedical team which agents are approved.",
+     "Match one EPA-registered product to each surface group and note its label contact time.",
+     "Mark the items the crew must not touch at all, such as optics your clinicians clean themselves.",
+     "Record the result on a single product sheet kept with the Safety Data Sheets."
+    ],
+    "If an approved product has a contact time longer than your room-turn window, that is a scheduling problem to solve openly, never a reason to wipe and walk away early."
+   ]
+  },
+  {
+   "heading": "Keeping the product sheet alive",
+   "paragraphs": [
+    "Equipment changes. A new monitor or table arrives, a supplier substitutes a product, and the sheet goes stale without anyone noticing. Treat it as a controlled document with a review date, and require that any product change by the cleaning contractor be approved in writing before use. The sheet should show the EPA registration number for every disinfectant, because that number is what a surveyor checks against the label.",
+    "The full ambulatory scope lives on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and [our Lexington page](/locations/lexington-ma) covers the town's other healthcare settings. Comparable outpatient buildings sit next door in [Waltham](/services/ambulatory-outpatient/waltham-ma) and [Burlington](/services/ambulatory-outpatient/burlington-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do cleaners wipe diagnostic optics or lenses?",
+   "a": "Only if the manufacturer's instructions and your clinical team allow it. Many optical surfaces are cleaned by clinicians, and the scope should say so plainly."
+  },
+  {
+   "q": "Who handles local public health matters in Lexington?",
+   "a": "The Lexington Board of Health. Clinic licensure under 105 CMR 140 rests with the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "Can we review the product list before any work starts?",
+   "a": "You should insist on it. Book the free on-site assessment at (978) 307-8107 and ask for the proposed product sheet with the written scope."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; town facility research; EPA disinfectant registration; Lexington Board of Health page."
+}

@@ -20,12 +20,12 @@
    "paragraphs": [
     "For every person assigned to your suite, the file should hold dated records covering:",
     [
-      "Personal protective equipment: what to wear for routine cleaning, for a blood spill and for an isolation room, and how to take it off without contaminating hands.",
-      "Each product on the cart, its EPA registration number, its label contact time and what it must not be used on.",
-      "The terminal-clean sequence for your rooms, high to low and clean to dirty.",
-      "Sterile processing flow and the rule that instruments and sterile packs are never moved by cleaning staff.",
-      "The written procedure for a gross blood spill.",
-      "Your center's own protocols, signed off after a walkthrough of your space."
+     "Personal protective equipment: what to wear for routine cleaning, for a blood spill and for an isolation room, and how to take it off without contaminating hands.",
+     "Each product on the cart, its EPA registration number, its label contact time and what it must not be used on.",
+     "The terminal-clean sequence for your rooms, high to low and clean to dirty.",
+     "Sterile processing flow and the rule that instruments and sterile packs are never moved by cleaning staff.",
+     "The written procedure for a gross blood spill.",
+     "Your center's own protocols, signed off after a walkthrough of your space."
     ],
     "Each topic gets a competency sign-off and an annual refresh, and the file stays at your site so it can be handed over during a survey without a phone call to anyone's office."
    ]
@@ -52,5 +52,5 @@
    "a": "Yes. Ask for the outline during the free on-site assessment; call (978) 307-8107 to book it."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population); town facility research (market context, not clients); CMS Exhibit 351 questions 19-19e; 42 CFR 416.51(b); Dover Board of Health page."
+ "sources": "U.S. Census Bureau 2020 (population); town facility research; CMS Exhibit 351 questions 19-19e; 42 CFR 416.51(b); Dover Board of Health page."
 }

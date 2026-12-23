@@ -1,55 +1,55 @@
 {
-  "meta": "Outpatient procedure cleaning in Westborough, MA: how a flagged room gets a different disinfectant, and how the switch is passed to the night crew.",
-  "answer": "Most outpatient rooms in Westborough can be closed out each night with the suite's routine disinfectant. A few cannot: a room that held a patient with suspected C. difficile or norovirus needs a product with a claim against that organism, usually with a longer contact time. The weak point is rarely the product. It is whether the night crew learns which room was flagged.",
-  "sections": [
-    {
-      "heading": "Westborough's healthcare picture",
-      "paragraphs": [
-        "Westborough has 21,567 residents on 20.6 square miles, spread over ZIPs 01580, 01581 and 01582, about 6.2 miles southwest of our Marlborough base. Its two operating hospitals are specialty hospitals: Whittier Rehabilitation Hospital, with acute rehabilitation and a long-term acute care unit, and Westborough Behavioral Healthcare Hospital. Reliant Medical Group runs a large multi-specialty office building in town.",
-        "This page is for outpatient procedure rooms in buildings like the latter, where a patient's precautions may be known to the clinical team and invisible to anyone arriving after close."
-      ]
-    },
-    {
-      "heading": "How a flag gets lost",
-      "paragraphs": [
-        "During the day, staff may post a precautions sign, note it in the chart and clean the room's contact surfaces between patients with whatever your policy specifies. By evening the sign may be down, the chart is not something housekeeping sees and the room looks like every other room. The crew uses the routine product, wipes on schedule and signs the record. Nobody did anything careless, and the room still was not cleaned for what was in it.",
-        "The fix is a handoff the crew cannot miss, in a format your team will actually keep up."
-      ]
-    },
-    {
-      "heading": "Building a reliable switch",
-      "paragraphs": [
-        [
-          "A single place for flags: a printed sheet at the crew's entry point, a whiteboard in the soiled utility room, or a line in a shared log.",
-          "The flag names the room and the product to use, not the patient or the diagnosis.",
-          "The flagged product, with its EPA registration number and label contact time, is stocked separately and marked clearly on the cart.",
-          "Flagged rooms are cleaned last, with their own cloths and mop head, and the crew changes gloves leaving.",
-          "Surfaces are checked against finish compatibility, since stronger products can be harder on some materials.",
-          "The room record shows which product was used and its contact time."
-        ],
-        "When the system works, a surveyor asking how a precautions room is handled after hours gets a document and a record, not a shrug."
-      ]
-    },
-    {
-      "heading": "Read further",
-      "paragraphs": [
-        "Product lists, survey questions and the full room sequence are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town, see [Westborough services](/locations/westborough-ma). Suites in [Northborough](/services/ambulatory-outpatient/northborough-ma) and [Southborough](/services/ambulatory-outpatient/southborough-ma) are close by."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Does the night crew need to know the patient's diagnosis?",
-      "a": "No. The flag only needs the room and the product. Patient information stays with your clinical team."
-    },
-    {
-      "q": "Why not use the stronger product in every room?",
-      "a": "It usually has a longer contact time and can be harder on finishes. Most suites keep it for flagged rooms and use a routine product elsewhere, as your infection control policy decides."
-    },
-    {
-      "q": "Who is the local health contact, and how do we start?",
-      "a": "The Westborough Board of Health and Public Health Department is the town contact. A free on-site assessment can be booked at (978) 307-8107."
-    }
-  ],
-  "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); hospital and Reliant public information (market context, not clients); Westborough Board of Health / Public Health Department."
+ "meta": "Outpatient procedure cleaning in Westborough, MA: how a flagged room gets a different disinfectant, and how the switch is passed to the night crew.",
+ "answer": "Most outpatient rooms in Westborough can be closed out each night with the suite's routine disinfectant. A few cannot: a room that held a patient with suspected C. difficile or norovirus needs a product with a claim against that organism, usually with a longer contact time. The weak point is rarely the product. It is whether the night crew learns which room was flagged.",
+ "sections": [
+  {
+   "heading": "Westborough's healthcare picture",
+   "paragraphs": [
+    "Westborough has 21,567 residents on 20.6 square miles, spread over ZIPs 01580, 01581 and 01582, about 6.2 miles southwest of our Marlborough base. Its two operating hospitals are specialty hospitals: Whittier Rehabilitation Hospital, with acute rehabilitation and a long-term acute care unit, and Westborough Behavioral Healthcare Hospital. Reliant Medical Group runs a large multi-specialty office building in town.",
+    "This page is for outpatient procedure rooms in buildings like the latter, where a patient's precautions may be known to the clinical team and invisible to anyone arriving after close."
+   ]
+  },
+  {
+   "heading": "How a flag gets lost",
+   "paragraphs": [
+    "During the day, staff may post a precautions sign, note it in the chart and clean the room's contact surfaces between patients with whatever your policy specifies. By evening the sign may be down, the chart is not something housekeeping sees and the room looks like every other room. The crew uses the routine product, wipes on schedule and signs the record. Nobody did anything careless, and the room still was not cleaned for what was in it.",
+    "The fix is a handoff the crew cannot miss, in a format your team will actually keep up."
+   ]
+  },
+  {
+   "heading": "Building a reliable switch",
+   "paragraphs": [
+    [
+     "A single place for flags: a printed sheet at the crew's entry point, a whiteboard in the soiled utility room, or a line in a shared log.",
+     "The flag names the room and the product to use, not the patient or the diagnosis.",
+     "The flagged product, with its EPA registration number and label contact time, is stocked separately and marked clearly on the cart.",
+     "Flagged rooms are cleaned last, with their own cloths and mop head, and the crew changes gloves leaving.",
+     "Surfaces are checked against finish compatibility, since stronger products can be harder on some materials.",
+     "The room record shows which product was used and its contact time."
+    ],
+    "When the system works, a surveyor asking how a precautions room is handled after hours gets a document and a record, not a shrug."
+   ]
+  },
+  {
+   "heading": "Read further",
+   "paragraphs": [
+    "Product lists, survey questions and the full room sequence are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town, see [Westborough services](/locations/westborough-ma). Suites in [Northborough](/services/ambulatory-outpatient/northborough-ma) and [Southborough](/services/ambulatory-outpatient/southborough-ma) are close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does the night crew need to know the patient's diagnosis?",
+   "a": "No. The flag only needs the room and the product. Patient information stays with your clinical team."
+  },
+  {
+   "q": "Why not use the stronger product in every room?",
+   "a": "It usually has a longer contact time and can be harder on finishes. Most suites keep it for flagged rooms and use a routine product elsewhere, as your infection control policy decides."
+  },
+  {
+   "q": "Who is the local health contact, and how do we start?",
+   "a": "The Westborough Board of Health and Public Health Department is the town contact. A free on-site assessment can be booked at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); hospital and Reliant public information; Westborough Board of Health / Public Health Department."
 }

@@ -1,0 +1,54 @@
+{
+ "meta": "Urgent care cleaning in Clinton, MA: the X-ray room, the lab draw chair and older downtown buildings, for walk-in sites near the hospital campus.",
+ "answer": "Walk-in care in Clinton sits in the shadow of a community hospital campus, and no stand-alone urgent care center appears in the town's listings. For an operator running or opening one, Dory's Cleaning Services, 8.4 miles away in Marlborough, focuses urgent care cleaning in Clinton on the two rooms walk-in clinics most often under-scope: X-ray and the blood draw station.",
+ "sections": [
+  {
+   "heading": "A compact town with a hospital campus",
+   "paragraphs": [
+    "Clinton fits 15,428 residents into 5.7 square miles, about 2,707 people per square mile, in ZIP 01510. Its main clinical site is the Clinton campus of UMass Memorial Health, HealthAlliance-Clinton Hospital, with outpatient and specialty services; the rest of the list is dental offices, a physical therapy clinic and an assisted living residence. Census data put 37% of Clinton homes before 1940, a sign of how old the local building stock runs, so a walk-in clinic here may open in converted space rather than a new building."
+   ]
+  },
+  {
+   "heading": "The X-ray room",
+   "paragraphs": [
+    "Urgent care is where many sprains and suspected fractures get their first image, and the X-ray room collects more skin contact than it looks. The cleaning plan should name each surface:",
+    [
+     "the table or upright stand, the hand grips and the positioning sponges, which clinical staff disinfect between patients with a product the equipment maker approves;",
+     "the control console and keyboard, wiped only with what the console maker allows;",
+     "the lead apron rack and the outside of hanging aprons, handled by staff under the apron maker's instructions, since harsh products crack the shielding;",
+     "door push plates, the changing area bench and the floor, which belong on the after-close list."
+    ],
+    "Equipment makers often restrict alcohol and bleach on imaging surfaces. That restriction should be written into the product list before the first night."
+   ]
+  },
+  {
+   "heading": "The lab draw chair",
+   "paragraphs": [
+    "A blood draw station brings small amounts of blood onto armrests and counters several times a day. Under your exposure control plan, staff clean visible blood right away. The cleaning crew's job at close is the armrests, the chair frame, the supply counter, the sharps container's outer surfaces and the floor beneath the chair, with the surface kept wet for the full label time. The sharps container itself is never opened, moved or emptied by the cleaning side."
+   ]
+  },
+  {
+   "heading": "Older buildings, practical fixes",
+   "paragraphs": [
+    "In converted space, check for carpet in exam areas, a missing service sink and a back door that tracks winter grit straight into the hallway. All three affect how well a room can be cleaned.",
+    "The room-turn method lives on the [urgent care cleaning page](/services/urgent-care-cleaning). For other healthcare settings in town, see the [Clinton locations page](/locations/clinton-ma); neighboring sites are on the [Berlin](/services/urgent-care-cleaning/berlin-ma) and [Lancaster](/services/urgent-care-cleaning/lancaster-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who cleans the lead aprons in our X-ray room?",
+   "a": "Your clinical staff, using the apron maker's instructions. The cleaning crew handles the rack, the walls and the floor around it."
+  },
+  {
+   "q": "Can the cleaning crew handle a blood spill at the draw station?",
+   "a": "Staff handle the immediate cleanup under your exposure control plan. The after-close clean then covers the chair, counter and floor with a disinfectant suited to blood, left wet for its label time."
+  },
+  {
+   "q": "What is the local health contact, and how do we book an assessment?",
+   "a": "The Clinton Board of Health handles local matters. The on-site assessment is free; call (978) 307-8107."
+  }
+ ],
+ "derived": {"2707": "15,428 residents / 5.7 square miles"},
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); ACS 2020-2024 (housing age); public healthcare listings for Clinton; OSHA 29 CFR 1910.1030; Clinton Board of Health page."
+}

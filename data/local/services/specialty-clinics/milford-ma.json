@@ -1,0 +1,51 @@
+{
+ "meta": "Specialty clinic cleaning in Milford, MA: what to do with equipment that has no cleaning instructions, and how manufacturer rules shape the product list.",
+ "answer": "Every specialty suite in Milford owns at least one device whose cleaning instructions are missing, vague or in conflict with the disinfectant on the shelf. How a cleaning contract handles that device says more about it than any checklist. Dory's Cleaning Services covers specialty clinics in Milford (ZIP 01757) from Marlborough, 13 miles to the north, and starts by sorting the suite's equipment into what has instructions and what does not.",
+ "sections": [
+  {
+   "heading": "A hospital town with a cancer center",
+   "paragraphs": [
+    "Milford's anchor is UMass Memorial Health, Milford Regional Medical Center, the formal name since the acquisition of 1 October 2024, with the Dana-Farber Brigham Cancer Center operating on the same campus. Specialty practices near a hospital of that size often buy equipment from many vendors over many years, so the drawer of instruction sheets is usually incomplete. That makes the town a good place to explain the problem."
+   ]
+  },
+  {
+   "heading": "Three kinds of device, three answers",
+   "paragraphs": [
+    [
+     "Device with clear instructions naming compatible products. The environmental surfaces around it are cleaned with one of those products, and the device itself is handled by whoever the scope assigns.",
+     "Device whose instructions forbid certain chemistries, common with coated optics, touchscreens and some plastics. If the suite's standard disinfectant is on the forbidden list, the scope names a second product for that device, or leaves it entirely to clinical staff.",
+     "Device with no cleaning instructions at all. CDC's position is that such an item is not suitable for multi-patient use. Nobody should improvise a method for it; it goes on a written list for the administrator to resolve with the vendor."
+    ],
+    "The third group is usually small, and closing it is often a matter of one email and a returned document. Leaving it open is how a surveyor ends up finding it first."
+   ]
+  },
+  {
+   "heading": "Why the clinic keeps the final word",
+   "paragraphs": [
+    "Massachusetts clinic licensure, 105 CMR 140.211(B), requires diagnostic and therapeutic equipment to be disinfected after each use according to recognized standards of practice, and that duty belongs to the clinic. A cleaning contractor can carry the surfaces that are safely theirs, but cannot take the duty over. In practice this means the administrator approves the product list, signs off on the equipment split, and receives the list of unresolved devices.",
+    "Products on that list should show EPA registration numbers and label contact times, and Safety Data Sheets should be kept with them. Chemicals stay labeled and locked in the utility closet, as 105 CMR 140.206 expects."
+   ]
+  },
+  {
+   "heading": "Next",
+   "paragraphs": [
+    "The complete protocol is on the [specialty clinic cleaning page](/services/specialty-clinics), and other healthcare services in town are on the [Milford page](/locations/milford-ma). Specialty practices in [Hopedale](/services/specialty-clinics/hopedale-ma) and [Holliston](/services/specialty-clinics/holliston-ma) are close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We lost the manual for an older device. Can it still be cleaned?",
+   "a": "Its surroundings can. The device itself should be listed for your administrator to get instructions from the maker; until then, no one should guess at a product for it."
+  },
+  {
+   "q": "Is Milford Regional still the hospital's name?",
+   "a": "Since 1 October 2024 the formal name is UMass Memorial Health, Milford Regional Medical Center."
+  },
+  {
+   "q": "How does a walkthrough start?",
+   "a": "Call (978) 307-8107 to book the free on-site assessment, and have your device instructions on hand. The Milford Health Department is your local public health contact."
+  }
+ ],
+ "sources": "USPS (ZIP); UMass Memorial Health and Dana-Farber public listings; 105 CMR 140.206 and 140.211(B); CDC Infection Prevention Checklist for Outpatient Settings."
+}

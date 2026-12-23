@@ -1,0 +1,50 @@
+{
+ "meta": "Outpatient procedure room cleaning in Belmont, MA: an honest look at the town's care mix and the paper trail a clinic under 105 CMR 140 should keep.",
+ "answer": "Our town research found no ambulatory surgery center or endoscopy unit in Belmont. Its most widely known healthcare institution is McLean Hospital, a freestanding psychiatric hospital, alongside dental groups, physical therapy clinics and a skilled nursing center. So this page is for the practice that runs one procedure or treatment room inside an ordinary office, and for anyone planning to open one.",
+ "sections": [
+  {
+   "heading": "Getting Belmont's care mix right",
+   "paragraphs": [
+    "Belmont packs 27,295 residents into 4.6 square miles, and there is no general acute hospital in town. McLean is a psychiatric campus in the Mass General Brigham system, so it is not an outpatient surgery site. That leaves a handful of rooms where invasive or semi-invasive work actually happens: a minor procedure room in a physician suite, an oral surgery operatory, a treatment room at a specialty practice.",
+    "If your facility is one of those, the scale is small, but the expectations a surveyor brings are the same as in a larger center. A room where skin is broken is a room that needs a documented terminal clean."
+   ]
+  },
+  {
+   "heading": "One evidence set, several readers",
+   "paragraphs": [
+    "Practices often assume they need a separate stack of paper for each body that might inspect them. In practice the environmental evidence barely changes whether the reader is the Massachusetts Department of Public Health under 105 CMR 140, AAAHC or the Joint Commission. A complete file holds:",
+    [
+     "A written cleaning protocol that names the national guideline it follows, usually the CDC environmental infection control guidance.",
+     "The product list: each disinfectant with its EPA registration number and label contact time.",
+     "Safety Data Sheets for everything used on site.",
+     "A completion record per room, dated and initialed.",
+     "Training records for every person who cleans patient areas, since CMS Exhibit 351 names cleaning staff as a training category.",
+     "Any fluorescent-marker or ATP results, if your infection preventionist uses them."
+    ],
+    "What changes between surveyors is format and emphasis. Keep one set and adjust the layout to whoever comes next."
+   ]
+  },
+  {
+   "heading": "Where small rooms slip",
+   "paragraphs": [
+    "In a single procedure room tucked between exam rooms, the usual failure is drift. The room gets the same nightly wipe as the exam rooms on either side, and nobody notices that the light handle, the stool and the floor beneath the table have not been disinfected for the full wet time in weeks. Separating that one room on the checklist, with its own line and signature, is the simplest correction there is.",
+    "The detailed scope for procedure rooms and recovery space sits on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Belmont is 19.3 miles east of Marlborough; for the other healthcare settings our service covers in town, start at [our Belmont page](/locations/belmont-ma). Larger outpatient campuses are close by in [Waltham](/services/ambulatory-outpatient/waltham-ma) and [Lexington](/services/ambulatory-outpatient/lexington-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We have one minor procedure room in a regular medical office. Does it need a different clean?",
+   "a": "Yes. Treat it as its own line on the checklist with a terminal clean after the last procedure, rather than folding it into the exam-room routine."
+  },
+  {
+   "q": "Which local office handles public health questions here?",
+   "a": "The Belmont Health Department is the municipal contact. Licensure of clinics belongs to the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "Can someone look at our room before we commit to anything?",
+   "a": "Yes. The on-site assessment is free and ends in a written scope. Call (978) 307-8107, Monday to Saturday between 5:00 AM and 7:00 PM."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); town facility research; 105 CMR 140; CMS Exhibit 351; Belmont Health Department page."
+}

@@ -1,0 +1,48 @@
+{
+ "meta": "Day surgery and ambulatory center cleaning in Waltham, MA: fitting disinfectant contact time inside a tight turnover window without cutting it short.",
+ "answer": "Waltham has no full-service hospital and no emergency department, yet it holds large hospital-affiliated outpatient campuses: Boston Children's Waltham, a pediatric ambulatory care and day surgery center, the Mass General Brigham Healthcare Center, and a multispecialty building on Waverley Oaks Road. In day surgery, the cleaning problem with the least room for error is time: the room has to turn, and the disinfectant on the label has to stay wet long enough.",
+ "sections": [
+  {
+   "heading": "Two clusters, no walk-ins",
+   "paragraphs": [
+    "Mass General's Waltham site states that it offers no walk-in or emergency services, which tells you something about the rhythm: scheduled cases, scheduled clinics, predictable end times. The street-level clusters along Hope Avenue and Waverley Oaks Road are not formally branded districts, but they are where the system-run medical buildings sit. Waltham has 65,218 residents and lies 16.1 miles east of our Marlborough base."
+   ]
+  },
+  {
+   "heading": "Contact time does not bend to the schedule",
+   "paragraphs": [
+    "Every EPA-registered disinfectant lists a contact time: how long the surface must stay visibly wet to achieve the kill claims on the label. It is fixed. A team that wipes and moves on before that time has applied a product, not disinfected a surface, and 42 CFR 416.51(a) treats a shortened contact time as a documented failure, not a judgment call.",
+    "The levers that actually help are these:",
+    [
+     "Product choice. Pick a disinfectant whose label time fits your realistic turnover, then confirm the table and equipment makers allow it on their finishes.",
+     "Wet early, not last. Apply to the largest and most important surfaces first so they are drying while smaller items are being done.",
+     "Two people, one pattern. With two staff, one wets surfaces while the other follows on waste, linen and the floor, so no surface is wiped at the end of the window.",
+     "Keep the sporicidal product separate. Products used for spore-forming organisms often need longer contact and belong to specific situations, not routine turns."
+    ],
+    "If the numbers still do not work, say so before the contract is signed, not in the middle of a case day."
+   ]
+  },
+  {
+   "heading": "Pediatric day surgery adds its own surfaces",
+   "paragraphs": [
+    "Where children are treated, waiting and pre-op areas tend to include family seating, play surfaces and items small hands touch constantly. These belong on the checklist with a frequency, cleaned with a product suitable for the surface, and logged like any other patient care space.",
+    "The full ambulatory scope is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other healthcare settings in the city, see [our Waltham page](/locations/waltham-ma). Neighboring outpatient work in [Newton](/services/ambulatory-outpatient/newton-ma) and [Belmont](/services/ambulatory-outpatient/belmont-ma) is close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we switch to a faster disinfectant to speed up turns?",
+   "a": "Possibly, if its label claims cover your needs and the equipment makers allow it on their surfaces. Confirm both in writing before the switch."
+  },
+  {
+   "q": "Who is the local health authority?",
+   "a": "The Waltham Health Department and Board of Health. Clinic licensure rests with the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "How do we start the conversation?",
+   "a": "Call (978) 307-8107 for a free on-site assessment. Bring your turnover targets and current product list so the scope can be checked against them."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); Boston Children's and Mass General Brigham public information; 42 CFR 416.51(a); Waltham Health Department page."
+}

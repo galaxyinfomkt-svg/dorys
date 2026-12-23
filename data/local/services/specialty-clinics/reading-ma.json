@@ -1,51 +1,51 @@
 {
-  "meta": "Specialty clinic cleaning in Reading, MA: how a practice administrator can check the nightly work with marker tests, joint walks and a useful log.",
-  "answer": "A specialty practice in Reading cannot watch its cleaning happen, because the work runs after the last patient leaves. What it can do is check the result. A specialty clinic scope from Dory's Cleaning Services in Reading should give the practice administrator a way to verify each room, not just a signature saying it was done.",
-  "sections": [
-    {
-      "heading": "One building, two health systems' offices",
-      "paragraphs": [
-        "Reading is a town of 25,518 on 10 square miles, 26.3 miles northeast of our Marlborough base. It has no hospital and no ambulatory surgery center. Its system-run care sits in one building on Pondmeadow Drive, where Winchester Hospital's Reading Health Center and a Beth Israel Lahey Health primary care office share the address. Dental and physical therapy offices fill out the record. A specialist leasing in town will usually be a tenant among other practices, and verification is how a tenant knows its own suite got the attention the contract describes."
-      ]
-    },
-    {
-      "heading": "Three ways to check a clean",
-      "paragraphs": [
-        [
-          "Fluorescent marker spots: a staff member dabs an invisible gel on a few high-touch points, such as a chair arm, a cabinet pull or the payment terminal, before close. A UV flashlight the next morning shows whether each spot was wiped away.",
-          "ATP swabs: a handheld meter reads organic residue on a surface. It does not identify germs, but a high reading on a disinfected counter shows that a cleaning step was missed.",
-          "Joint walks: the administrator and the crew lead walk three or four rooms together at a set interval and initial the same checklist."
-        ],
-        "None of these needs to run every night. Monthly spot checks in a rotating set of rooms can show a pattern, and they land hardest on the surfaces most often missed: light switches, door levers, the undersides of chair arms and the edges of keyboards."
-      ]
-    },
-    {
-      "heading": "A log worth reading",
-      "paragraphs": [
-        "A log with one box per night proves little. A useful one lists each room by name, marks it completed or skipped with a reason, and records anything the clinic must act on, such as a cracked vinyl seat, a dispenser that will not close or a sharps container near its fill line. The procedure rooms come last in the order of work and carry their own line, since those are the rooms a Massachusetts DPH or AAAHC reviewer will ask about first.",
-        "When a check fails, the scope should say what happens next: the room gets added to the next visit's priority list, and the result of the recheck goes in writing."
-      ]
-    },
-    {
-      "heading": "Further reading",
-      "paragraphs": [
-        "The full method is on our [specialty clinic cleaning page](/services/specialty-clinics), and [our Reading page](/locations/reading-ma) covers other settings in town. Nearby practices in [Wakefield](/services/specialty-clinics/wakefield-ma) and [Woburn](/services/specialty-clinics/woburn-ma) are on the same routes."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Will a cleaning crew object to marker testing?",
-      "a": "A crew that works to a written scope should not. Agree on the method up front, keep the test points reasonable and share the results with the crew lead, so a miss becomes a fix rather than an argument."
-    },
-    {
-      "q": "Do we need an ATP meter?",
-      "a": "No. Marker gel and a flashlight are simpler for most specialty suites. ATP meters suit practices that already use them for other quality programs."
-    },
-    {
-      "q": "Who is the local health contact in Reading?",
-      "a": "The Reading Board of Health. Clinic licensure belongs to the Massachusetts Department of Public Health. A free on-site assessment can be booked at (978) 307-8107."
-    }
-  ],
-  "sources": "Census 2020 (population, land area); public listings (healthcare settings, market context only); Reading Board of Health page."
+ "meta": "Specialty clinic cleaning in Reading, MA: how a practice administrator can check the nightly work with marker tests, joint walks and a useful log.",
+ "answer": "A specialty practice in Reading cannot watch its cleaning happen, because the work runs after the last patient leaves. What it can do is check the result. A specialty clinic scope from Dory's Cleaning Services in Reading should give the practice administrator a way to verify each room, not just a signature saying it was done.",
+ "sections": [
+  {
+   "heading": "One building, two health systems' offices",
+   "paragraphs": [
+    "Reading is a town of 25,518 on 10 square miles, 26.3 miles northeast of our Marlborough base. It has no hospital and no ambulatory surgery center. Its system-run care sits in one building on Pondmeadow Drive, where Winchester Hospital's Reading Health Center and a Beth Israel Lahey Health primary care office share the address. Dental and physical therapy offices fill out the record. A specialist leasing in town will usually be a tenant among other practices, and verification is how a tenant knows its own suite got the attention the contract describes."
+   ]
+  },
+  {
+   "heading": "Three ways to check a clean",
+   "paragraphs": [
+    [
+     "Fluorescent marker spots: a staff member dabs an invisible gel on a few high-touch points, such as a chair arm, a cabinet pull or the payment terminal, before close. A UV flashlight the next morning shows whether each spot was wiped away.",
+     "ATP swabs: a handheld meter reads organic residue on a surface. It does not identify germs, but a high reading on a disinfected counter shows that a cleaning step was missed.",
+     "Joint walks: the administrator and the crew lead walk three or four rooms together at a set interval and initial the same checklist."
+    ],
+    "None of these needs to run every night. Monthly spot checks in a rotating set of rooms can show a pattern, and they land hardest on the surfaces most often missed: light switches, door levers, the undersides of chair arms and the edges of keyboards."
+   ]
+  },
+  {
+   "heading": "A log worth reading",
+   "paragraphs": [
+    "A log with one box per night proves little. A useful one lists each room by name, marks it completed or skipped with a reason, and records anything the clinic must act on, such as a cracked vinyl seat, a dispenser that will not close or a sharps container near its fill line. The procedure rooms come last in the order of work and carry their own line, since those are the rooms a Massachusetts DPH or AAAHC reviewer will ask about first.",
+    "When a check fails, the scope should say what happens next: the room gets added to the next visit's priority list, and the result of the recheck goes in writing."
+   ]
+  },
+  {
+   "heading": "Further reading",
+   "paragraphs": [
+    "The full method is on our [specialty clinic cleaning page](/services/specialty-clinics), and [our Reading page](/locations/reading-ma) covers other settings in town. Nearby practices in [Wakefield](/services/specialty-clinics/wakefield-ma) and [Woburn](/services/specialty-clinics/woburn-ma) are on the same routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will a cleaning crew object to marker testing?",
+   "a": "A crew that works to a written scope should not. Agree on the method up front, keep the test points reasonable and share the results with the crew lead, so a miss becomes a fix rather than an argument."
+  },
+  {
+   "q": "Do we need an ATP meter?",
+   "a": "No. Marker gel and a flashlight are simpler for most specialty suites. ATP meters suit practices that already use them for other quality programs."
+  },
+  {
+   "q": "Who is the local health contact in Reading?",
+   "a": "The Reading Board of Health. Clinic licensure belongs to the Massachusetts Department of Public Health. A free on-site assessment can be booked at (978) 307-8107."
+  }
+ ],
+ "sources": "Census 2020 (population, land area); public listings (healthcare settings; Reading Board of Health page."
 }

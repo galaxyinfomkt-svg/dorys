@@ -1,0 +1,54 @@
+{
+ "meta": "Specialty clinic cleaning in Uxbridge, MA: reprocessing rooms, allergy testing space and shared multi-specialty floors, with duties split in writing.",
+ "answer": "In Uxbridge, specialty care tends to arrive under one roof with primary care, imaging and lab work rather than in separate clinics. Dory's Cleaning Services cleans specialty space in Uxbridge with particular attention to the room most vendors misread: the area where ENT scopes and similar instruments are reprocessed by clinical staff.",
+ "sections": [
+  {
+   "heading": "One building, many disciplines",
+   "paragraphs": [
+    "Uxbridge has 14,162 residents across 29.6 square miles, 20.2 miles south of our Marlborough base. The largest clinical site on our list is Tri-River Family Health Center, a hospital-system outpatient center with several specialties, imaging and a laboratory; the rest are dental offices. When several specialties share corridors, the cleaning plan has to follow room type rather than the name on the door, because the same hallway can lead to a consult room, an allergy testing room and an instrument reprocessing area."
+   ]
+  },
+  {
+   "heading": "The reprocessing room: whose work is whose",
+   "paragraphs": [
+    "Scopes and probes that touch mucous membranes are semi-critical items. CDC guidance for outpatient settings requires them to be pre-cleaned and then given at least high-level disinfection, with test strips and logs kept by trained clinical staff. A surface wipe on one of those instruments is a survey finding, and it is not cleaning work.",
+    "What the cleaning vendor does own in that room is the environment, done in a fixed direction:",
+    [
+     "clean end first: counters and shelving where processed instruments rest, with a fresh cloth;",
+     "then the transition counter and the sink rims, never the inside of a basin holding solution;",
+     "dirty end last: the decontamination sink area, splash zones on the wall, trash;",
+     "floor mopped from clean side toward dirty side, then out the door."
+    ],
+    "No instrument, tray or soaking basin is moved by the cleaning crew. If the room has no physical separation between dirty and clean, that belongs in a written note to the administrator, since 105 CMR 140.204 expects clean storage kept apart from soiled holding."
+   ]
+  },
+  {
+   "heading": "Allergy testing rooms",
+   "paragraphs": [
+    "Testing rooms combine skin-contact work, small sharps and patients who may react to dust or fragrance. Two scope lines help: fragrance-free products wherever the label allows, and high dusting of vents and ledges on a periodic schedule so settled dust does not drift during testing. Sharps containers are left for staff and the clinic's hauler."
+   ]
+  },
+  {
+   "heading": "Older buildings around the common",
+   "paragraphs": [
+    "Census data put 31% of Uxbridge homes before 1940, and the Uxbridge Common and Center Historic District frames the old core. A specialist leasing converted space near the center may find wood floors, radiators and narrow closets. Those finishes are cleanable, but the product list should be checked against them, and a missing service sink should be solved before the first night of service.",
+    "Room-by-room duties are spelled out on the [specialty clinic cleaning page](/services/specialty-clinics). For other facility types, see [Uxbridge services](/locations/uxbridge-ma); practices just north are on the [Northbridge](/services/specialty-clinics/northbridge-ma) page."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will the cleaning crew empty our scope soaking basins?",
+   "a": "No. Basins, solutions and instruments in the reprocessing area stay with your clinical staff from start to finish. The crew cleans the room around them in a clean-to-dirty order."
+  },
+  {
+   "q": "Can rooms used by different specialties share one checklist?",
+   "a": "They can share one contract, but each room type needs its own lines. A consult room, a testing room and a reprocessing area carry different soil and different product limits."
+  },
+  {
+   "q": "How far is Uxbridge from your base, and how do we begin?",
+   "a": "About 20.2 miles south of Marlborough. Begin with the free on-site assessment by calling (978) 307-8107; the Uxbridge Board of Health remains your local health contact."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); ACS 2020-2024 (housing age); MACRIS via MassGIS (historic districts); CDC Infection Prevention Checklist for Outpatient Settings; 105 CMR 140.204."
+}

@@ -19,13 +19,13 @@
    "paragraphs": [
     "Ask any vendor to show, for each person assigned to your office, records covering at least the following:",
     [
-      "Bloodborne pathogen training, dated, with the topics listed: how exposure happens, PPE, what to do after a needlestick or splash.",
-      "Recognizing regulated waste: blood-soaked gauze, extracted teeth and sharps belong in leak-resistant biohazard or puncture-resistant containers, and the cleaner's job is to leave them and report, never sort.",
-      "Product training: which EPA-registered disinfectant is used where, the label contact time, and when visible blood calls for an intermediate-level product with a tuberculocidal claim.",
-      "Dental-specific limits: no work on waterlines, suction traps or instruments, and no crossing the sterilization area's clean-dirty divide in the wrong direction."
+     "Bloodborne pathogen training, dated, with the topics listed: how exposure happens, PPE, what to do after a needlestick or splash.",
+     "Recognizing regulated waste: blood-soaked gauze, extracted teeth and sharps belong in leak-resistant biohazard or puncture-resistant containers, and the cleaner's job is to leave them and report, never sort.",
+     "Product training: which EPA-registered disinfectant is used where, the label contact time, and when visible blood calls for an intermediate-level product with a tuberculocidal claim.",
+     "Dental-specific limits: no work on waterlines, suction traps or instruments, and no crossing the sterilization area's clean-dirty divide in the wrong direction."
     ],
     "The file should name the person, not the company. A practice cannot rely on \"our staff are trained\" if the cleaner who arrives on a Thursday night is not the one in the binder."
-  ]
+   ]
   },
   {
    "heading": "How it fits the office's own plan",
@@ -48,5 +48,5 @@
    "a": "The Acton Health Department handles local matters. For a free walkthrough of your office, call (978) 307-8107."
   }
  ],
- "sources": "Census 2020 (population); USPS (ZIP); Acton Health Department; OSHA 29 CFR 1910.1030 citation data via the service file; 234 CMR 5.05; facility names are market context, not clients."
+ "sources": "Census 2020 (population); USPS (ZIP); Acton Health Department; OSHA 29 CFR 1910.1030 citation data via the service file; 234 CMR 5.05."
 }

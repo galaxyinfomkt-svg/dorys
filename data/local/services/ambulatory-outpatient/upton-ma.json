@@ -14,9 +14,9 @@
     "Procedure lights and equipment booms are handled by gloved hands all day, yet they are often cleaned last and with whatever product is on the cart. That is backward. A light head, its handle and the boom arm carry coatings, gaskets and plastics, and the equipment maker states which chemistries they tolerate. A disinfectant that works well on a stainless counter can craze a polycarbonate lens or leave a film on a painted arm over a few months.",
     "So the first job in a new suite is reading the paperwork, not mixing a bucket. For each overhead item we want three facts on file:",
     [
-      "the manufacturer and model, taken from the plate on the equipment itself;",
-      "the cleaning and disinfection agents the instructions for use permit;",
-      "any part that must never get wet, such as vents, control panels or seams around the lamp housing."
+     "the manufacturer and model, taken from the plate on the equipment itself;",
+     "the cleaning and disinfection agents the instructions for use permit;",
+     "any part that must never get wet, such as vents, control panels or seams around the lamp housing."
     ],
     "Those answers decide the product list for the room. Where the suite's preferred disinfectant is not on the equipment's approved list, we raise it with your infection preventionist before the first night rather than quietly substitute."
    ]
@@ -49,5 +49,5 @@
    "a": "Call (978) 307-8107, Monday through Saturday between 5:00 AM and 7:00 PM. The on-site assessment is free."
   }
  ],
- "sources": "Census 2020 (population, land area); USPS (ZIP); Upton Board of Health; equipment practice per CDC environmental infection control guidance; facility names are market context, not clients."
+ "sources": "Census 2020 (population, land area); USPS (ZIP); Upton Board of Health; equipment practice per CDC environmental infection control guidance."
 }

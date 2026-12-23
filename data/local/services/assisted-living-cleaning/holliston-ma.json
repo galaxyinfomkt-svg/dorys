@@ -1,0 +1,53 @@
+{
+ "meta": "Assisted living cleaning near Holliston, MA: no residence in town, plus who handles blood and body-fluid spills in an apartment and under which rule.",
+ "answer": "Holliston has no assisted living residence on public listings; its healthcare is group-practice medical offices, a pediatric practice, dental offices and physical therapy. The residences that serve Holliston families are in Medway, Millis, Ashland and other neighboring towns. For them, one housekeeping question carries real regulatory weight: who cleans a blood or body-fluid spill, and how.",
+ "sections": [
+  {
+   "heading": "Holliston at a glance",
+   "paragraphs": [
+    "Holliston is a town of 14,996 on 18.6 square miles, ZIP 01746, about 11.5 miles southeast of our Marlborough base. It has no hospital, surgery center or residence for older adults that we could confirm, so this page offers guidance for residences a short drive away rather than a local profile."
+   ]
+  },
+  {
+   "heading": "The rule behind spill cleanup",
+   "paragraphs": [
+    "Cleanup of blood and other potentially infectious material falls under the OSHA bloodborne pathogens standard, 29 CFR 1910.1030. It is not a paperwork rule that only hospitals face. Between October 2024 and September 2025, federal OSHA issued 9 citations under it across 3 inspections of assisted living facilities, and it drew the largest penalty total of any standard cited in the sector over that period."
+   ]
+  },
+  {
+   "heading": "Who does what when it happens",
+   "paragraphs": [
+    "The order matters. If a resident is involved, care staff tend to the resident first. Housekeeping is called to the surface afterward, and the contract should say so. Then a trained housekeeper follows a written sequence:",
+    [
+     "Keep others away from the area and put on gloves, plus eye protection and a gown if splashing is possible.",
+     "Absorb the bulk with pads or a solidifier. Never pick up broken glass or sharps by hand; use tongs or a dustpan.",
+     "Bag the waste following the residence's regulated-waste policy.",
+     "Clean the surface first, then apply an EPA-registered disinfectant with a bloodborne pathogen claim and keep it wet for the full label time.",
+     "Remove gloves, wash hands, and log the time, place and product."
+    ],
+    "In a resident's apartment, carpet and upholstery complicate things. A spill that has soaked into fabric may need more than surface work, and the decision about cleaning or replacing a resident's chair belongs to the residence and the resident."
+   ]
+  },
+  {
+   "heading": "Paperwork worth asking for",
+   "paragraphs": [
+    "The residence keeps its own exposure control plan. From a cleaning vendor, ask for dated bloodborne pathogens training records for each housekeeper assigned, the product list with registration numbers, and the spill log. More on apartment work and outbreaks is on our [assisted living cleaning page](/services/assisted-living-cleaning). Holliston settings we cover are on [our Holliston page](/locations/holliston-ma), and residence pages for [Medway](/services/assisted-living-cleaning/medway-ma) and [Millis](/services/assisted-living-cleaning/millis-ma) are close."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a housekeeper clean a spill before a nurse sees the resident?",
+   "a": "No. The resident comes first. Housekeeping waits until staff have finished with the resident and call them to the area."
+  },
+  {
+   "q": "Does an ordinary disinfectant work on blood?",
+   "a": "Use one whose label lists a bloodborne pathogen claim, on a surface already cleaned of visible material, for the full wet time on that label."
+  },
+  {
+   "q": "Who is the local health contact in Holliston?",
+   "a": "Holliston Health handles local matters. Residences nearby can call (978) 307-8107 for a free on-site assessment."
+  }
+ ],
+ "sources": "29 CFR 1910.1030 and OSHA cited-standard data for assisted living (NAICS 623312); U.S. Census Bureau 2020; USPS (ZIP); public facility listings; Holliston Health page."
+}

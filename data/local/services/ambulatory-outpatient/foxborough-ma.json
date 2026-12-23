@@ -1,0 +1,56 @@
+{
+ "meta": "Day surgery and outpatient cleaning in Foxborough, MA: two separate jobs, the between-case turn and the daily terminal clean, kept apart on paper.",
+ "answer": "Patriot Place in Foxborough holds a large Mass General Brigham outpatient campus with day surgery and diagnostic radiology, plus a second specialty and primary care building next door. Surgery rooms in a campus like that carry two cleaning obligations that are easy to blur: cleaning after every case and terminal cleaning every day. Surveyors check each one on its own.",
+ "sections": [
+  {
+   "heading": "Two questions on the surveyor's worksheet",
+   "paragraphs": [
+    "CMS Exhibit 351, Section IV, splits the work. Item A asks whether the operating room is cleaned and disinfected with an EPA-registered disinfectant after each surgical or invasive procedure. Item B asks whether it is terminally cleaned daily. A 'no' on either one is a deficient practice, and doing the first well does not answer the second.",
+    "Inside a day surgery suite at Patriot Place, specialties as different as orthopedic surgery and dermatology can share the same building, so the soil load and the equipment in each room vary. The cleaning plan should follow the room, not a generic list."
+   ]
+  },
+  {
+   "heading": "What each job covers",
+   "paragraphs": [
+    "After each case, usually done by the perioperative team:",
+    [
+     "Horizontal and contact surfaces near the patient: table, arm boards, positioning aids.",
+     "Light handles and anything the team touched during the case.",
+     "The floor in the contaminated zone around the table.",
+     "Waste and linen out of the room."
+    ],
+    "Once a day after the last case, the terminal clean adds:",
+    [
+     "The full floor, including under fixed and heavy equipment.",
+     "Walls where soiled, ceiling-mounted fixtures and booms.",
+     "Casework, storage surfaces and cabinet fronts.",
+     "Anesthesia machine and cart exteriors, monitors, cables and IV poles from top to base.",
+     "Kick buckets, step stools and the scrub sink handles outside the room."
+    ],
+    "The terminal clean is where a contracted environmental crew usually fits. It runs in the evening, after the center's last case, so the start time follows the surgical schedule rather than a fixed clock."
+   ]
+  },
+  {
+   "heading": "Keeping the record honest",
+   "paragraphs": [
+    "Write the two jobs on separate logs. A between-case log signed by clinical staff and a terminal log signed by whoever did the terminal clean make it plain to a reader which obligation was met and by whom. Merged logs are how a center ends up unable to prove either one.",
+    "Foxborough is 25.2 miles southeast of our Marlborough base. The surveyor questions behind this split, and the rest of the ambulatory scope, are explained on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other healthcare settings in town, visit [our Foxborough page](/locations/foxborough-ma); suites in [Walpole](/services/ambulatory-outpatient/walpole-ma) and [Sharon](/services/ambulatory-outpatient/sharon-ma) are close."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the same person do the between-case turn and the terminal clean?",
+   "a": "They can, but the two are still recorded separately, because a surveyor reads them as two separate obligations."
+  },
+  {
+   "q": "What if our last case runs late on a given night?",
+   "a": "The terminal clean starts when the room is released, so the schedule in the contract should name how a late finish is handled instead of assuming a fixed hour."
+  },
+  {
+   "q": "Who is the local health contact, and how do we book a walkthrough?",
+   "a": "The Foxborough Board of Health is the town contact. For a free on-site assessment, call (978) 307-8107."
+  }
+ ],
+ "sources": "Mass General Brigham public listings for 20 and 22 Patriot Place; CMS Exhibit 351 Section IV items A and B; Foxborough Board of Health page."
+}

@@ -52,6 +52,9 @@
    "a": "The Malden Board of Health. For a free on-site assessment of your space, call (978) 307-8107."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Guidelines for Environmental Infection Control in Health-Care Facilities; Malden Board of Health; facilities named are market context, not customers.",
- "derived": {"13,253": "66,263 residents / 5.0 sq mi land area", "13253": "66263 / 5.0"}
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Guidelines for Environmental Infection Control in Health-Care Facilities; Malden Board of Health; facilities named are, not customers.",
+ "derived": {
+  "13,253": "66,263 residents / 5.0 sq mi land area",
+  "13253": "66263 / 5.0"
+ }
 }

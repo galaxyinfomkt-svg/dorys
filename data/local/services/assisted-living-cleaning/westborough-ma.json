@@ -1,0 +1,58 @@
+{
+ "meta": "Assisted living cleaning for Westborough, MA: writing the environmental annex to a residence's communicable disease plan, before an outbreak starts.",
+ "answer": "Westborough's inpatient care is rehabilitation and behavioral health, and we have not verified an assisted living residence in town, so residences serving Westborough families are mostly in Northborough, Hopkinton and Grafton. For any of them, the cleaning document worth reviewing is the environmental section of the communicable disease plan that Massachusetts requires every residence to keep.",
+ "sections": [
+  {
+   "heading": "The medical picture in Westborough",
+   "paragraphs": [
+    "Westborough has 21,567 residents across three ZIP codes, 01580, 01581 and 01582. Its two operating hospitals are Whittier Rehabilitation Hospital, which includes a long-term acute care unit, and Westborough Behavioral Healthcare Hospital. Reliant Medical Group runs a large multi-specialty building in town. None of these is senior housing, so the guidance below is for residences in the area and the families comparing them."
+   ]
+  },
+  {
+   "heading": "What the regulation asks for",
+   "paragraphs": [
+    "651 CMR 12.04(12) requires each Massachusetts assisted living residence to have an adequate plan to prevent and limit the spread of communicable disease, following universal-precautions principles based on state public health guidance. The plan belongs to the residence. Housekeeping supplies one piece of it: how the building's surfaces are cleaned in ordinary weeks, and what changes when illness arrives."
+   ]
+  },
+  {
+   "heading": "Contents of a workable environmental annex",
+   "paragraphs": [
+    [
+     "Product list: each disinfectant by name, EPA registration number and label wet time, with Safety Data Sheets attached.",
+     "Outbreak product: which product is used when norovirus or another hard-to-kill organism is suspected, since many routine disinfectants do not carry that claim.",
+     "Escalated frequency: how often handrails, elevator buttons, dining chairs and shared restrooms are wiped once the residence declares an outbreak.",
+     "Equipment by wing: carts, mop heads and cloths assigned to one area so they do not travel from an affected floor to an unaffected one.",
+     "Order of work: unaffected areas first, affected areas last, never the reverse.",
+     "Trigger and stand-down: who declares the escalated schedule, and who ends it."
+    ]
+   ]
+  },
+  {
+   "heading": "Where plans usually break",
+   "paragraphs": [
+    "The weak point is rarely the document. It is the gap between a plan on file and what happens on the second night of an outbreak, when the regular housekeeper is out sick and a replacement does not know which cart belongs to which wing. Ask any vendor how the annex is taught to staff who cover shifts, and whether the outbreak product is stocked before it is needed rather than ordered once symptoms appear."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "Our full approach is on the [assisted living cleaning page](/services/assisted-living-cleaning), and Westborough's hospitals and outpatient settings are on [our Westborough page](/locations/westborough-ma). Nearby residences are discussed under [Northborough](/services/assisted-living-cleaning/northborough-ma) and [Grafton](/services/assisted-living-cleaning/grafton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does housekeeping decide when an outbreak schedule starts?",
+   "a": "No. The residence declares it under its own plan. Housekeeping follows the escalated schedule that was agreed in advance and records what was done."
+  },
+  {
+   "q": "Why assign carts to a single wing?",
+   "a": "A cart that moves from an affected floor to a clean one can carry the problem with it. Keeping equipment in one area is a low-cost way to stop that."
+  },
+  {
+   "q": "Who handles public health locally in Westborough?",
+   "a": "The Westborough Board of Health and Public Health Department. Assisted living certification is held by the Massachusetts Executive Office of Elder Affairs."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); 651 CMR 12.04(12); Westborough Public Health Department; facility names are local context only."
+}

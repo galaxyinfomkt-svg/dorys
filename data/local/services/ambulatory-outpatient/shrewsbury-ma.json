@@ -1,55 +1,55 @@
 {
-  "meta": "Surgery center cleaning in Shrewsbury, MA: how a two-person crew sequences a terminal clean so every surface stays wet for its full contact time.",
-  "answer": "Shrewsbury (ZIPs 01545 and 01546) has a freestanding ambulatory surgery center on record. For that kind of facility the terminal clean is less a question of effort than of choreography: two people working a room in a set pattern so disinfectant goes on early, stays wet for its label time and is never wiped dry to save a minute.",
-  "sections": [
-    {
-      "heading": "Surgery without a hospital",
-      "paragraphs": [
-        "Shrewsbury has 38,325 residents on 20.7 square miles and sits about 9.3 miles southwest of our Marlborough base. There is no hospital in town; directories that place the UMass Memorial Memorial Campus here are wrong, since that campus is in Worcester. What the town does have is The Surgery Center at Shrewsbury, an outpatient imaging site and offices tied to UMass Memorial Health, Reliant Medical Group and Shields Health Care Group.",
-        "A surgery center that bills Medicare lives under the CMS conditions for ambulatory surgical centers, and the surveyor worksheet asks separately about cleaning after each procedure and the daily terminal clean."
-      ]
-    },
-    {
-      "heading": "The problem a single cleaner cannot solve",
-      "paragraphs": [
-        "Label contact time is fixed by the product. One person working alone tends to wipe the table, move to the lights, return to the table and find it already dry, then either re-wet it or quietly count it as done. The second habit is the one that turns into a citation, because a surface that dried short of its label time was never disinfected.",
-        "Two people working the room with a plan remove most of that pressure. The point is not speed. It is that wetting and wiping stop competing for the same pair of hands."
-      ]
-    },
-    {
-      "heading": "A two-person pattern for one operating room",
-      "paragraphs": [
-        [
-          "Lead enters first, clears general waste and linen bags, and wets the high surfaces: light heads, boom arms, equipment tops.",
-          "Second follows clockwise at table height: table, arm boards, positioning aids, anesthesia cart exterior, monitors and cables.",
-          "Lead returns to high surfaces only after their label time has passed, then works down walls where soiled and the casework.",
-          "Second takes kick buckets, step stools and IV pole bases.",
-          "Both finish the entire floor together, from the far wall toward the door, including under the table.",
-          "Lead signs the completion record for the room, with the product and its contact time written on it."
-        ],
-        "Products are chosen before the contract so their label time fits a realistic night, and checked against the table and equipment makers' instructions for finish compatibility."
-      ]
-    },
-    {
-      "heading": "Further reading and nearby",
-      "paragraphs": [
-        "The CMS questions, spill procedure and full document set are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For every setting we serve here, see [Shrewsbury services](/locations/shrewsbury-ma). Suites in [Westborough](/services/ambulatory-outpatient/westborough-ma) and [Worcester](/services/ambulatory-outpatient/worcester-ma) share the route."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Does a two-person crew mean the room is done in half the time?",
-      "a": "Not exactly. The gain is that no surface has to be rushed. Total time depends on the room, the equipment and the product's label contact time."
-    },
-    {
-      "q": "Can the same pattern work with three rooms on one night?",
-      "a": "Yes. The pair moves room to room, and the lead can start wetting the next room's high surfaces while the second finishes a floor."
-    },
-    {
-      "q": "Who is the local contact, and how do we start?",
-      "a": "The Shrewsbury Board of Health handles town matters; clinic licensure sits with the state under 105 CMR 140. Call (978) 307-8107 for a free on-site assessment."
-    }
-  ],
-  "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); public facility listings (market context, not clients); CMS Exhibit 351; Shrewsbury Board of Health."
+ "meta": "Surgery center cleaning in Shrewsbury, MA: how a two-person crew sequences a terminal clean so every surface stays wet for its full contact time.",
+ "answer": "Shrewsbury (ZIPs 01545 and 01546) has a freestanding ambulatory surgery center on record. For that kind of facility the terminal clean is less a question of effort than of choreography: two people working a room in a set pattern so disinfectant goes on early, stays wet for its label time and is never wiped dry to save a minute.",
+ "sections": [
+  {
+   "heading": "Surgery without a hospital",
+   "paragraphs": [
+    "Shrewsbury has 38,325 residents on 20.7 square miles and sits about 9.3 miles southwest of our Marlborough base. There is no hospital in town; directories that place the UMass Memorial Memorial Campus here are wrong, since that campus is in Worcester. What the town does have is The Surgery Center at Shrewsbury, an outpatient imaging site and offices tied to UMass Memorial Health, Reliant Medical Group and Shields Health Care Group.",
+    "A surgery center that bills Medicare lives under the CMS conditions for ambulatory surgical centers, and the surveyor worksheet asks separately about cleaning after each procedure and the daily terminal clean."
+   ]
+  },
+  {
+   "heading": "The problem a single cleaner cannot solve",
+   "paragraphs": [
+    "Label contact time is fixed by the product. One person working alone tends to wipe the table, move to the lights, return to the table and find it already dry, then either re-wet it or quietly count it as done. The second habit is the one that turns into a citation, because a surface that dried short of its label time was never disinfected.",
+    "Two people working the room with a plan remove most of that pressure. The point is not speed. It is that wetting and wiping stop competing for the same pair of hands."
+   ]
+  },
+  {
+   "heading": "A two-person pattern for one operating room",
+   "paragraphs": [
+    [
+     "Lead enters first, clears general waste and linen bags, and wets the high surfaces: light heads, boom arms, equipment tops.",
+     "Second follows clockwise at table height: table, arm boards, positioning aids, anesthesia cart exterior, monitors and cables.",
+     "Lead returns to high surfaces only after their label time has passed, then works down walls where soiled and the casework.",
+     "Second takes kick buckets, step stools and IV pole bases.",
+     "Both finish the entire floor together, from the far wall toward the door, including under the table.",
+     "Lead signs the completion record for the room, with the product and its contact time written on it."
+    ],
+    "Products are chosen before the contract so their label time fits a realistic night, and checked against the table and equipment makers' instructions for finish compatibility."
+   ]
+  },
+  {
+   "heading": "Further reading and nearby",
+   "paragraphs": [
+    "The CMS questions, spill procedure and full document set are on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For every setting we serve here, see [Shrewsbury services](/locations/shrewsbury-ma). Suites in [Westborough](/services/ambulatory-outpatient/westborough-ma) and [Worcester](/services/ambulatory-outpatient/worcester-ma) share the route."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does a two-person crew mean the room is done in half the time?",
+   "a": "Not exactly. The gain is that no surface has to be rushed. Total time depends on the room, the equipment and the product's label contact time."
+  },
+  {
+   "q": "Can the same pattern work with three rooms on one night?",
+   "a": "Yes. The pair moves room to room, and the lead can start wetting the next room's high surfaces while the second finishes a floor."
+  },
+  {
+   "q": "Who is the local contact, and how do we start?",
+   "a": "The Shrewsbury Board of Health handles town matters; clinic licensure sits with the state under 105 CMR 140. Call (978) 307-8107 for a free on-site assessment."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); public facility listings; CMS Exhibit 351; Shrewsbury Board of Health."
 }

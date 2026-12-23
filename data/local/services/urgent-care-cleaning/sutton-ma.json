@@ -1,0 +1,58 @@
+{
+ "meta": "Sutton, MA urgent care cleaning: chemical storage, labeled bottles and an SDS binder that hold up to a survey, plus an address trap to avoid on paperwork.",
+ "answer": "Sutton has a ConvenientMD Urgent Care on its list of care sites, alongside a Fresenius dialysis center, a UMass Memorial primary care office and two dental practices. For a walk-in clinic here, one of the most fixable survey problems has nothing to do with wiping: it is how cleaning chemicals are stored, labeled and documented. Dory's Cleaning Services is about 18 miles northeast, in Marlborough.",
+ "sections": [
+  {
+   "heading": "Sutton's care sites, and an address that misleads",
+   "paragraphs": [
+    "The town covers 32.4 rural square miles with 9,357 residents and one ZIP, 01590. Its care list is short but mixed: walk-in care, dialysis, primary care with UMass Memorial Medical Group, Pleasant Valley Dentistry, and Sutton Children's Dentistry and Orthodontics. We name them to describe the town, nothing more.",
+    "One detail matters for anyone writing a contract here. The Fresenius Kidney Care site sits at a Sutton address but is branded Oxford on the operator's own website. Mailing names and municipal lines do not always agree in this part of the state, so every scope, certificate request and log header should carry the street address and the town the building actually stands in, and your Sutton Board of Health contact should match it."
+   ]
+  },
+  {
+   "heading": "The chemical finding nobody expects",
+   "paragraphs": [
+    "Joint Commission names hazardous chemical risk among its top five Environment of Care opportunities (EC.02.02.01 EP 5). In practice the surveyor writes up three ordinary sights: a housekeeping cart left alone in a patient corridor, a spray bottle with no label, and a chemical closet anyone can open. All three are cleaning habits, which means all three can be written out of the scope.",
+    [
+     "Every secondary bottle carries the product name and hazard label, and is refilled only from its own concentrate.",
+     "The cart is never left unattended where patients walk; if the attendant steps into a room, the cart goes in or the chemicals lock.",
+     "Concentrates and refills live in a locked closet, off the floor and away from clean supplies.",
+     "The Safety Data Sheet binder matches what is actually on the shelf, product for product."
+    ]
+   ]
+  },
+  {
+   "heading": "Why storage and wet time are linked",
+   "paragraphs": [
+    "A disinfectant mixed by eye, or decanted into an old bottle, may not deliver the kill claim on its label in the time the label states. That is the same Joint Commission concern that shows up as incorrect low-level disinfection in exam rooms. Ready-to-use products remove the mixing step entirely, and for a walk-in that turns rooms quickly, they also make the label wet time easier to trust."
+   ]
+  },
+  {
+   "heading": "Winter at 668 feet",
+   "paragraphs": [
+    "NOAA normals show about 137 frost nights a year in Sutton, ranging from 116 to 157, so ice-melt is on the shelf for months. Ice-melt is a chemical too: store it away from disinfectants, keep its label and SDS with the others, and keep open bags out of the vestibule where patients wait."
+   ]
+  },
+  {
+   "heading": "Next pages",
+   "paragraphs": [
+    "Our [urgent care cleaning page](/services/urgent-care-cleaning) carries the full protocol. The dialysis, dental and primary care settings are on [Sutton](/locations/sutton-ma); walk-in pages for [Millbury](/services/urgent-care-cleaning/millbury-ma) and [Oxford](/services/urgent-care-cleaning/oxford-ma) cover the neighboring towns."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should the cleaning vendor's chemicals be stored in our building?",
+   "a": "Usually, yes, in a locked space you assign. The scope should say where, who holds the key, and that the SDS for each product is kept in your binder, not only the vendor's."
+  },
+  {
+   "q": "Can we use our own disinfectant instead of the vendor's?",
+   "a": "Often that is the cleaner arrangement, since your clinical staff already know its label time. Either way, one product list should cover everyone who wipes a surface in the clinic."
+  },
+  {
+   "q": "What does the assessment cover?",
+   "a": "A walk through the clinic, its storage and its room turns, followed by a written scope. It is free; call (978) 307-8107, Monday to Saturday."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS; NOAA RCC-ACIS 1991-2020 normals; USGS elevation; Joint Commission EC.02.02.01 and IC.02.02.01; Sutton Board of Health."
+}

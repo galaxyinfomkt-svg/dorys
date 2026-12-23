@@ -1,0 +1,58 @@
+{
+ "meta": "Dental office cleaning in Framingham, MA: where general trash ends and regulated waste, sharps and amalgam begin in an evening clean.",
+ "answer": "Framingham is a city of 72,362 residents with a community hospital and a long band of medical offices along Route 9. In a Framingham dental office, the line a cleaning crew must never blur is the one between ordinary trash and regulated waste, because a blood-soaked gauze in the wrong bag is a finding waiting to happen.",
+ "sections": [
+  {
+   "heading": "The local setting",
+   "paragraphs": [
+    "Framingham Union Hospital, part of MetroWest Medical Center, anchors the city's healthcare, and medical offices cluster along Route 9. Two general practices in the city, Framingham Family Dental Care and JNL Family Dental, illustrate the mix of independent offices here. Framingham spans five ZIP codes and sits 6.5 miles southeast of our Marlborough base, next to Natick, Ashland and Southborough."
+   ]
+  },
+  {
+   "heading": "Four streams, four owners",
+   "paragraphs": [
+    "A dental office produces several kinds of waste, and each has its own container and its own handler:",
+    [
+     "General trash: paper, packaging, breakroom waste. Emptied by the cleaning crew.",
+     "Regulated medical waste: blood-soaked gauze, extracted teeth and similar items, in a leak-resistant biohazard bag. Collected by the practice's medical-waste hauler.",
+     "Sharps: needles, blades and wires, in a labelled puncture-resistant container. Closed and handed over by clinical staff.",
+     "Amalgam waste: handled under the practice's own waste arrangement with its hauler. Never touched by housekeeping."
+    ],
+    "A CDC dental finding describes exactly the failure to avoid: blood-soaked gauze and extracted teeth in ordinary trash, or sharps outside a proper container. OSHA's bloodborne pathogens standard addresses the same thing at 29 CFR 1910.1030(d)(4)(iii)."
+   ]
+  },
+  {
+   "heading": "What the crew does when something is in the wrong bin",
+   "paragraphs": [
+    "Someone eventually drops gauze into the operatory wastebasket at the end of a long day. The crew should not sort through the bag. The safe response is to leave the bag tied and in place, mark it, and write it on the evening log for the office manager. The same applies to a sharps container that is past its fill line: it is reported, not pressed down or emptied."
+   ]
+  },
+  {
+   "heading": "Bins, liners and floors",
+   "paragraphs": [
+    "General-trash bins in operatories are wiped inside and out on a regular cycle, because spatter reaches them like any other nearby surface. Liners go in with the bin dry. Floors under and behind waste containers get the same damp-mop pass as the rest of the room, working from the back of the operatory toward the door."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "The full operatory protocol is on our [dental office cleaning page](/services/dental-office-cleaning), and the other healthcare settings in the city are on [our Framingham page](/locations/framingham-ma). Nearby practices are discussed under [Natick](/services/dental-office-cleaning/natick-ma) and [Ashland](/services/dental-office-cleaning/ashland-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will the cleaning crew take our biohazard bags out?",
+   "a": "It should not. Regulated medical waste stays in the practice's own system and goes with its medical-waste hauler, with the paperwork that hauler provides."
+  },
+  {
+   "q": "What if the crew finds a needle on the floor?",
+   "a": "It should not be picked up by hand. The crew leaves it, guards the spot if needed and calls the office contact so clinical staff can remove it into a sharps container."
+  },
+  {
+   "q": "Who handles public health locally in Framingham?",
+   "a": "Framingham Public Health. Dental practices themselves are regulated by the Massachusetts Board of Registration in Dentistry."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); CDC environmental infection prevention guidance for dental settings; OSHA 29 CFR 1910.1030; Framingham Public Health."
+}

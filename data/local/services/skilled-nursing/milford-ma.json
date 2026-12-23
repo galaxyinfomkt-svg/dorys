@@ -1,0 +1,60 @@
+{
+ "meta": "Nursing home floor care near Milford, MA: damp-mopping corridors without creating a fall, signage before the mop, and a dry path along the rail.",
+ "answer": "A wet corridor is one of the few ways a housekeeper can directly hurt a resident. For skilled nursing operators around Milford, Dory's Cleaning Services, 13 miles north in Marlborough, lays out here how floor cleaning should be planned so that residents with walkers, wheelchairs and unsteady balance always have a dry way through.",
+ "sections": [
+  {
+   "heading": "Milford's healthcare, and its gap",
+   "paragraphs": [
+    "Milford has 30,379 residents on 14.8 square miles. Since the October 2024 acquisition its hospital is formally UMass Memorial Health Milford Regional Medical Center, an acute care community hospital, and the Dana-Farber Brigham Cancer Center at Milford Regional operates beside it. No skilled nursing facility is listed for Milford itself, so a family needing one looks to Hopedale, Holliston, Upton or another nearby town.",
+    "The weather adds to the floor problem. NOAA normals give the town center roughly 50 inches of precipitation a year, and every wet day brings water across the lobby."
+   ]
+  },
+  {
+   "heading": "Sign first, then mop",
+   "paragraphs": [
+    "The order matters. The wet-floor sign goes down before the mop touches the floor, at both ends of the section being cleaned, and it comes up only when the floor is dry to the touch, not when the housekeeper moves on. A sign left out all day teaches residents and staff to ignore it, which defeats the purpose."
+   ]
+  },
+  {
+   "heading": "Half a corridor at a time",
+   "paragraphs": [
+    "Corridors in a nursing home are walked constantly, often by residents holding the handrail. Cleaning the full width at once forces them off the rail. The safer method:",
+    [
+     "Mop one side of the corridor, leaving the handrail side dry, then return for the other half once the first is dry.",
+     "Use a damp mop, wrung well, rather than a wet one, so drying time stays short.",
+     "Avoid the busiest windows, such as the walk to meals, for any corridor near the dining room.",
+     "Keep entrance mats changed on wet days so water stops at the door instead of the first hallway.",
+     "In resident rooms, finish the floor last and tell the resident before they stand."
+    ],
+    "Residents on fall precautions should be known to the housekeeping staff on that unit. Nursing can flag them without sharing anything clinical."
+   ]
+  },
+  {
+   "heading": "Spills and incontinence",
+   "paragraphs": [
+    "Unplanned wet spots cause more falls than planned mopping. The scope should say who responds to a spill or incontinence episode in a corridor or common room, how fast it is reported, and that the area is signed immediately even before cleaning starts. Those cleanups also belong on the log, because repeated spills in one spot can point to a care or equipment issue nursing should see."
+   ]
+  },
+  {
+   "heading": "More pages",
+   "paragraphs": [
+    "Disinfection, outbreak and survey detail is on the [long-term care cleaning service page](/services/skilled-nursing). Other services in town are on [Milford healthcare cleaning](/locations/milford-ma), and operators nearby can read the [Hopedale](/services/skilled-nursing/hopedale-ma) or [Holliston](/services/skilled-nursing/holliston-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should corridors be mopped at night to avoid residents?",
+   "a": "Coverage is usually during day shift, when rooms are accessible, so corridors are done in halves at quieter times. Night work is possible if your schedule allows it, and the plan should say so."
+  },
+  {
+   "q": "Who in Milford handles local health questions?",
+   "a": "The Milford Health Department. Nursing homes are surveyed by the Massachusetts Department of Public Health and against CMS requirements."
+  },
+  {
+   "q": "How do we get a floor plan reviewed for fall risk?",
+   "a": "Book the free on-site assessment at (978) 307-8107 and walk the corridors together, including the entrance and dining routes."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; NOAA RCC-ACIS climate normals 1991-2020; UMass Memorial Health Milford Regional Medical Center name change, October 2024; Milford Health Department."
+}

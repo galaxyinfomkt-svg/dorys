@@ -32,11 +32,11 @@
    "paragraphs": [
     "The paper set should include, at minimum:",
     [
-      "A terminal-cleaning checklist for each procedure room, signed nightly.",
-      "A product list with EPA registration numbers and label contact times.",
-      "Safety Data Sheets for every product on the cart.",
-      "Dated training records for each cleaner, since CMS Exhibit 351 lists cleaning staff as a training category.",
-      "Fluorescent-marker or ATP results, if you want an objective check alongside the signatures."
+     "A terminal-cleaning checklist for each procedure room, signed nightly.",
+     "A product list with EPA registration numbers and label contact times.",
+     "Safety Data Sheets for every product on the cart.",
+     "Dated training records for each cleaner, since CMS Exhibit 351 lists cleaning staff as a training category.",
+     "Fluorescent-marker or ATP results, if you want an objective check alongside the signatures."
     ],
     "On quality, a good answer describes a recheck that can fail: a supervisor inspecting named surfaces, misses recorded and corrected. A vendor that reports no misses at all is usually not looking.",
     "Our own answers are laid out on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town see [our Needham page](/locations/needham-ma); suites in [Wellesley](/services/ambulatory-outpatient/wellesley-ma) and [Dedham](/services/ambulatory-outpatient/dedham-ma) are a short drive away."
@@ -57,5 +57,5 @@
    "a": "Needham Public Health is the municipal contact. Call (978) 307-8107 to book the free on-site assessment."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population); town facility research (market context, not clients); CMS Exhibit 351; CDC Infection Prevention Checklist for Outpatient Settings; Needham Public Health page."
+ "sources": "U.S. Census Bureau 2020 (population); town facility research; CMS Exhibit 351; CDC Infection Prevention Checklist for Outpatient Settings; Needham Public Health page."
 }

@@ -19,9 +19,9 @@
    "heading": "Three layers of checking",
    "paragraphs": [
     [
-      "A checklist that names surfaces, not rooms. 'Procedure room 2 done' proves little. 'Anesthesia cart drawer pulls, light handles, table controls, kick bucket, floor under table' gives a reviewer something to inspect.",
-      "A supervisor recheck on a sample of rooms against that same list, with each miss recorded, corrected and checked again.",
-      "An objective test when you want one: fluorescent marker placed on surfaces before the clean and read under UV light afterward, or ATP swabs that give a reading per surface."
+     "A checklist that names surfaces, not rooms. 'Procedure room 2 done' proves little. 'Anesthesia cart drawer pulls, light handles, table controls, kick bucket, floor under table' gives a reviewer something to inspect.",
+     "A supervisor recheck on a sample of rooms against that same list, with each miss recorded, corrected and checked again.",
+     "An objective test when you want one: fluorescent marker placed on surfaces before the clean and read under UV light afterward, or ATP swabs that give a reading per surface."
     ],
     "The value is in the trend, not in a single good night. Results grouped by month and by surface show which items slip, so training goes where the misses are. A program that finds and fixes its own gaps reads better to a surveyor than one that never reports a miss."
    ]
@@ -48,5 +48,5 @@
    "a": "The Clinton Board of Health handles municipal matters; clinic licensure sits with the Massachusetts Department of Public Health. Book the free on-site assessment at (978) 307-8107."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population, land area); town facility research (market context, not clients); CMS Exhibit 351; Clinton Board of Health page."
+ "sources": "U.S. Census Bureau 2020 (population, land area); town facility research; CMS Exhibit 351; Clinton Board of Health page."
 }

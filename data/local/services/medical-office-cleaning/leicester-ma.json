@@ -1,55 +1,55 @@
 {
-  "meta": "Medical office cleaning in Leicester, MA: what a small practice should put in its scope, from the trash bins OSHA expects decontaminated to the evening log.",
-  "answer": "Leicester's listed healthcare is a long-term acute care hospital, a dental office and a physical therapy clinic, with no standalone physician practice in our town profile. If you run or are opening a primary care or specialty office in ZIP 01524, Dory's Cleaning Services can build the cleaning scope from Marlborough, 19.8 miles east, and this page covers the parts small practices most often miss.",
-  "sections": [
-    {
-      "heading": "Who this page is for",
-      "paragraphs": [
-        "The largest healthcare site in Leicester is the Vibra Hospital of Western Massachusetts central campus, a long-term acute care hospital, along with Innovate Dental and Bay State Physical Therapy. A doctor opening a suite here, or a practice manager whose group is adding a Leicester location, is the reader we have in mind.",
-        "Small offices share a pattern. The same two or three staff check patients in, room them, draw blood and close up at night. Cleaning tasks slide into whoever has a minute, and the OSHA paperwork is the last thing anyone writes."
-      ]
-    },
-    {
-      "heading": "The bins nobody cleans",
-      "paragraphs": [
-        "Changing a trash liner is not the same as decontaminating the can. OSHA's bloodborne pathogens standard, at 29 CFR 1910.1030(d)(4)(ii)(C), expects bins, pails and similar receptacles likely to become contaminated to be inspected and decontaminated on a regular schedule, and cleaned at once when visibly soiled. In a small practice the exam-room step can and the lab-area bin are the usual offenders.",
-        "Put receptacle cleaning on a named interval in the written schedule. Ask the vendor how a soiled can is pulled out of use and cleaned that same visit."
-      ]
-    },
-    {
-      "heading": "A sensible order of work",
-      "paragraphs": [
-        "An evening visit in a compact office should still move from clean to dirty, so the cloth that touched a toilet never reaches an exam table:",
-        [
-          "Offices and consult room: desks, phones, door hardware.",
-          "Exam rooms: clean visible soil first, then disinfect the table, stool, counters, sink and switches, keeping each surface wet for the full label time.",
-          "Reception: check-in counter, sign-in tablet, pens, payment terminal, waiting-room chair arms.",
-          "Restrooms and soiled utility last, with cloths of a different color.",
-          "Floors: damp-mop hard floors, HEPA vacuum any carpet."
-        ],
-        "Sharps containers and red-bag waste stay with your staff and your medical waste hauler. The cleaner's job is to report a container near its fill line and keep the area around it clean."
-      ]
-    },
-    {
-      "heading": "Links for Leicester practices",
-      "paragraphs": [
-        "Our [medical office cleaning page](/services/medical-office-cleaning) holds the full protocol and the CDC outpatient checklist items behind it. For dental and other healthcare settings in town, see [Leicester](/locations/leicester-ma). Groups with offices in neighboring towns may also want our [Spencer](/services/medical-office-cleaning/spencer-ma) and [Auburn](/services/medical-office-cleaning/auburn-ma) pages."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "We are a two-room practice. Is a written cleaning schedule really required for us?",
-      "a": "Yes. 29 CFR 1910.1030(d)(4)(i) applies to any employer with occupational exposure to blood, regardless of size. The schedule can be short, but it has to name the method and frequency for each area and surface type."
-    },
-    {
-      "q": "Who is the local contact for environmental-health questions?",
-      "a": "The Leicester Health Department. Clinic licensure, where it applies, sits with the Massachusetts Department of Public Health under 105 CMR 140."
-    },
-    {
-      "q": "What does the first step cost us?",
-      "a": "Nothing. The on-site assessment is free. Call (978) 307-8107, and have your current disinfectant and any between-patient routine on hand so the scope fits what your staff already do."
-    }
-  ],
-  "sources": "USPS (ZIP); Leicester Health Department page; OSHA 29 CFR 1910.1030; CDC Infection Prevention Checklist for Outpatient Settings; facility names are market context, not clients."
+ "meta": "Medical office cleaning in Leicester, MA: what a small practice should put in its scope, from the trash bins OSHA expects decontaminated to the evening log.",
+ "answer": "Leicester's listed healthcare is a long-term acute care hospital, a dental office and a physical therapy clinic, with no standalone physician practice in our town profile. If you run or are opening a primary care or specialty office in ZIP 01524, Dory's Cleaning Services can build the cleaning scope from Marlborough, 19.8 miles east, and this page covers the parts small practices most often miss.",
+ "sections": [
+  {
+   "heading": "Who this page is for",
+   "paragraphs": [
+    "The largest healthcare site in Leicester is the Vibra Hospital of Western Massachusetts central campus, a long-term acute care hospital, along with Innovate Dental and Bay State Physical Therapy. A doctor opening a suite here, or a practice manager whose group is adding a Leicester location, is the reader we have in mind.",
+    "Small offices share a pattern. The same two or three staff check patients in, room them, draw blood and close up at night. Cleaning tasks slide into whoever has a minute, and the OSHA paperwork is the last thing anyone writes."
+   ]
+  },
+  {
+   "heading": "The bins nobody cleans",
+   "paragraphs": [
+    "Changing a trash liner is not the same as decontaminating the can. OSHA's bloodborne pathogens standard, at 29 CFR 1910.1030(d)(4)(ii)(C), expects bins, pails and similar receptacles likely to become contaminated to be inspected and decontaminated on a regular schedule, and cleaned at once when visibly soiled. In a small practice the exam-room step can and the lab-area bin are the usual offenders.",
+    "Put receptacle cleaning on a named interval in the written schedule. Ask the vendor how a soiled can is pulled out of use and cleaned that same visit."
+   ]
+  },
+  {
+   "heading": "A sensible order of work",
+   "paragraphs": [
+    "An evening visit in a compact office should still move from clean to dirty, so the cloth that touched a toilet never reaches an exam table:",
+    [
+     "Offices and consult room: desks, phones, door hardware.",
+     "Exam rooms: clean visible soil first, then disinfect the table, stool, counters, sink and switches, keeping each surface wet for the full label time.",
+     "Reception: check-in counter, sign-in tablet, pens, payment terminal, waiting-room chair arms.",
+     "Restrooms and soiled utility last, with cloths of a different color.",
+     "Floors: damp-mop hard floors, HEPA vacuum any carpet."
+    ],
+    "Sharps containers and red-bag waste stay with your staff and your medical waste hauler. The cleaner's job is to report a container near its fill line and keep the area around it clean."
+   ]
+  },
+  {
+   "heading": "Links for Leicester practices",
+   "paragraphs": [
+    "Our [medical office cleaning page](/services/medical-office-cleaning) holds the full protocol and the CDC outpatient checklist items behind it. For dental and other healthcare settings in town, see [Leicester](/locations/leicester-ma). Groups with offices in neighboring towns may also want our [Spencer](/services/medical-office-cleaning/spencer-ma) and [Auburn](/services/medical-office-cleaning/auburn-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We are a two-room practice. Is a written cleaning schedule really required for us?",
+   "a": "Yes. 29 CFR 1910.1030(d)(4)(i) applies to any employer with occupational exposure to blood, regardless of size. The schedule can be short, but it has to name the method and frequency for each area and surface type."
+  },
+  {
+   "q": "Who is the local contact for environmental-health questions?",
+   "a": "The Leicester Health Department. Clinic licensure, where it applies, sits with the Massachusetts Department of Public Health under 105 CMR 140."
+  },
+  {
+   "q": "What does the first step cost us?",
+   "a": "Nothing. The on-site assessment is free. Call (978) 307-8107, and have your current disinfectant and any between-patient routine on hand so the scope fits what your staff already do."
+  }
+ ],
+ "sources": "USPS (ZIP); Leicester Health Department page; OSHA 29 CFR 1910.1030; CDC Infection Prevention Checklist for Outpatient Settings."
 }

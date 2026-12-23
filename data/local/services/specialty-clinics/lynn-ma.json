@@ -1,0 +1,53 @@
+{
+ "meta": "Specialty clinic cleaning in Lynn, MA: keeping clean supply and soiled holding apart, and cleaning around the reprocessing sink without touching scopes.",
+ "answer": "Lynn's specialty care happens in outpatient centers and medical offices, since the city of 101,253 people has no general acute care hospital. In those suites the cleaning question that trips up most practices is not the exam room but the back corridor: where soiled items wait, where clean stock sits, and who cleans the room where instruments are reprocessed. Dory's Cleaning Services serves Lynn's six ZIP codes, 01901 to 01910, from Marlborough.",
+ "sections": [
+  {
+   "heading": "The outpatient shape of Lynn",
+   "paragraphs": [
+    "The city's healthcare listings include the Mass General Brigham Healthcare Center in Lynn, the Spaulding outpatient rehabilitation center, BayRidge Hospital for inpatient psychiatric care, and dental and physical therapy offices. General acute care for Lynn residents is in neighboring Salem. Specialists practicing near the outpatient center, often in multi-tenant buildings, run compact suites where storage space is tight, and tight storage is where licensure problems start."
+   ]
+  },
+  {
+   "heading": "Clean and soiled must not share a shelf",
+   "paragraphs": [
+    "Massachusetts clinic licensure, 105 CMR 140.204, expects clean supply storage to be separate from soiled holding, and a soiled workroom to have a work counter, a clinical service sink and a handwashing sink. In a small suite those rooms sometimes become one closet with two shelves. Cleaning cannot fix that layout, and a contractor who says it can is not reading the rule.",
+    "What a scope can do is route around it until the space is changed:",
+    [
+     "Work clean to dirty. The clean storage side is wiped first with fresh cloths, the soiled side after, and the cloths never cross back.",
+     "Keep soiled items off clean shelving. If something is staged in the wrong place, it is left where it is and written on the night log for clinical staff, not moved by the cleaner.",
+     "Use separate carts or bags for each side.",
+     "Report the shared room in writing so the administrator can raise it with the landlord."
+    ]
+   ]
+  },
+  {
+   "heading": "The reprocessing room",
+   "paragraphs": [
+    "ENT and some other specialty suites reprocess scopes on site. Scopes and probes that touch mucous membranes are semi-critical items and require at least high-level disinfection after pre-cleaning, done by trained clinical staff with their own logs. A cleaning crew has no role in that process and should never handle the devices.",
+    "The crew's role is the room: counters wiped dirty end last, sinks and faucets cleaned, the floor mopped from the clean end toward the dirty end, trash removed, and the separation between the two ends kept intact. Chemicals used for reprocessing stay with clinical staff; housekeeping chemicals stay labeled in the locked utility closet."
+   ]
+  },
+  {
+   "heading": "Getting it in writing",
+   "paragraphs": [
+    "The full protocol and the inspection findings behind it are on the [specialty clinic cleaning page](/services/specialty-clinics), and the other healthcare services we cover in the city are on the [Lynn page](/locations/lynn-ma). Nearby specialty suites in [Saugus](/services/specialty-clinics/saugus-ma) and [Salem](/services/specialty-clinics/salem-ma) are on the same North Shore routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our clean supplies and soiled holding share one closet. Will a cleaner refuse the job?",
+   "a": "No, but the problem should be written down, not hidden. Interim routing keeps clean work first and soiled work last, and the report gives your administrator a record to bring to the landlord."
+  },
+  {
+   "q": "Will the cleaning crew touch our scopes or the reprocessing tray?",
+   "a": "They should not. High-level disinfection of semi-critical devices is a clinical task. The crew cleans the room, not the instruments."
+  },
+  {
+   "q": "Which office handles public health in Lynn?",
+   "a": "Lynn Public Health handles local matters, while the state Department of Public Health licenses clinics. For a free on-site assessment of your suite, call (978) 307-8107."
+  }
+ ],
+ "sources": "Census 2020; USPS (ZIPs); public provider listings; 105 CMR 140.204; CDC Infection Prevention Checklist for Outpatient Settings (semi-critical items)."
+}

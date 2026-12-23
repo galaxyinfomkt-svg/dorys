@@ -1,0 +1,53 @@
+{
+ "meta": "Specialty clinic cleaning in Salem, MA, with eye practices in mind: slit lamp exteriors, chin rests, coated optics and the products that damage them.",
+ "answer": "Eye care rooms are where well-meaning cleaners do the most damage: one pass of the wrong disinfectant across a coated lens or a slit lamp housing can cloud it for good. Dory's Cleaning Services cleans specialty practices in Salem, ZIPs 01970 and 01971, from Marlborough, 35 miles to the west, and treats ophthalmology lanes as a set of surfaces with strict rules about who may touch what.",
+ "sections": [
+  {
+   "heading": "The Highland Avenue cluster",
+   "paragraphs": [
+    "Salem Hospital, a Mass General Brigham community teaching hospital and Level III trauma center, anchors a dense group of physician offices along Highland Avenue, including a Mass General Brigham specialty care practice at 55 Highland. Its emergency department sits at a separate address on Dove Avenue. Eye, ENT and other specialists who practice along that corridor work at a pace where room turns are quick and the end-of-day clean has to restore every lane."
+   ]
+  },
+  {
+   "heading": "An eye lane, surface by surface",
+   "paragraphs": [
+    [
+     "Chin rest and forehead rest: shared non-critical devices that clinical staff clean and disinfect between patients, following CDC guidance. At night, the cleaning crew handles them only if the maker's instructions permit the product and the administrator assigns the task.",
+     "Slit lamp: exterior housing only, with a product the maker approves, applied to the cloth. Lenses and optics belong to clinical staff.",
+     "Phoropter and other instruments on the arm: left alone unless the scope names a method for their outer surfaces.",
+     "Exam chair: arms, headrest cover and controls cleaned and disinfected nightly, with the label contact time held.",
+     "Counter, cart top, door handle, switches, sink and dispensers: nightly, high-touch."
+    ],
+    "Eye drop bottles and other medications are not cleaning items and should not be moved."
+   ]
+  },
+  {
+   "heading": "Why chemistry is the whole game here",
+   "paragraphs": [
+    "Some common disinfectants are fine on vinyl and countertops but harmful to optical coatings and certain plastics. The product list for an eye practice should be checked against each instrument's instructions before the first night, and where the instructions name one chemistry, the scope uses that one or leaves the surface to staff. Massachusetts licensure keeps disinfection of diagnostic equipment after each use with the clinic under 105 CMR 140.211(B), so a conservative split protects both the equipment and the clinic's record.",
+    "Darkened exam rooms add a practical point: lights go fully on for cleaning, because residue is invisible at exam-room dimness."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "The full protocol is on the [specialty clinic cleaning page](/services/specialty-clinics), and our other healthcare services in the city are on the [Salem page](/locations/salem-ma). Eye and ENT suites in [Peabody](/services/specialty-clinics/peabody-ma) and [Danvers](/services/specialty-clinics/danvers-ma) share the North Shore routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will the cleaners wipe our slit lamp lenses?",
+   "a": "No. Lenses and optics stay with clinical staff. The cleaning scope covers the exterior housing only, and only with a product the manufacturer approves."
+  },
+  {
+   "q": "Our chin rests are cleaned by staff between patients. Do they need anything at night?",
+   "a": "That depends on your policy and the device instructions. If the administrator assigns a nightly wipe and the maker permits the product, it goes in the scope; otherwise the log notes them as staff-owned."
+  },
+  {
+   "q": "Who is the local health contact?",
+   "a": "Salem Health handles local public health questions. For a free on-site assessment of your eye or specialty suite, call (978) 307-8107."
+  }
+ ],
+ "sources": "Census 2020; USPS (ZIPs); Mass General Brigham public listings for Salem Hospital and 55 Highland; 105 CMR 140.211(B); CDC Core Practices (non-critical items)."
+}

@@ -5,7 +5,7 @@
   {
    "heading": "What the Sutton record shows, and one trap in it",
    "paragraphs": [
-    "Our facility file for Sutton lists an outpatient dialysis center operated by Fresenius Kidney Care, a ConvenientMD urgent care and a UMass Memorial internal medicine office, plus two dental practices. There is no ambulatory surgery center or endoscopy suite. None of these is a client; they show the kind of buildings that carry outpatient work in town.",
+    "Public listings for Sutton show an outpatient dialysis center operated by Fresenius Kidney Care, a ConvenientMD urgent care and a UMass Memorial internal medicine office, plus two dental practices. There is no ambulatory surgery center or endoscopy suite. None of these is a client; they show the kind of buildings that carry outpatient work in town.",
     "The dialysis listing carries a quirk any site manager here should know about: the operator brands it as Oxford, MA, although the street address is in Sutton. A cleaning contract, a waste manifest and a service log should all name the physical address, because a surveyor reconciles the paper against the door they walked through.",
     "With 9,357 residents spread over 32.4 square miles, outpatient space in Sutton is scattered rather than lined up on one medical road. That argues for a scope written for each suite, with its own start time and room list, instead of one template copied from site to site."
    ]
@@ -50,5 +50,5 @@
    "a": "No. Instruments, sterile supplies and the sterilizer stay with your trained clinical staff, and regulated waste stays with your contracted medical-waste hauler."
   }
  ],
- "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Infection Prevention Checklist for Outpatient Settings; CMS Exhibit 351; facility names are market context, not clients."
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Infection Prevention Checklist for Outpatient Settings; CMS Exhibit 351."
 }

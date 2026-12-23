@@ -1,54 +1,54 @@
 {
-  "meta": "Rehabilitation clinic cleaning for Lincoln, MA: no outpatient PT clinic is listed in town, so here is what a new or nearby therapy practice should require.",
-  "answer": "Our profile of Lincoln (ZIP 01773) lists no outpatient physical therapy clinic; the town's healthcare is a continuing care retirement community and a dental practice. This page is for a therapist opening a Lincoln practice, or for clinics in nearby towns that treat Lincoln patients, and it explains why a disinfectant wipe that dries too fast is a common gap in a rehab gym.",
-  "sections": [
-    {
-      "heading": "An honest look at the town",
-      "paragraphs": [
-        "Lincoln is a small town of 7,014 people, 13.5 miles northeast of our Marlborough base. The Commons in Lincoln, a continuing care retirement community with assisted living, memory care and skilled nursing, is the largest healthcare setting, and the Center for Dental Medicine & Reconstruction is the other. With no outpatient gym in town, Lincoln patients who need outpatient therapy have to look outside town.",
-        "That leaves room for a new practice, and a new practice has the chance to set its cleaning routine correctly from the start."
-      ]
-    },
-    {
-      "heading": "The wet-time problem",
-      "paragraphs": [
-        "Nearly every disinfectant label states a contact time: how long the surface must stay visibly wet to kill what the label claims. If the surface dries early, it was cleaned but not disinfected. CDC lists this as a recurring outpatient finding, alongside products used past their shelf life or stored badly.",
-        "Rehab gyms are especially prone to it. A vinyl mat warmed by a patient, a large plinth wiped in one pass, or a fan running over the treatment area all speed drying. Some practical answers:",
-        [
-          "Read the label and note the contact time on the canister lid.",
-          "Use enough wipes or solution to keep large surfaces wet, reapplying if needed.",
-          "Pick a product whose contact time fits your real turnover, kept separate from any stronger product you hold for visible soiling.",
-          "Check expiration dates and store canisters closed, away from heat."
-        ],
-        "The same discipline applies to your therapists between patients and to the cleaning crew at night."
-      ]
-    },
-    {
-      "heading": "Therapy inside senior living",
-      "paragraphs": [
-        "If your practice provides therapy to residents of a senior community rather than in a standalone clinic, ask the community who owns cleaning of the therapy space and the equipment in it. Long-term care settings run under their own rules, which our assisted living and skilled nursing pages cover in detail."
-      ]
-    },
-    {
-      "heading": "Further reading",
-      "paragraphs": [
-        "Our [rehabilitation clinic cleaning page](/services/rehabilitation-clinics) sets out the full gym protocol. For the healthcare services we offer in town, see [Lincoln](/locations/lincoln-ma). Clinics in neighboring towns can start with our [Concord](/services/rehabilitation-clinics/concord-ma) and [Lexington](/services/rehabilitation-clinics/lexington-ma) pages."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Our wipes dry in well under a minute. Are they doing anything?",
-      "a": "They are cleaning. Whether they disinfect depends on the label contact time. If the surface dries before that time, apply more product or choose one with a shorter labeled time."
-    },
-    {
-      "q": "Who handles local health questions in Lincoln?",
-      "a": "The Lincoln Board of Health. Outpatient clinic licensure, where it applies, sits with the Massachusetts Department of Public Health under 105 CMR 140."
-    },
-    {
-      "q": "Can you assess a space that is not open yet?",
-      "a": "Yes. The on-site assessment is free and works in an empty suite as well as a working gym. Call (978) 307-8107."
-    }
-  ],
-  "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); Lincoln Board of Health page; CDC Infection Prevention Checklist for Outpatient Settings, Section II item B; facility names are market context, not clients."
+ "meta": "Rehabilitation clinic cleaning for Lincoln, MA: no outpatient PT clinic is listed in town, so here is what a new or nearby therapy practice should require.",
+ "answer": "Our profile of Lincoln (ZIP 01773) lists no outpatient physical therapy clinic; the town's healthcare is a continuing care retirement community and a dental practice. This page is for a therapist opening a Lincoln practice, or for clinics in nearby towns that treat Lincoln patients, and it explains why a disinfectant wipe that dries too fast is a common gap in a rehab gym.",
+ "sections": [
+  {
+   "heading": "An honest look at the town",
+   "paragraphs": [
+    "Lincoln is a small town of 7,014 people, 13.5 miles northeast of our Marlborough base. The Commons in Lincoln, a continuing care retirement community with assisted living, memory care and skilled nursing, is the largest healthcare setting, and the Center for Dental Medicine & Reconstruction is the other. With no outpatient gym in town, Lincoln patients who need outpatient therapy have to look outside town.",
+    "That leaves room for a new practice, and a new practice has the chance to set its cleaning routine correctly from the start."
+   ]
+  },
+  {
+   "heading": "The wet-time problem",
+   "paragraphs": [
+    "Nearly every disinfectant label states a contact time: how long the surface must stay visibly wet to kill what the label claims. If the surface dries early, it was cleaned but not disinfected. CDC lists this as a recurring outpatient finding, alongside products used past their shelf life or stored badly.",
+    "Rehab gyms are especially prone to it. A vinyl mat warmed by a patient, a large plinth wiped in one pass, or a fan running over the treatment area all speed drying. Some practical answers:",
+    [
+     "Read the label and note the contact time on the canister lid.",
+     "Use enough wipes or solution to keep large surfaces wet, reapplying if needed.",
+     "Pick a product whose contact time fits your real turnover, kept separate from any stronger product you hold for visible soiling.",
+     "Check expiration dates and store canisters closed, away from heat."
+    ],
+    "The same discipline applies to your therapists between patients and to the cleaning crew at night."
+   ]
+  },
+  {
+   "heading": "Therapy inside senior living",
+   "paragraphs": [
+    "If your practice provides therapy to residents of a senior community rather than in a standalone clinic, ask the community who owns cleaning of the therapy space and the equipment in it. Long-term care settings run under their own rules, which our assisted living and skilled nursing pages cover in detail."
+   ]
+  },
+  {
+   "heading": "Further reading",
+   "paragraphs": [
+    "Our [rehabilitation clinic cleaning page](/services/rehabilitation-clinics) sets out the full gym protocol. For the healthcare services we offer in town, see [Lincoln](/locations/lincoln-ma). Clinics in neighboring towns can start with our [Concord](/services/rehabilitation-clinics/concord-ma) and [Lexington](/services/rehabilitation-clinics/lexington-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our wipes dry in well under a minute. Are they doing anything?",
+   "a": "They are cleaning. Whether they disinfect depends on the label contact time. If the surface dries before that time, apply more product or choose one with a shorter labeled time."
+  },
+  {
+   "q": "Who handles local health questions in Lincoln?",
+   "a": "The Lincoln Board of Health. Outpatient clinic licensure, where it applies, sits with the Massachusetts Department of Public Health under 105 CMR 140."
+  },
+  {
+   "q": "Can you assess a space that is not open yet?",
+   "a": "Yes. The on-site assessment is free and works in an empty suite as well as a working gym. Call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); Lincoln Board of Health page; CDC Infection Prevention Checklist for Outpatient Settings, Section II item B."
 }

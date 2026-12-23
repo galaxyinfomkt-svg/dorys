@@ -1,0 +1,59 @@
+{
+ "meta": "Dental office cleaning in Hopkinton, MA: when visible blood calls for a stronger disinfectant, and how a practice keeps two product levels straight.",
+ "answer": "Hopkinton's healthcare is mostly primary care, physical therapy, an urgent care and a few dental practices, 8.4 miles south of our Marlborough base. For a Hopkinton dental office, one product rule decides whether an evening clean is adequate: where blood is visible, the routine low-level disinfectant is not enough.",
+ "sections": [
+  {
+   "heading": "The practices in town",
+   "paragraphs": [
+    "Hopkinton has 18,758 residents. Park Place Dental Associates and The Dentist at Hopkinton are two of its general practices, and the Milford Regional Urgent Care in Hopkinton, now part of UMass Memorial Health, handles walk-in care. Ashland, Westborough and Milford are neighboring towns."
+   ]
+  },
+  {
+   "heading": "Two levels of disinfectant, one clear trigger",
+   "paragraphs": [
+    "CDC guidance for dental clinical contact surfaces sets out the distinction. A low-level, EPA-registered hospital disinfectant is used for routine surfaces. Where blood contamination is visible, the surface calls for an EPA-registered intermediate-level disinfectant with a tuberculocidal claim. Using the low-level product on a blood-marked counter is one of the documented findings in dental settings.",
+    "Order matters too. Blood and other organic soil are cleaned off first, because organic matter inactivates many disinfectants. Only then does the disinfectant go on, left wet for its label time."
+   ]
+  },
+  {
+   "heading": "Keeping the two products straight",
+   "paragraphs": [
+    [
+     "Different bottles, clearly labelled, never decanted into unmarked sprayers.",
+     "The trigger written on the checklist: visible blood means the intermediate-level product.",
+     "Both wet times printed where the crew can read them without searching.",
+     "Gloves changed after a blood-marked surface, before touching anything else.",
+     "Each use of the stronger product noted on the evening log with the location."
+    ],
+    "Fresh blood found while patients are still in the building is not an evening task. It belongs to the clinical team at the time, since it should not wait several hours for a cleaning visit."
+   ]
+  },
+  {
+   "heading": "Products and equipment finishes",
+   "paragraphs": [
+    "Intermediate-level products can be harsher on chair upholstery, cabinet laminates and some plastics. Before adding one to the product list, check the equipment manufacturers' care instructions, and keep the stronger product for the situations that call for it. A practice that uses its most aggressive chemistry on every surface every night shortens the life of its chairs without gaining anything on surfaces that were never contaminated."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "The full protocol is on our [dental office cleaning page](/services/dental-office-cleaning), and Hopkinton's other healthcare settings are on [our Hopkinton page](/locations/hopkinton-ma). Practices nearby are discussed under [Ashland](/services/dental-office-cleaning/ashland-ma) and [Milford](/services/dental-office-cleaning/milford-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What does a tuberculocidal claim mean on a label?",
+   "a": "It means the product has been tested against mycobacteria, which are harder to kill than most organisms. That claim is what marks an intermediate-level disinfectant for blood-contaminated dental surfaces."
+  },
+  {
+   "q": "Can one product cover both routine and blood-marked surfaces?",
+   "a": "Some intermediate-level products are used for both. Whichever approach a practice takes, the product list should show which product is used where, with its EPA registration number and wet time."
+  },
+  {
+   "q": "Who oversees infection control for Hopkinton dentists?",
+   "a": "The Massachusetts Board of Registration in Dentistry, which requires compliance with the CDC dental guidelines under 234 CMR 5.05(1). Hopkinton Health Services handles local public health."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; CDC environmental infection prevention guidance for dental settings clinical contact surfaces; 234 CMR 5.05; Hopkinton Health Services."
+}

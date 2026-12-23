@@ -1,0 +1,58 @@
+{
+ "meta": "Dental office cleaning in Auburn, MA: keeping the sterilization area's clean and dirty sides apart during the evening clean.",
+ "answer": "Auburn's dental offices share the town with an endoscopy center, a large Reliant Medical Group building and an urgent care, which makes reprocessing a familiar idea locally. In a dental practice, the room where reprocessing happens is the sterilization area, and an evening cleaner who crosses its clean and dirty sides in the wrong order can undo the assistants' work.",
+ "sections": [
+  {
+   "heading": "Auburn's outpatient profile",
+   "paragraphs": [
+    "Auburn has 16,889 residents and no hospital. The Endoscopy Center, an ambulatory endoscopy and surgery site, sits alongside Reliant Medical Group Auburn and the ReadyMED urgent care. Two general dental practices, Auburn Family Dental and Balian Family Dental, are among the town's offices. The town is 18.1 miles southwest of our Marlborough base, with Worcester, Millbury and Oxford close by."
+   ]
+  },
+  {
+   "heading": "How the sterilization area is laid out",
+   "paragraphs": [
+    "Instruments travel one way: from the operatory to the dirty side for cleaning, then to packaging, the sterilizer and finally clean storage. The counters are arranged to match that flow, often with a visible line or a physical gap between zones. Anything that moves backward, from dirty toward clean, is a contamination route. That includes a cloth, a glove or a cleaner's hand."
+   ]
+  },
+  {
+   "heading": "The evening sequence",
+   "paragraphs": [
+    [
+     "Clean side first: storage shelves, packaging counter and the outside of the sterilizer, with a fresh cloth.",
+     "Change cloths and gloves before crossing to the dirty side.",
+     "Dirty side next: the receiving counter, the sink surround, cabinet faces and the ultrasonic cleaner's exterior.",
+     "Never return to the clean side with anything that has touched the dirty side.",
+     "Floor last, working from the clean end toward the dirty end and out the door."
+    ],
+    "Two things stay off the evening cleaner's list. Instruments, cassettes and anything inside the sterilizer belong to the clinical team, and so does the sterilizer's own maintenance and testing. If instruments are left out on a counter at the end of the day, the right move is to leave them and note it on the log, not to tidy them into a drawer."
+   ]
+  },
+  {
+   "heading": "Products and labels",
+   "paragraphs": [
+    "Housekeeping surfaces in the sterilization area are cleaned with an EPA-registered disinfectant used at the label dilution and wet time. One CDC dental finding is plain non-adherence to the manufacturer's instructions: the wrong dilution, the wrong contact time, or a solution kept past the point the label allows. Ready-to-use products remove the mixing step, and a product list with EPA registration numbers, kept in the office, lets anyone check what was used."
+   ]
+  },
+  {
+   "heading": "More on dental cleaning",
+   "paragraphs": [
+    "The full operatory protocol is on our [dental office cleaning page](/services/dental-office-cleaning), and the other healthcare settings around town are on [our Auburn page](/locations/auburn-ma). Practices nearby are discussed under [Millbury](/services/dental-office-cleaning/millbury-ma) and [Oxford](/services/dental-office-cleaning/oxford-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should the cleaning crew wipe the inside of our sterilizer?",
+   "a": "No. The chamber, its gaskets and its testing are part of the clinical reprocessing workflow and follow the manufacturer's instructions. Housekeeping stops at the exterior."
+  },
+  {
+   "q": "Why change cloths between the two sides of one small room?",
+   "a": "Because a cloth that touched the dirty receiving counter carries whatever was on it. Fresh cloths on the clean side, then a change, keeps the one-way flow intact."
+  },
+  {
+   "q": "How do we set up a walkthrough for our Auburn office?",
+   "a": "Call (978) 307-8107 to book a free on-site assessment, Monday through Saturday between 5:00 AM and 7:00 PM. The scope is written up after the visit."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; provider listings for Auburn (local context only); CDC Summary of Infection Prevention Practices in Dental Settings (2016)."
+}

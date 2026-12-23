@@ -1,0 +1,58 @@
+{
+ "meta": "Dental office cleaning in Somerville, MA: why waterlines and suction traps stay with the clinical team, and what the evening crew cleans around them.",
+ "answer": "Somerville packs 81,045 people into 4.1 square miles, and 59% of its homes were built before 1940. In a city that dense, a dental practice should be wary of any cleaning contractor who offers to treat its dental unit waterlines or change its suction traps, because both are clinical work with their own records.",
+ "sections": [
+  {
+   "heading": "Somerville's healthcare",
+   "paragraphs": [
+    "The CHA Somerville Campus provides outpatient care with inpatient psychiatric services, and the CHA Urgent Care Center handles walk-in visits; the old hospital name is no longer in use and the site is not an emergency department. Mass General Primary Care has a practice at Assembly Row. Somerville Family Dental and West Somerville Dental Associates are two of the city's general dental practices. Census data show 55% of the city's homes in two- to four-family buildings, so many offices share walls with apartments."
+   ]
+  },
+  {
+   "heading": "Waterlines: a clinical protocol",
+   "paragraphs": [
+    "CDC guidance requires dental treatment water to meet drinking-water quality, 500 CFU/mL or fewer, with waterline treatment and monitoring done on the unit manufacturer's schedule. Independent water bottles alone do not achieve it. The product, the shock and maintenance cycle and the test results are tied to the specific unit, and the records belong to the practice. A cleaner who adds a chemical to a waterline can damage the unit and leave the practice with no record of what went in."
+   ]
+  },
+  {
+   "heading": "Suction and evacuation",
+   "paragraphs": [
+    "Suction traps collect what the evacuation system pulls from the patient's mouth during procedures. Flushing lines and changing traps is done by clinical staff with protective equipment, and the trap contents go into the practice's own waste stream. The evening crew's part is the outside: the exterior of the delivery unit, the hoses where they hang, and the surfaces around them."
+   ]
+  },
+  {
+   "heading": "What the crew does cover in the operatory",
+   "paragraphs": [
+    [
+     "Cabinet exteriors, drawer pulls and the walls near the chair.",
+     "Surfaces that were barrier-protected during the day, cleaned and disinfected once the barriers have come off.",
+     "Hand-washing sink, faucet handles and the counter around them.",
+     "Keyboards and mice, using the product the practice approves for electronics.",
+     "Floors, damp-mopped from the back of the room toward the door."
+    ],
+    "Anything that looks wrong with the unit itself, such as a dripping handpiece connection or a full trap, goes on the evening log for the team rather than being fixed."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "The full protocol is on our [dental office cleaning page](/services/dental-office-cleaning), and Somerville's other healthcare settings are on [our Somerville page](/locations/somerville-ma). Practices nearby are discussed under [Cambridge](/services/dental-office-cleaning/cambridge-ma) and [Medford](/services/dental-office-cleaning/medford-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the cleaning crew run our waterline treatment overnight?",
+   "a": "It should not. Treatment and monitoring follow the unit manufacturer's schedule and produce testing records the practice keeps, so they stay with trained clinical staff."
+  },
+  {
+   "q": "Do older buildings change how a dental office is cleaned?",
+   "a": "They can. Shared walls, older floors and limited storage affect where the cart is kept and which products suit the surfaces, so the walkthrough should note them."
+  },
+  {
+   "q": "Who handles public health in Somerville?",
+   "a": "Somerville Health and Human Services. Dental infection-control rules come from the Massachusetts Board of Registration in Dentistry under 234 CMR."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 and ACS 2020-2024 housing tables; CDC Summary of Infection Prevention Practices in Dental Settings (2016), dental unit water quality; Somerville Health and Human Services."
+}
