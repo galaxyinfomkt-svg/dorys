@@ -1,0 +1,55 @@
+{
+ "meta": "Skilled nursing cleaning in Danvers, MA that plans for the evening and overnight hours, when housekeeping is gone and spills still happen.",
+ "answer": "Most nursing buildings staff housekeeping on the day shift, yet a resident can be sick at midnight as easily as at noon. For long-term care in Danvers, Dory's Cleaning Services plans the hand-off to evening and night staff as part of the scope: stocked spill kits, a short closing round and a written note about anything left open.",
+ "sections": [
+  {
+   "heading": "The Danvers setting",
+   "paragraphs": [
+    "Danvers has 28,087 residents and sits 34.5 miles northeast of our Marlborough base, on the North Shore about 4 miles from the coast. It has no hospital but ranks among the densest outpatient towns in the region. Residential care on our record includes Hunt Nursing and Rehabilitation Center, a skilled nursing facility, Brightview Danvers for assisted living, and The Atrium at Veronica Drive for memory care. They are named as market context only."
+   ]
+  },
+  {
+   "heading": "What happens after housekeeping leaves",
+   "paragraphs": [
+    "Our hours run Monday to Saturday, 5:00 AM to 7:00 PM. Overnight, nursing aides handle whatever comes up: an incontinence episode, a spilled meal tray, a resident who vomits in the corridor. During norovirus season that last one is an outbreak risk, and how it is cleaned in the first few minutes decides whether the virus spreads along the hall.",
+    "Housekeeping cannot be present for those hours, but it can decide how well equipped the night shift is."
+   ]
+  },
+  {
+   "heading": "Leaving the night shift ready",
+   "paragraphs": [
+    "Before the last housekeeping shift ends, a short closing round should cover:",
+    [
+     "a spill kit on each unit, checked and restocked: absorbent powder or pads, disposable scoop, gloves, gown, bags and a norovirus-labeled disinfectant",
+     "a wet-floor sign stored where the night aide can reach it",
+     "clean mop heads and cloths in the unit closet, so nobody improvises with towels",
+     "paper towels, soap and sanitizer refilled at every station",
+     "soiled linen carts emptied so they do not overflow before morning"
+    ],
+    "A one-page instruction card in each kit helps. It should say, in plain words, to absorb first, remove the material, then disinfect for the full label time, and to report the location so the morning crew can do a full clean."
+   ]
+  },
+  {
+   "heading": "The morning pick-up",
+   "paragraphs": [
+    "The first housekeeping round of the day should start with the night report. Any spot handled overnight gets a full clean and a log entry, used kits are replaced, and anything that looks like a cluster of illness goes straight to your infection preventionist. That loop turns a gap in coverage into a documented process, which matters on survey day: F880, the infection control tag, was cited at 152 of 296 Massachusetts facilities.",
+    "The wider program for resident rooms and outbreaks is on our [skilled nursing cleaning page](/services/skilled-nursing), and our other services in town are on the [Danvers page](/locations/danvers-ma). Long-term care pages nearby: [Peabody](/services/skilled-nursing/peabody-ma) and [Beverly](/services/skilled-nursing/beverly-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you clean on Sundays or overnight?",
+   "a": "Our scheduled hours are Monday to Saturday, 5:00 AM to 7:00 PM. Coverage outside those hours is something to raise at the assessment so the scope says plainly who handles what."
+  },
+  {
+   "q": "Danvers runs its own electric utility. Does that matter for housekeeping?",
+   "a": "Electricity in town comes from the Danvers Electric Division rather than a regional company. For housekeeping it mostly means knowing who to call if a closet light, a dryer or a floor machine circuit fails, and noting it in the log."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Call (978) 307-8107 for a free on-site assessment with our founder, Jeneva Thomas, who has 22 years of clinical experience. Danvers Public Health handles local environmental-health questions; nursing facilities answer to the state DPH and CMS."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USGS (distance to coast); MassGIS utility layers; CMS Health Deficiencies file, June 2026 refresh (F880); Danvers Public Health; facility names are market context, not clients."
+}

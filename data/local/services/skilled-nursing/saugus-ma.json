@@ -1,0 +1,54 @@
+{
+ "meta": "Skilled nursing cleaning near Saugus, MA: the resident bathroom, from grab bars to toilet seat, cleaned in an order that keeps germs out of the bedroom.",
+ "answer": "The resident bathroom is the smallest room in a long-term care building and the one where a norovirus or C. difficile outbreak travels most easily. Saugus itself has no nursing home on our fact sheet, so this page is written for skilled nursing administrators serving the town and its neighbors, from our base 28.7 miles to the west in Marlborough.",
+ "sections": [
+  {
+   "heading": "Saugus, without overstating it",
+   "paragraphs": [
+    "Saugus is a North Shore town of 28,619 residents on 10.8 square miles, ZIP 01906. Its recorded health care is thin: a hospital blood-draw lab, a primary care office, two dental practices and two physical therapy clinics. Union Hospital in neighboring Lynn closed and was demolished, so people here travel to Salem or Melrose for hospital care. No skilled nursing beds appear in our Saugus record, and we would rather state that than write around it."
+   ]
+  },
+  {
+   "heading": "Why the bathroom sets the outbreak risk",
+   "paragraphs": [
+    "In semi-private rooms, two or more residents use the same toilet seat, flush handle, grab bar and faucet every day, often with an aide's gloved hand on the same rail. During diarrheal illness the contamination concentrates right there. That is also why the product can change mid-season: an ordinary quaternary disinfectant does not kill C. difficile spores, so the infection preventionist will usually move the affected bathrooms to a sporicide from EPA List K, which needs a longer wet time."
+   ]
+  },
+  {
+   "heading": "An order that keeps the bathroom in the bathroom",
+   "paragraphs": [
+    "A bathroom cleaned before the bedroom sends whatever is on the cloth to the over-bed table. The sequence to write into a scope runs the other way:",
+    [
+     "Bedroom surfaces first, bathroom second, with a separate cloth set for each.",
+     "Inside the bathroom, high to low and clean to dirty: light switch and door handle, mirror and dispensers, sink and faucet handles, grab bars, and finally the toilet seat, hinge, base and flush handle.",
+     "The toilet brush and bowl mop stay in that bathroom or go to soiled processing; they never ride on top of the cart.",
+     "Each surface stays visibly wet for the label's full contact time, which runs longer for a sporicide than for the daily product.",
+     "Floor last, from the far corner toward the door, with the sign up until it dries."
+    ],
+    "Shower chairs and commode frames are a judgment call to settle on paper. If they are assigned to housekeeping, the manufacturer's cleaning instructions and a frequency go on the schedule with a signature line, and anything used in direct care between residents stays with nursing."
+   ]
+  },
+  {
+   "heading": "What a bathroom log should flag",
+   "paragraphs": [
+    "A spotless bathroom with loose caulk, a cracked toilet seat or a grab bar pulling away from the wall is still a problem. F921, which covers sanitary and functional surfaces, was cited at 3 of 296 Massachusetts facilities, and the defects behind it are usually the ones a housekeeper sees before anyone else. The log should name the room, the fixture and who was told.",
+    "Discharge cleaning, outbreak surge and the rest of the protocol live on the [skilled nursing cleaning page](/services/skilled-nursing). [Our Saugus page](/locations/saugus-ma) lists other settings in town, and buildings close by are covered on the [Lynn](/services/skilled-nursing/lynn-ma) and [Wakefield](/services/skilled-nursing/wakefield-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the bathroom be cleaned while the resident is out of the room?",
+   "a": "That is usually the better moment. Day-shift timing is agreed with nursing so the work lands during meals or activities, and a bathroom skipped for privacy is noted on the log so the next pass picks it up."
+  },
+  {
+   "q": "Does every bathroom need the sporicide all the time?",
+   "a": "Usually not. Many buildings keep the sporicide for rooms the infection preventionist flags and use the daily product elsewhere. That call is clinical, and it should be written down with the start and end of precautions."
+  },
+  {
+   "q": "Who is the local health contact for Saugus?",
+   "a": "The Saugus Board of Health. Licensure and surveys belong to the Massachusetts Department of Public Health and CMS. Call (978) 307-8107 to book a free on-site assessment."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); CMS Health Deficiencies file, June 2026 refresh (F921); Town of Saugus Board of Health page; facility types are market context, not clients."
+}

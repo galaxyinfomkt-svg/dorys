@@ -1,0 +1,50 @@
+{
+ "meta": "Medical office cleaning in Worcester, MA, written as a real scope document: rooms, frequencies, products, exclusions, logs and one named contact.",
+ "answer": "A Worcester medical office that signs a one-page cleaning proposal usually discovers the missing parts later, when a surveyor or a new manager asks who was supposed to do what. Dory's Cleaning Services hands Worcester practices a written scope with seven parts, and this page explains what each part should contain so you can judge any vendor's document, ours included.",
+ "sections": [
+  {
+   "heading": "A teaching-hospital city with practices everywhere",
+   "paragraphs": [
+    "Worcester is the largest city among the 109 we serve: 206,518 residents across 37.4 square miles of land and sixteen ZIP codes, about 14.1 miles west of our Marlborough base. It holds an academic medical center with three campuses, an acute care teaching hospital, an inpatient rehabilitation hospital and a medical school, and physician offices spread through every part of the city. Those institutions describe the market; none of them is an account of ours.",
+    "In a city this size, practices change hands, managers move between systems and vendors rotate. The scope document is what keeps the cleaning standard steady through those changes."
+   ]
+  },
+  {
+   "heading": "The seven parts of a usable scope",
+   "paragraphs": [
+    [
+     "Rooms. A list of every room by name or number, grouped by type: exam, procedure, consult, waiting, restroom, staff, storage and soiled utility.",
+     "Frequencies. For each room type, what happens nightly, what happens weekly and what sits on a longer cycle, such as carpet extraction and high dusting of vents and light fixtures.",
+     "Products. Each product by name, its EPA registration number, its label contact time and the surfaces it is approved for, with safety data sheets kept on site.",
+     "The split with clinical staff. Between-patient disinfection of exam tables and patient-contact devices stays with your clinicians; the scope says so, line by line.",
+     "Exclusions. Sharps containers and regulated medical waste go to your contracted hauler, never the cleaning crew. Anything else excluded is listed, not implied.",
+     "Records. A signed log for each visit showing rooms completed, products used and issues found, and results of any fluorescent-marker or ATP checks.",
+     "Contact. One named person at each side for misses, changes and access."
+    ]
+   ]
+  },
+  {
+   "heading": "Holding a proposal up to that list",
+   "paragraphs": [
+    "Lay any proposal next to the seven parts and mark what is missing. Most short proposals cover rooms and a vague frequency and leave out products, exclusions and records. Those three are exactly what OSHA's written-schedule requirement and a surveyor's questions turn on.",
+    "Watch for wording that sounds complete and commits to nothing: \"all surfaces disinfected,\" \"as needed,\" \"hospital-grade.\" Each of those should be replaced with a named surface, a frequency and a product.",
+    "Our protocol, survey findings and the documents we leave on file are on the [medical office cleaning page](/services/medical-office-cleaning). Other Worcester settings are on [our Worcester page](/locations/worcester-ma), and offices in [Shrewsbury](/services/medical-office-cleaning/shrewsbury-ma) and [Auburn](/services/medical-office-cleaning/auburn-ma) sit just across the city line."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How long should a scope document be for a mid-sized Worcester practice?",
+   "a": "Long enough to cover the seven parts and no longer. A room table and a product table usually do most of the work, with a page of exclusions and contacts."
+  },
+  {
+   "q": "Who keeps the scope up to date?",
+   "a": "Both sides. When a room changes use or a product is replaced, the scope and the product list are updated together, and the log shows the date of the change."
+  },
+  {
+   "q": "Who handles local environmental-health matters in Worcester?",
+   "a": "The Worcester Division of Public Health covers local matters, and clinics under state licensure answer to the Massachusetts Department of Public Health. A free walkthrough starts at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Worcester fact file (healthcare institutions); OSHA 29 CFR 1910.1030(d)(4)(i); facility types are market context, not clients."
+}

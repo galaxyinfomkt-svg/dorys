@@ -1,0 +1,52 @@
+{
+ "meta": "Long-term care cleaning in Stow, MA: a scope matched to the level of care, from a small residential home to skilled nursing, with periodic work planned.",
+ "answer": "In Stow, the care setting on record is a small residential home rather than a skilled nursing building, and sources even disagree on whether Whitney Homestead is a rest home or independent living. That difference matters, because a cleaning scope should follow the level of care. Dory's Cleaning Services, 6.1 miles south in Marlborough, settles that question before writing anything else.",
+ "sections": [
+  {
+   "heading": "First, name the level of care",
+   "paragraphs": [
+    "Stow is a MetroWest town of 7,174 people on 17.3 square miles, ZIP 01775. Its fact sheet lists one residential care home and two dental practices, and notes that no Emerson Health location operates in town. A vendor who quotes a skilled nursing protocol for an independent living house, or the reverse, has skipped the first question.",
+    "The practical split usually looks like this:",
+    [
+     "Independent living: apartments are the resident's home. Common areas, dining and corridors form the contract, and any in-unit housekeeping is a separate arrangement.",
+     "Rest home or residential care: shared bathrooms and the dining room carry most of the risk, and an outbreak plan still has to exist before the first winter.",
+     "Skilled nursing: daily resident-room cleans, discharge cleans, isolation rooms, and a scope measured against the federal F-tags and 105 CMR 150."
+    ]
+   ]
+  },
+  {
+   "heading": "Periodic work that slips in small buildings",
+   "paragraphs": [
+    "Daily work is easy to see. The periodic items are where small houses fall behind, because nobody owns them on any particular day: high dusting above door frames and on top of wardrobes, supply and return vents, floor refinishing, and corridor walls at wheelchair height. The skilled nursing frequency guide treats each of these as a scheduled job, not an extra squeezed in when there is time.",
+    "A one-page calendar fixes most of it. Every periodic item gets a month, the area it covers and a line for whoever signs it off. Surveyors reading F921, the sanitary-environment tag, look at exactly these surfaces in soiled utility rooms and tub rooms."
+   ]
+  },
+  {
+   "heading": "Machines and cords in an occupied house",
+   "paragraphs": [
+    "Floor work in a building where residents walk with canes and walkers is a fall-risk task before it is a cleaning task. The scope should state which outlets the crew may use, where floor machines are stored, and that cords never cross a corridor a resident might use. Damp-mopping happens half a hallway at a time with wet-floor signs at both ends, and refinishing is booked when the affected wing can be closed off. Stow's power comes from Hudson Light and Power, a municipal department, which is the number to have on file if planned electrical work forces a machine job to move."
+   ]
+  },
+  {
+   "heading": "Where the rest is written",
+   "paragraphs": [
+    "Discharge cleaning, isolation rooms and outbreak escalation are covered in full on the [skilled nursing cleaning page](/services/skilled-nursing). [Our Stow page](/locations/stow-ma) covers other settings in town, and long-term care buildings nearby are on the [Maynard](/services/skilled-nursing/maynard-ma) and [Hudson](/services/skilled-nursing/hudson-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our home is small. Does housekeeping still need an outbreak plan?",
+   "a": "Yes. Size changes the staffing, not the biology. The plan should say which product replaces the daily one, which rooms get extra passes, and who on your side declares the start and the end."
+  },
+  {
+   "q": "Who in Stow handles local health inspections?",
+   "a": "The Stow Board of Health, with health agent services from the Nashoba Associated Boards of Health at (978) 772-3335. State licensure sits with the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "How does a first conversation work?",
+   "a": "Our founder, Jeneva Thomas, brings 22 years of clinical experience to a free on-site walkthrough. Call (978) 307-8107 and have your license type ready, so the scope starts from the right level of care."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); CMS Health Deficiencies file (F921); MassGIS utility layers; Town of Stow Health Department page; facility names are market context, not clients."
+}

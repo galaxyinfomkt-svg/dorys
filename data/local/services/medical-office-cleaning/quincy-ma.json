@@ -1,0 +1,50 @@
+{
+ "meta": "Medical office cleaning in Quincy, MA, sized to how many hands cross your front desk each day, with a written frequency plan and signed nightly logs.",
+ "answer": "In Quincy, the physician office carries more of the daily patient load than in most cities its size, because the city has no acute care hospital and no emergency department. Dory's Cleaning Services sets the cleaning frequency for a Quincy medical office by counting where patients actually touch, starting at the front desk, and writes that plan down before the first night of work.",
+ "sections": [
+  {
+   "heading": "A city of 101,636 with no hospital door to walk through",
+   "paragraphs": [
+    "Quincy spreads across four ZIP codes (02169, 02170, 02171 and 02269) about 28.4 miles east of our Marlborough base, and it is the largest city in Massachusetts without a hospital emergency department. Care arrives through outpatient doors instead: a federally qualified community health center, a Beth Israel Lahey Health center that pairs urgent care with multispecialty offices, and physician practices in the Crown Colony area office park. Those names describe the market, and none of them is an account of ours.",
+    "The practical consequence for a practice manager is traffic. When the outpatient office is where residents go first, the waiting room fills earlier and stays full longer, and the cleaning plan has to be sized to that."
+   ]
+  },
+  {
+   "heading": "Counting touches before choosing a frequency",
+   "paragraphs": [
+    "Frequency is the part of a cleaning contract most often copied from a template. A better method is to walk the patient path once, from the entrance to the exam room and back out through checkout, and note every object a patient handles along the way. In a busy Quincy office that list usually starts like this:",
+    [
+     "the door pull and push plate at the main entrance",
+     "the sign-in tablet, clipboards and shared pens",
+     "the payment terminal keypad",
+     "waiting-room chair arms",
+     "restroom flush handles, grab bars and the inside door lock",
+     "the scale platform and height rod in the hallway"
+    ],
+    "Each item then gets an interval that matches its use. CDC guidance for outpatient settings asks for surfaces touched often and close to patients to be cleaned and disinfected more frequently than general surfaces, and a front desk that sees a patient every few minutes is the clearest example in the building."
+   ]
+  },
+  {
+   "heading": "Two layers on the busiest days",
+   "paragraphs": [
+    "For a high-volume practice, the plan usually splits into a full evening clean after the last patient leaves and a short midday refresh of restrooms, check-in and waiting-room touch points while the office is open. The evening visit covers every exam room top to bottom, damp-mops hard floors and vacuums carpet with HEPA-filtered equipment. Exam tables between patients stay with your clinical staff, and the written schedule says so in plain words.",
+    "The method behind both layers, including the OSHA housekeeping citations physician offices receive most often, is on our [medical office cleaning page](/services/medical-office-cleaning). Other healthcare settings in the city are on [our Quincy page](/locations/quincy-ma), and practices in [Braintree](/services/medical-office-cleaning/braintree-ma) and [Milton](/services/medical-office-cleaning/milton-ma) sit just beyond the city line."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our Quincy waiting room is full by mid-morning. Is a nightly clean enough?",
+   "a": "Often not for the front desk and restrooms. A midday pass on those points, added to the evening clean, matches what the CDC expects for surfaces touched most, and the visit times are set around your real peak hours."
+  },
+  {
+   "q": "We share a building in the Crown Colony area with non-medical tenants. Does that change the scope?",
+   "a": "It changes the boundary. The scope should name which corridors, elevators and restrooms belong to the landlord's cleaner and which belong to your suite, so a shared restroom your patients use is not left to chance."
+  },
+  {
+   "q": "Who in Quincy handles local environmental-health questions?",
+   "a": "The Quincy Health Department. Clinic oversight at state level runs through the Massachusetts Department of Public Health. Our founder, Jeneva Thomas, does the free walkthrough; book it at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); Quincy fact file (no acute care hospital or ED); CDC outpatient infection prevention guidance; facility names are market context, not clients."
+}

@@ -1,0 +1,56 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Hopkinton, MA: an on-call terminal clean built around a last case that never ends at the same hour.",
+ "answer": "Hopkinton lies 8.4 miles south of our Marlborough base, which lets Dory's Cleaning Services plan terminal cleaning for outpatient suites around a last case that ends at a different hour every day. For a procedure suite in Hopkinton (ZIP 01748), the scope starts with how the crew is called in, not with a fixed arrival time printed on a contract.",
+ "sections": [
+  {
+   "heading": "The outpatient side of Hopkinton",
+   "paragraphs": [
+    "The town has 18,758 residents across 26.2 square miles. Its clinical footprint is outpatient: Milford Regional Urgent Care in Hopkinton, part of UMass Memorial Health since Milford Regional joined that system, together with dental and physical therapy offices and a senior living community. We cite these to sketch the market; none is described here as a customer."
+   ]
+  },
+  {
+   "heading": "Why a fixed start time fails",
+   "paragraphs": [
+    "A crew booked for a set hour meets one of two bad nights. If the list runs long, cleaners either wait in the hallway or start in a room that has not been released. If the list ends early, a soiled procedure room sits untouched for hours. Neither shows up on a log, but both show up in the morning.",
+    "Our service notes put it simply: terminal cleaning starts after the last case, and a center with variable end times needs a crew that can start on call."
+   ]
+  },
+  {
+   "heading": "Putting the call plan on paper",
+   "paragraphs": [
+    "An on-call arrangement only works when every part of it is written down before the first night:",
+    [
+     "Who places the call, usually the charge nurse or whoever closes the last room.",
+     "The trigger, for example the last patient leaving the procedure room rather than leaving the building.",
+     "The number that reaches the crew lead directly, plus a backup.",
+     "The latest start time the arrangement covers, and what happens on a night that goes beyond it.",
+     "Rooms set up for a first case the next morning, which the crew must leave exactly as found.",
+     "Where the release time and the completion time are recorded for each room."
+    ],
+    "Rooms can also be released one at a time. Starting in the first room freed shortens the night without anyone stepping into a room that is still in use."
+   ]
+  },
+  {
+   "heading": "After the call comes in",
+   "paragraphs": [
+    "Each procedure room gets a terminal clean high to low and clean to dirty, ending with the entire floor. Pre-op and recovery bays follow, then the clean side of sterile processing before the decontamination side, with separate equipment for each. Every room closes with a signed completion record.",
+    "The full method is on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). See [our Hopkinton page](/locations/hopkinton-ma) for other settings, and nearby suites in [Ashland](/services/ambulatory-outpatient/ashland-ma) and [Holliston](/services/ambulatory-outpatient/holliston-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the crew start with recovery while the last room is still running?",
+   "a": "Yes, once your nurses release the bays. That leaves the procedure rooms for last, when they are free, and keeps the night shorter."
+  },
+  {
+   "q": "What if no one calls?",
+   "a": "The written plan names a default, such as the crew lead checking in at an agreed time. That decision belongs in the scope, not on the phone at the end of a long day."
+  },
+  {
+   "q": "Who is the local health contact, and how do we start?",
+   "a": "Hopkinton Health Services, the town's board of health, is the municipal contact. Book a free walkthrough with our founder, Jeneva Thomas, at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); public listings and health-system announcements (market context, not clients); Hopkinton Health Services page."
+}

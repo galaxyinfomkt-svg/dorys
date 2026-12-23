@@ -1,0 +1,60 @@
+{
+ "meta": "Urgent care cleaning in Winchester, MA: a line-by-line split between clinical staff and the cleaning crew, so nothing in a walk-in clinic falls between them.",
+ "answer": "Most cleaning problems in a walk-in clinic start in the space between two job descriptions, where clinical staff assume housekeeping has it and housekeeping assumes the reverse. Dory's Cleaning Services, 22.1 miles west in Marlborough, cleans urgent care sites in Winchester, ZIP 01890, under an agreement that names an owner for every surface and task.",
+ "sections": [
+  {
+   "heading": "Walk-in care in a hospital town",
+   "paragraphs": [
+    "Winchester, 22,970 residents on 6 square miles, is home to Winchester Hospital, a 229-bed acute care community hospital in the Beth Israel Lahey Health system with emergency, surgical, cancer and maternity services. Its satellite outpatient centers are outside town. We mention it as context, not as a place we work. A walk-in clinic here sits a short drive from a full emergency department, and patients may well judge it by hospital standards."
+   ]
+  },
+  {
+   "heading": "Two lists, one building",
+   "paragraphs": [
+    "We write the split into the service agreement as two lists. Yours, the clinical side:",
+    [
+     "Sterilization and high-level disinfection of reusable instruments.",
+     "Devices used on patients, such as pulse oximeters, otoscopes and blood pressure cuffs.",
+     "Reusable face shields and other PPE, cleaned to the maker's instructions.",
+     "Sharps, medication areas and specimen handling.",
+     "Deciding when a room is clinically clear to clean."
+    ],
+    "Ours, the environment:",
+    [
+     "Exam tables, stretchers, counters, carts, chairs and door hardware.",
+     "Room turnover once a room is handed to us, with a signal back when done.",
+     "Waiting room, triage area, check-in and restrooms.",
+     "Floors, ordinary trash and transport of waste to your holding area.",
+     "Spill decontamination, logged with time, place and product."
+    ]
+   ]
+  },
+  {
+   "heading": "Why the clinical list matters to us",
+   "paragraphs": [
+    "Reusable PPE not reprocessed to the maker's instructions, because nobody trained staff to clean it, ranked first among Joint Commission infection control observations for ambulatory care in 2023. High-level disinfection and sterilization not done to instructions topped the list of most-cited higher-risk requirements that year. Neither is housekeeping work, and a cleaning company that claims it is creating a risk, not solving one. Naming those items as clinical in writing keeps them from drifting into the gap."
+   ]
+  },
+  {
+   "heading": "Weather and further reading",
+   "paragraphs": [
+    "Winchester sees about 118 freezing nights and 27 days that never warm above freezing, per NOAA normals, so the environment list grows each winter to include entry mats and salt film on vinyl. The full protocol is on our [urgent care cleaning page](/services/urgent-care-cleaning). Other healthcare settings in town are on [Winchester services](/locations/winchester-ma), and walk-in sites in [Woburn](/services/urgent-care-cleaning/woburn-ma) and [Lexington](/services/urgent-care-cleaning/lexington-ma) are nearby on our routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who cleans the rolling workstation and keyboard?",
+   "a": "We clean the handles and work surface as environmental surfaces, using a product the equipment maker allows. The split document names the item so there is no question."
+  },
+  {
+   "q": "What if our staff and your attendant disagree about a task?",
+   "a": "The written split decides it. If a task is missing from both lists, we add it to one of them with your site manager rather than leave it open."
+  },
+  {
+   "q": "Does the split change for an isolation room?",
+   "a": "The owners stay the same. Your staff decide that a room needs isolation handling and name the product for it; we carry out the terminal clean and log it apart from routine turns."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS 1991-2020 normals; Joint Commission infection control observations 2023; Winchester Board of Health; facility names are market context only."
+}

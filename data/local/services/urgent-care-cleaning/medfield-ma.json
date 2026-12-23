@@ -1,0 +1,55 @@
+{
+ "meta": "Urgent care cleaning for Medfield, MA: an area-by-area frequency plan for walk-in clinics, with a respiratory-season tier agreed at signing.",
+ "answer": "A cleaning schedule for a walk-in clinic should say how often each area is done, and that number is different for an exam room, a waiting room and a restroom. Dory's Cleaning Services, 16.8 miles northwest in Marlborough, writes that schedule area by area for urgent care sites serving Medfield, ZIP 02052, and adds a winter tier before the season starts.",
+ "sections": [
+  {
+   "heading": "Medfield's healthcare is rehab, not walk-in",
+   "paragraphs": [
+    "Medfield is a Norfolk County town of 12,799 on 14.4 square miles. The healthcare in our research leans toward recovery: Thomas Upham House, a post-surgery rehabilitation and skilled nursing facility, two physical therapy and sports medicine clinics, and two dental offices. No urgent care center is on record inside town lines. These are context, not customers.",
+    "A walk-in clinic opening here, or one nearby drawing Medfield patients, would be the only fast-access door in a town otherwise built around scheduled care."
+   ]
+  },
+  {
+   "heading": "How often, area by area",
+   "paragraphs": [
+    "A single line reading daily cleaning hides most of what matters. The schedule we propose splits the clinic by risk and sets a frequency for each part:",
+    [
+     "Exam rooms: patient-contact surfaces between every patient while open, a full clean at day's end.",
+     "Rooms flagged for isolation or respiratory illness: a terminal clean after use, as your policy directs.",
+     "Waiting room: shared surfaces several times a day, concentrated in your peak hours.",
+     "Restrooms: several passes a day in a busy center, plus a scrub after close.",
+     "Floors: daily, with spills handled as they happen."
+    ],
+    "The numbers inside several times a day get filled in on the walkthrough, from your own patient counts. Once written, they become what the log is checked against."
+   ]
+  },
+  {
+   "heading": "A winter tier written in July",
+   "paragraphs": [
+    "Respiratory season can push walk-in volume well beyond its summer level, and the wrong time to renegotiate is the week it happens. The contract can carry a seasonal tier from day one: more passes on waiting, triage, check-in and restrooms, more attendant hours at peak, and a set start and end. For an operator with sites in several towns, a floating staff pool keeps one call-out from stripping coverage at another site.",
+    "What never changes with volume is the product or its label wet time. Busier weeks change how often a surface is treated, not how long the disinfectant is given to work."
+   ]
+  },
+  {
+   "heading": "Medfield's cold, in numbers",
+   "paragraphs": [
+    "NOAA normals put Medfield at about 129 nights at or below freezing and some 49 inches of precipitation a year. That is the season the tier above is built for, and it is also when entrance matting and salt removal join the floor schedule. The full protocol is on our [urgent care cleaning page](/services/urgent-care-cleaning); for other settings see [Medfield services](/locations/medfield-ma), and nearby walk-in sites in [Walpole](/services/urgent-care-cleaning/walpole-ma) and [Norfolk](/services/urgent-care-cleaning/norfolk-ma) are on the same routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is it better to clean the waiting room on a clock or when it looks dirty?",
+   "a": "On a clock. The waiting room holds the most undiagnosed patients, and contamination there is rarely visible. A timed rotation, logged, shows that the passes happened."
+  },
+  {
+   "q": "Can the seasonal tier start early if illness arrives in October?",
+   "a": "The start date can be written as a trigger you control, such as a notice from your site manager, so it moves with the season rather than the calendar."
+  },
+  {
+   "q": "Does the frequency plan cover equipment our staff use on patients?",
+   "a": "No. Pulse oximeters, blood pressure cuffs and other patient devices stay with your clinical team under the maker's instructions. The plan covers the environment around them."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS 1991-2020 normals; Medfield Board of Health; facility names are market context only."
+}

@@ -1,0 +1,53 @@
+{
+ "meta": "Medical office cleaning in Framingham, MA: proof the exam rooms were cleaned, using fluorescent markers or ATP swabs logged room by room.",
+ "answer": "A cleaning log says a room was done; a verification test shows whether it was. For medical offices in Framingham, 6.5 miles from our Marlborough base, Dory's Cleaning Services can add fluorescent-marker or ATP checks to the scope, so a practice manager reads results instead of reassurances.",
+ "sections": [
+  {
+   "heading": "Offices along Route 9",
+   "paragraphs": [
+    "Framingham pairs a community hospital, Framingham Union Hospital, with a dense band of outpatient practices, many of them in the medical offices along Route 9. In a market with that many offices, a practice comparing cleaning vendors usually has impressions to go on. Verification replaces them with results. The hospital is named only to describe the local market."
+   ]
+  },
+  {
+   "heading": "Two tools, two questions",
+   "paragraphs": [
+    "Fluorescent markers answer a simple question: was this surface wiped? A small, nearly invisible dot goes on high-touch surfaces before the visit, such as the exam table edge, a rolling stool, a door handle or a faucet. Afterward, a UV light shows whether the dot is gone.",
+    "ATP swabs answer a different one: how much organic residue is left? A swab is drawn across a defined area and read in a handheld meter. The reading does not identify germs and can be skewed by some cleaning chemicals, so it is most useful as a trend on the same surfaces over time rather than a single pass or fail.",
+    "Neither tool replaces the cleaning, and neither should become the target. A crew that learns where the dots go and wipes only those has passed the test and missed the room, which is why rooms rotate and markers go on without notice."
+   ]
+  },
+  {
+   "heading": "Making the results useful",
+   "paragraphs": [
+    [
+     "Agree on the test surfaces before testing begins, and keep them fixed so results compare month to month.",
+     "Have someone other than the cleaner place the markers, ideally the practice manager or the infection prevention lead.",
+     "Test without notice on a rotating set of rooms.",
+     "Record every result in the log, misses included, with what was done about each."
+    ],
+    "A miss is information. It usually points to a surface missing from the room checklist or a cloth that ran dry halfway through, and both are fixable."
+   ]
+  },
+  {
+   "heading": "Related pages",
+   "paragraphs": [
+    "Our [medical office cleaning page](/services/medical-office-cleaning) holds the full protocol and the documents we leave on file. Other services in the city are on [our Framingham page](/locations/framingham-ma), and offices in [Ashland](/services/medical-office-cleaning/ashland-ma) and [Sudbury](/services/medical-office-cleaning/sudbury-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does a Framingham medical office have to verify cleaning this way?",
+   "a": "It is optional. Its value is that data is easier to defend than a description when a surveyor or a system infection preventionist asks how you know a room was cleaned."
+  },
+  {
+   "q": "Who handles public health locally?",
+   "a": "Framingham Public Health covers city matters. Clinic licensure runs through the Massachusetts Department of Public Health under 105 CMR 140."
+  },
+  {
+   "q": "How do we add verification to our scope?",
+   "a": "Raise it at the free on-site assessment, (978) 307-8107, and it becomes a line in the written scope with its own frequency."
+  }
+ ],
+ "sources": "Service documentation list (ATP or fluorescent-marker results); Framingham fact sheet (hospital, Route 9 note); Framingham Public Health; facility names are market context, not clients."
+}

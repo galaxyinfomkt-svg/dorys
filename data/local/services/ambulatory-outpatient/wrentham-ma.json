@@ -1,0 +1,53 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Wrentham, MA: endoscopy-style suites with a procedure room, a scope reprocessing room and recovery chairs.",
+ "answer": "An endoscopy suite is really three rooms with three different cleaning rules: the procedure room, the reprocessing room where scopes are handled, and the recovery area. Dory's Cleaning Services, based in Marlborough about 23 miles northwest of Wrentham, writes a separate sequence for each, because the mistakes that matter happen when one routine is stretched across all three.",
+ "derived": {"23": "22.6 miles from the Wrentham fact sheet, rounded"},
+ "sections": [
+  {
+   "heading": "Getting Wrentham's map right",
+   "paragraphs": [
+    "Wrentham, ZIP 02093, has 12,178 residents on 21.7 square miles. Its healthcare is mostly residential and state-run: All American Assisted Living at Wrentham and the Wrentham Developmental Center, a state intermediate care facility. One listing causes confusion. Franklin-Wrentham Family Medicine carries the town's name but sits in [Franklin](/services/ambulatory-outpatient/franklin-ma). A facilities director comparing vendors should know the outpatient picture before hearing anyone claim local procedure-room experience. None of the facilities named here are customers of ours."
+   ]
+  },
+  {
+   "heading": "Room one: where the procedure happens",
+   "paragraphs": [
+    "Between patients, your nurses and techs turn the room. After the final case of the day, the terminal clean is ours and covers the stretcher, its rails and controls, the monitor and tower exteriors, the procedure light, the scope holder hooks once the scopes are gone, IV poles and the full floor. Splash at stretcher height is part of the work in an endoscopy room, so lower cabinet fronts and the wall behind the stretcher get the same attention as the counters."
+   ]
+  },
+  {
+   "heading": "Room two: the reprocessing room",
+   "paragraphs": [
+    "Scopes, cleaning brushes, leak testers and the automated reprocessor are your trained staff's work under each manufacturer's instructions. Our crew does not handle any of it. What we clean is the room around that work, and the CDC outpatient checklist sets the rule: traffic runs one way, from soiled to clean.",
+    [
+      "Clean side first: drying cabinets' exteriors, clean counters your technicians have cleared, storage shelving fronts.",
+      "Dirty side last: sink exteriors and surrounding counters released to us, the floor around the decontamination sink, waste.",
+      "Separate cloths and a separate mop head for the dirty side, never carried back.",
+      "Nothing moved to reach a surface; if a tray or scope is in the way, the area is left and reported."
+    ]
+   ]
+  },
+  {
+   "heading": "Room three: recovery",
+   "paragraphs": [
+    "Endoscopy recovery may use reclining chairs or stretchers in open bays. Staff clean between patients; the nightly pass covers chair arms and controls, bay rails, call devices, curtains on your schedule, side tables and the floor under each position. Restrooms near recovery get a full clean, because recovering patients rely on them.",
+    "Each of the three rooms receives its own signed completion record. The full protocol and documentation list are on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient), and other care settings in town are on [our Wrentham page](/locations/wrentham-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will your crew wipe down the automated endoscope reprocessor?",
+   "a": "Only its exterior, only where the manufacturer permits it, and only with your team's approval. Everything inside the unit and all scope handling stays with your reprocessing staff."
+  },
+  {
+   "q": "What about suites in Foxborough or Norfolk?",
+   "a": "Both are neighboring towns on our routes; see [Foxborough](/services/ambulatory-outpatient/foxborough-ma) for that town's page."
+  },
+  {
+   "q": "Who is the local health contact in Wrentham?",
+   "a": "The Wrentham Board of Health. Clinic licensure sits with the Massachusetts DPH under 105 CMR 140. For a free walkthrough, call (978) 307-8107."
+  }
+ ],
+ "sources": "Census 2020 (population, land area); USPS (ZIP); Wrentham Board of Health; CDC Infection Prevention Checklist for Outpatient Settings; facility names are market context, not clients."
+}

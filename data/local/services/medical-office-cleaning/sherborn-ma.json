@@ -1,0 +1,48 @@
+{
+ "meta": "Medical office cleaning in Sherborn, MA, for a practice in an older building: floors, trim and fixtures matched to products that disinfect without damage.",
+ "answer": "If a medical office opens in Sherborn, odds are it will not sit in a purpose-built clinic; the town has almost no healthcare buildings at all. Dory's Cleaning Services plans the cleaning of a practice in an older or adapted space around one question that new offices skip: which disinfectant each floor, counter and fixture can tolerate night after night.",
+ "sections": [
+  {
+   "heading": "What Sherborn has, stated plainly",
+   "paragraphs": [
+    "Sherborn is a town of 4,401 residents in ZIP 01770, about 12.1 miles southeast of our Marlborough base. Our town file lists one general dental office and one outpatient physical therapy clinic, and no physician practice or hospital campus. One directory error is worth repeating: a rest home that several listings place at a Sherborn address is actually in Ashland.",
+    "A physician who sets up here is likely to lease space that was built for something else, perhaps near the Sherborn Center Local Historic District, where the building cannot simply be gutted and refitted with clinic finishes."
+   ]
+  },
+  {
+   "heading": "Disinfectants meet materials they were not tested on",
+   "paragraphs": [
+    "Clinic flooring and counters are chosen to take daily disinfection. Adapted space often is not. The product that keeps an exam table safe can strip a wood finish, cloud a stone sill or loosen the adhesive under an old vinyl tile, and the damage shows up months later as a surface that can no longer be cleaned properly.",
+    "During the walkthrough we sort every surface into one of three groups:",
+    [
+     "Patient-zone surfaces that must be disinfected: exam tables, rolling stools, blood pressure cuffs, sink handles, light switches and door hardware. Here the disinfectant is chosen first and the material has to cope, or be covered or replaced.",
+     "Finished surfaces outside the patient zone, such as wood trim, painted doors and hardwood in a consult room. These are cleaned with a product their finish allows, and disinfected only where hands touch.",
+     "Carpet and rugs, which are vacuumed with HEPA-filtered equipment on each visit and extracted on a periodic schedule."
+    ]
+   ]
+  },
+  {
+   "heading": "Floors decide more than you expect",
+   "paragraphs": [
+    "Exam rooms belong on a hard, sealed floor that can be damp-mopped every night. If an exam room in an adapted building still has carpet or unsealed wood, say so in the scope and plan the change; a spill of blood on carpet cannot be decontaminated the way OSHA expects for a hard surface. Hallways and waiting rooms can keep softer flooring if the cleaning schedule reflects it.",
+    "Seams deserve attention too. Gaps between old floorboards, cracked grout around a sink and worn thresholds trap soil that a mop cannot reach. We note those in the service log so the practice can repair them before they become a finding.",
+    "The general protocol is on our [medical office cleaning page](/services/medical-office-cleaning), and other settings in town are on [our Sherborn page](/locations/sherborn-ma). Offices in [Natick](/services/medical-office-cleaning/natick-ma) and [Medfield](/services/medical-office-cleaning/medfield-ma) are close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can our exam room keep its original wood floor?",
+   "a": "Only if the finish is sealed, intact and able to take nightly damp-mopping with the product your schedule names. Unsealed or gapped boards are better covered with sheet flooring."
+  },
+  {
+   "q": "Will hospital disinfectants damage antique hardware on our doors?",
+   "a": "Some can. We check the product label and the hardware material during the walkthrough. Where there is doubt, a test on a hidden spot comes before any use on the visible surface."
+  },
+  {
+   "q": "Is there a local body we should know about?",
+   "a": "Yes, the Sherborn Board of Health, which handles local matters, while the state Department of Public Health oversees clinics. Phone (978) 307-8107 if you would like a free walkthrough of the space."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); Sherborn fact file (facility listings, Ashland address note, local historic district); OSHA 29 CFR 1910.1030; facility types are market context, not clients."
+}

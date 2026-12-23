@@ -1,0 +1,61 @@
+{
+ "meta": "Medical office cleaning for Bolton, MA: who handles cuffs, scales and wall diagnostic sets, and what happens when a morning check finds something missed.",
+ "answer": "Bolton has no physician office on our town file, so this page is written for a practice that opens in ZIP 01740 or serves the town from just over the line. Dory's Cleaning Services works out of Marlborough, 7 miles to the south, and the guidance here covers two things a small medical office settles early: who cleans the equipment on the walls and floor of each exam room, and how a miss gets reported and fixed.",
+ "sections": [
+  {
+   "heading": "What our Bolton file records",
+   "paragraphs": [
+    "Bolton counted 5,665 residents in 2020 on 19.9 square miles. The healthcare listings we could confirm are Bolton Country Manor, the town's elderly housing complex rather than an assisted living residence, and a single dental office. We found no primary care, pediatric or specialty medical office with a Bolton address.",
+    "That is a reason to be precise, not a reason to skip the town. A family practice, a concierge physician or a satellite of a larger group could open here, and the first weeks are the easiest time to set the cleaning rules."
+   ]
+  },
+  {
+   "heading": "Equipment in the exam room, by owner",
+   "paragraphs": [
+    "The service file for medical offices lists the items patients and staff handle most. Each one needs an owner on paper:",
+    [
+     "Blood pressure cuffs and wall-mounted diagnostic sets: patient-contact devices, disinfected between patients by your clinical staff under your policy. The evening crew cleans the wall plate, the cord housing and the surrounding wall.",
+     "Exam table surface: wiped by staff between visits. At night the crew cleans and disinfects the full table, including the sides, step and the paper-roll holder.",
+     "Scale platform and height rod: touched by bare feet, shoes and hands. A nightly clean of the platform and the rod handle, unless your staff already disinfect them between patients.",
+     "Rolling stools and exam-room chairs: seat, back, base and casters at night.",
+     "Keyboards, mice and wall screens: cleaned with a product the equipment maker permits."
+    ],
+    "Writing the split down is what OSHA's bloodborne pathogens standard expects in a written cleaning schedule, and federal inspectors cited that standard thirty-three times across twelve inspections of physicians' offices between October 2024 and September 2025."
+   ]
+  },
+  {
+   "heading": "When something is missed",
+   "paragraphs": [
+    "Every vendor misses a surface eventually. What matters is how the practice finds out and what happens next. A workable loop for a small office:",
+    [
+     "Staff note the miss in the service log, in a sentence, with the room and the date.",
+     "The crew should read the log at the start of the next visit and correct the miss first.",
+     "The correction is written under the original note.",
+     "A miss that repeats goes to a phone call, at (978) 307-8107, rather than another line in the log."
+    ],
+    "Fluorescent markers or ATP swabs can be added on a periodic basis if the practice wants measured results instead of visual ones."
+   ]
+  },
+  {
+   "heading": "Further detail and nearby pages",
+   "paragraphs": [
+    "The full protocol is on our [medical office cleaning page](/services/medical-office-cleaning). Every setting we cover in town is listed on the [Bolton location page](/locations/bolton-ma), and practices a few miles away are covered on our [Hudson](/services/medical-office-cleaning/hudson-ma) and [Clinton](/services/medical-office-cleaning/clinton-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who in Bolton handles local environmental health?",
+   "a": "The Bolton Board of Health. A clinic that requires state licensure is overseen by the Massachusetts Department of Public Health under 105 CMR 140."
+  },
+  {
+   "q": "Do you take sharps containers or red bags?",
+   "a": "No. Sharps containers and regulated medical waste stay with your medical waste hauler. The crew empties general trash and recycling only."
+  },
+  {
+   "q": "How does a new practice start?",
+   "a": "Book a free on-site assessment by calling the number above. Our founder, Jeneva Thomas, has 22 years of clinical experience, and the written scope is drafted from that walk-through."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); 29 CFR 1910.1030; OSHA inspection data FY2025 (medical office service file); facility names are market context, not clients."
+}

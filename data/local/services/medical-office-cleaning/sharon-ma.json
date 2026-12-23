@@ -1,0 +1,48 @@
+{
+ "meta": "Medical office cleaning in Sharon, MA: we build the OSHA cleaning schedule around location, surface, soil and procedure, room by room, for small practices.",
+ "answer": "A Sharon medical office needs more than a cleaning checklist; federal OSHA rules ask for a written schedule built on four variables: where the surface sits, what it is made of, what soil reaches it and which procedures happen nearby. Dory's Cleaning Services works through those four questions with your practice manager at a free walkthrough and turns the answers into the document your staff keep on file.",
+ "sections": [
+  {
+   "heading": "Independent practices, and no hospital to borrow a policy from",
+   "paragraphs": [
+    "Sharon is a town of 18,575 residents in ZIP 02067, about 24.9 miles southeast of our Marlborough base. Our town file finds no hospital, surgery center or hospital-affiliated campus here; health care in Sharon is small independent medical and dental offices, and the nearest hospital-scale settings are in Foxborough and Norwood.",
+    "That matters for one reason. A practice that belongs to a large system usually inherits an environmental cleaning policy from it. An independent office in Sharon writes its own, and the cleaning schedule is the piece most often missing when someone finally asks to see it."
+   ]
+  },
+  {
+   "heading": "The four variables, worked through for one office",
+   "paragraphs": [
+    "Paragraph (d)(4)(i) of the bloodborne pathogens standard says the schedule and the method of decontamination depend on location, surface type, soil type and the procedures performed. Here is how each one changes the plan in an ordinary primary care suite.",
+    [
+     "Location. A consult office with a desk and two chairs is cleaned first and needs little more than dusting and a wipe of the door hardware. An exam room near the patient gets disinfected. The restroom comes last on every visit.",
+     "Surface type. Exam-table vinyl, laminate counters, stainless sink fixtures and fabric waiting chairs do not take the same product or the same cloth. A product that is right for the countertop may crack the table upholstery over a few months.",
+     "Soil type. Dust and fingerprints call for cleaning. Blood or other body fluid on a surface calls for cleaning followed by an EPA-registered disinfectant held wet for its label time, handled with the right protective equipment.",
+     "Procedures performed. A room where injections, wound care or blood draws happen sits on a tighter plan than a room used only for talking, because contamination there is expected rather than occasional."
+    ],
+    "Written out, those four answers become a table: one row per room or surface class, with the product, its contact time and the frequency in each column."
+   ]
+  },
+  {
+   "heading": "Where offices go wrong with the table",
+   "paragraphs": [
+    "The usual mistake is a single row that says \"disinfect all surfaces nightly.\" It sounds thorough, and it hides the decisions an inspector expects to see. A second mistake is a table that was accurate when the office opened and never changed after a treatment room was converted to a procedure room.",
+    "Our [medical office cleaning page](/services/medical-office-cleaning) explains the full protocol and the OSHA findings physician offices receive most often. Other healthcare settings in town are on [our Sharon page](/locations/sharon-ma), and offices in [Walpole](/services/medical-office-cleaning/walpole-ma) and [Stoughton](/services/medical-office-cleaning/stoughton-ma) are on nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "We only see patients in two exam rooms. Do we really need a written table?",
+   "a": "Yes. The OSHA requirement does not scale with size, and a two-room office can usually fit its whole schedule on one page. The value is that anyone covering for your manager can read it."
+  },
+  {
+   "q": "One of our rooms changed from consults to minor procedures. What should change?",
+   "a": "Its row in the table. The procedure variable moved, so the room needs disinfection on a tighter interval, and the log should show the date the new plan started."
+  },
+  {
+   "q": "Who handles local health questions in Sharon?",
+   "a": "The Sharon Health Department covers local matters, and clinics under state licensure answer to the Massachusetts Department of Public Health. Book the free walkthrough at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); OSHA 29 CFR 1910.1030(d)(4)(i); Sharon fact file (no hospital-scale facility in town); Sharon Health Department."
+}

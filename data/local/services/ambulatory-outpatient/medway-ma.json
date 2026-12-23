@@ -1,0 +1,55 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Medway, MA: choosing disinfectants that kill germs and still suit procedure lights, monitors and table pads.",
+ "answer": "In Medway (ZIP 02053), outpatient care gathers around the Main Street medical office building, where Milford Regional runs family medicine, pediatrics, women's health and sports medicine, with Milford Regional urgent care and diagnostic imaging also in town. For procedure and outpatient suites here, Dory's Cleaning Services begins with a question many scopes skip: is each product safe on your equipment, and not just effective against germs?",
+ "sections": [
+  {
+   "heading": "A town where the system sets the list",
+   "paragraphs": [
+    "Medway counts 13,115 residents and sits 14.5 miles southeast of our Marlborough base. Milford Regional is now part of UMass Memorial Health, and system-affiliated suites often inherit an approved product list from infection prevention at the system level. Medway's clinics and senior living are named here as market context; none is presented as a customer.",
+    "When a list already exists, our job is to work inside it and check it against the equipment in your rooms, not to arrive with a cart of our own preferences."
+   ]
+  },
+  {
+   "heading": "Two tests every product has to pass",
+   "paragraphs": [
+    "Effectiveness is the first test. The product should be EPA-registered for the organisms your policy names, with a label contact time your turnover can actually respect.",
+    "Compatibility is the second, and it is settled by a different document: the instructions from whoever made the procedure light, the boom, the monitor and the table pad. A disinfectant that works against germs can still cloud a light lens, haze a screen or crack table upholstery over months. A cracked pad is a surface that can no longer be disinfected reliably, so a compatibility mistake turns into an infection control problem slowly and quietly."
+   ]
+  },
+  {
+   "heading": "Building the product sheet",
+   "paragraphs": [
+    "Every outpatient scope we write carries a sheet that answers both tests in one place:",
+    [
+     "Each product by name, with its EPA registration number.",
+     "The label contact time, and the dilution if the product is mixed on site.",
+     "The surfaces it is approved for, drawn from the equipment makers' instructions.",
+     "Surfaces it must never touch, written in plain words for the crew.",
+     "The Safety Data Sheet, filed with the sheet itself."
+    ],
+    "Ask for the sheet to be reviewed whenever new equipment arrives in a procedure room, since a replacement light or table can come with different cleaning instructions from the one it replaced."
+   ]
+  },
+  {
+   "heading": "Where to read further",
+   "paragraphs": [
+    "Our terminal-clean sequence and documentation set are on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Settings we cover around town are on [our Medway page](/locations/medway-ma), and suites in [Holliston](/services/ambulatory-outpatient/holliston-ma) and [Sherborn](/services/ambulatory-outpatient/sherborn-ma) sit along nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our health system already picked the disinfectants. Do you bring your own?",
+   "a": "No. We work from the system list, confirm each product's EPA registration and contact time, and check it against your equipment instructions before the first night."
+  },
+  {
+   "q": "What happens if an approved product starts damaging a surface?",
+   "a": "We stop using it on that surface, note the change on the product sheet and tell your facilities director, so your infection prevention team can choose an alternative."
+  },
+  {
+   "q": "Who is the local health contact, and how do we start?",
+   "a": "The Medway Board of Health is the municipal contact. Our founder, Jeneva Thomas, offers a free walkthrough of your suite; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); health-system listings for the Main Street building (market context, not clients); EPA disinfectant registration; Medway Board of Health page."
+}

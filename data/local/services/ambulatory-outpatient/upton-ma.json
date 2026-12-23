@@ -1,0 +1,53 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Upton, MA: procedure lights, booms and equipment finishes cleaned to the manufacturer's instructions.",
+ "answer": "Upton has no procedure suite or surgery center on our records yet, so this page is written for a facilities director opening outpatient space in ZIP 01568 or running one just across the line. Dory's Cleaning Services works from Marlborough, 12 miles north, and the topic here is the overhead equipment that most cleaning scopes leave vague: surgical lights, booms and the finishes on them.",
+ "sections": [
+  {
+   "heading": "What Upton has today",
+   "paragraphs": [
+    "Upton is a town of 8,000 residents spread over 21.6 square miles. The only healthcare site in our town file is Upton Dental Care, a general dental practice, and our records show no significant clinical infrastructure beyond it. Neighboring towns on the same route include [Milford](/services/ambulatory-outpatient/milford-ma) and [Hopkinton](/services/ambulatory-outpatient/hopkinton-ma). We would rather say that plainly than pretend a market exists."
+   ]
+  },
+  {
+   "heading": "Overhead equipment is a finish problem first",
+   "paragraphs": [
+    "Procedure lights and equipment booms are handled by gloved hands all day, yet they are often cleaned last and with whatever product is on the cart. That is backward. A light head, its handle and the boom arm carry coatings, gaskets and plastics, and the equipment maker states which chemistries they tolerate. A disinfectant that works well on a stainless counter can craze a polycarbonate lens or leave a film on a painted arm over a few months.",
+    "So the first job in a new suite is reading the paperwork, not mixing a bucket. For each overhead item we want three facts on file:",
+    [
+      "the manufacturer and model, taken from the plate on the equipment itself;",
+      "the cleaning and disinfection agents the instructions for use permit;",
+      "any part that must never get wet, such as vents, control panels or seams around the lamp housing."
+    ],
+    "Those answers decide the product list for the room. Where the suite's preferred disinfectant is not on the equipment's approved list, we raise it with your infection preventionist before the first night rather than quietly substitute."
+   ]
+  },
+  {
+   "heading": "Working overhead without dropping soil",
+   "paragraphs": [
+    "In a terminal clean the room is worked high to low, so lights and booms come before anything beneath them. The light is switched off and allowed to cool. Handles, which take the most contact, get their own fresh cloth. The cloth stays damp rather than dripping, so no liquid runs into seams. Arms and articulating joints are wiped along their full reach, then the light is returned to its parking position so the morning team finds it where they expect.",
+    "Only after the overhead work is finished does the crew move to the procedure table, the carts and the full floor. Sterile supplies and instruments are never moved to reach a surface."
+   ]
+  },
+  {
+   "heading": "Before an Upton suite opens",
+   "paragraphs": [
+    "A new space is the right moment to write equipment-specific cleaning into the scope. At the free walkthrough we list every overhead item and its permitted products, then attach that list to the terminal-clean checklist. The complete protocol and documentation set are on our [ambulatory and outpatient service page](/services/ambulatory-outpatient), and other care settings in town appear on [our Upton page](/locations/upton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you clean the inside of the light head?",
+   "a": "No. Lamp housings, internal reflectors and electrical parts are service items for your biomedical vendor. We clean the exterior surfaces and handles the instructions for use allow."
+  },
+  {
+   "q": "Who regulates a new outpatient clinic in Upton?",
+   "a": "Massachusetts DPH licenses clinics under 105 CMR 140, and the Upton Board of Health handles local environmental health questions. Accredited centers will also answer to AAAHC or the Joint Commission."
+  },
+  {
+   "q": "How do we schedule a walkthrough?",
+   "a": "Call (978) 307-8107, Monday through Saturday between 5:00 AM and 7:00 PM. The on-site assessment is free."
+  }
+ ],
+ "sources": "Census 2020 (population, land area); USPS (ZIP); Upton Board of Health; equipment practice per CDC environmental infection control guidance; facility names are market context, not clients."
+}

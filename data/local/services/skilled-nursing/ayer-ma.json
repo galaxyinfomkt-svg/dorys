@@ -1,0 +1,54 @@
+{
+ "meta": "Skilled nursing cleaning in Ayer, MA built around the shower and tub room: who cleans the chair between baths and what housekeeping owns.",
+ "answer": "The bathing room is the one space in a nursing building where every resident who needs help with a shower passes through the same chair, the same floor and the same drain in a single day. Dory's Cleaning Services plans long-term care cleaning in Ayer around that room as a zone of its own, with a between-resident step for nursing and a full daily clean for housekeeping.",
+ "sections": [
+  {
+   "heading": "Ayer's care setting since 2024",
+   "paragraphs": [
+    "Ayer has 8,479 residents and lies 15.3 miles north of our Marlborough base. Nashoba Valley Medical Center closed permanently on 31 August 2024, and the town has had no emergency department since; the Groton Road medical office building is the clinical cluster that remains. Residential care on our record is Ayer Valley Rehab and Nursing, a skilled nursing and rehabilitation center, and Nashoba Park Assisted Living. Both appear here as market context only."
+   ]
+  },
+  {
+   "heading": "Two survey tags meet at the shower chair",
+   "paragraphs": [
+    "Shower chairs and lifts are named in F880, the infection control tag cited at 152 of 296 Massachusetts facilities, as shared equipment that has to be cleaned and disinfected between residents. Unsanitary tub and shower rooms are listed separately under F921, the environment tag. That one is cited far less often in the state, at 3 of 296 facilities, but when it appears the surveyor is usually describing something plain to see: film on the chair frame, hair in the drain, dark grout, clean towels stacked next to the toilet."
+   ]
+  },
+  {
+   "heading": "Splitting the room between two teams",
+   "paragraphs": [
+    "Between residents, the chair, the lift seat and any hand-held shower head belong to the nursing aide giving the bath, using the product and wet time on your approved list. Housekeeping owns the room itself, at least once a day and more often when your infection preventionist says so:",
+    [
+     "grab bars, shower controls and shelving first, then the walls within splash reach",
+     "tub or shower pan scrubbed, with the drain cover lifted and cleared",
+     "toilet and sink handled last among the fixtures, with a separate cloth",
+     "floor cleaned and left to dry fully before the next bath is scheduled",
+     "clean linen kept covered and out of the splash zone, soiled linen bagged rather than piled on the floor"
+    ],
+    "Grout lines, caulk and chair upholstery deserve a weekly look. Once mildew has worked under the caulk or a vinyl seat has split, the surface is beyond cleaning and needs maintenance, which F921 treats as a deficiency on its own."
+   ]
+  },
+  {
+   "heading": "Timing the clean around bath days",
+   "paragraphs": [
+    "Bath schedules are set by nursing, usually by wing and by shift. The housekeeping clean belongs right after the heaviest bath block, not before it, so the room starts the next block in the condition a surveyor expects. Ask for the bath calendar during the walkthrough and write the cleaning time into the scope rather than leaving it to habit.",
+    "Daily resident rooms, discharge cleans and outbreak steps are covered on our [skilled nursing cleaning page](/services/skilled-nursing), and the rest of our work in town is on the [Ayer page](/locations/ayer-ma). Long-term care pages for the next towns over: [Groton](/services/skilled-nursing/groton-ma) and [Harvard](/services/skilled-nursing/harvard-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What product should go on a shower chair between residents?",
+   "a": "The one your infection preventionist approved for that surface, applied so it stays wet for the full label time. When a resident has C. difficile, that changes to a sporicidal from EPA List K, which normally needs a longer wet time and sometimes a rinse step on the label."
+  },
+  {
+   "q": "Ayer has no hospital now. Does that change how a nursing building is cleaned?",
+   "a": "The method stays the same. What changes is where admissions and transfers come from, since they now arrive from hospitals outside town. Discharge and admission cleans still need to be timed with your admissions team."
+  },
+  {
+   "q": "How do we set up a visit?",
+   "a": "Phone (978) 307-8107, Monday to Saturday between 5:00 AM and 7:00 PM. The on-site assessment is free and ends with a written scope that includes the bathing room."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; CMS Health Deficiencies file, June 2026 refresh (F880, F921); Ayer Board of Health; facility names are market context, not clients."
+}

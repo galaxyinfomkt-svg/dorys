@@ -1,0 +1,51 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Millbury, MA: checking terminal cleans with supervisor rounds, fluorescent markers or ATP swabs, and trending results.",
+ "answer": "A signed log tells a surveyor that someone said a procedure room was clean; it does not show that the room was. For outpatient suites in Millbury (ZIP 01527), 15.7 miles southwest of our Marlborough base, Dory's Cleaning Services can pair each night's signatures with a check that is able to fail.",
+ "sections": [
+  {
+   "heading": "Millbury's care setting",
+   "paragraphs": [
+    "Millbury has 13,831 residents on 15.7 square miles, with UMass Memorial Medical Group's internal medicine office, a dental practice and a physical therapy clinic in town, and Worcester about 5.6 miles away. We list them to describe local care, not as accounts. Any procedure suite near the Worcester line runs under the same expectations as any other surgery center, and verification is one of them."
+   ]
+  },
+  {
+   "heading": "Three ways to test a terminal clean",
+   "paragraphs": [
+    [
+     "Supervisor round: a supervisor inspects named surfaces against a written checklist, marks each pass or fail, and rechecks anything that failed after it is corrected.",
+     "Fluorescent marker: small invisible marks are placed on chosen surfaces before the clean; afterward a UV light shows whether each mark was wiped away.",
+     "ATP swab: a swab of the surface is read in a handheld meter that reports organic residue against a threshold your center sets."
+    ],
+    "The round catches what an eye can see. The marker shows whether a surface was touched by a cloth at all. The swab gives a number that can be trended. Pairing the round with one of the other two covers both what is visible and what is not."
+   ]
+  },
+  {
+   "heading": "Choosing what to test",
+   "paragraphs": [
+    "Testing only the procedure table proves very little, since it is the surface everyone remembers. Spread the checks to the places that get skipped when a night runs long: the anesthesia cart, table controls, boom and light handles, kick buckets, the floor under the table, scrub sink handles, and the rails and call devices in pre-op and recovery bays. Rotate the chosen surfaces so the crew cannot predict them."
+   ]
+  },
+  {
+   "heading": "What happens with the results",
+   "paragraphs": [
+    "Results go into a monthly trend that your infection preventionist receives, broken down by room and surface. A failure is recorded, corrected and checked again, and the record keeps all three steps. A program that finds and fixes its own misses reads far better in front of a surveyor than one that reports none, because a perfect record usually means nobody was really looking.",
+    "The rest of our method is on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For every setting we serve in town see [our Millbury page](/locations/millbury-ma); suites in [Sutton](/services/ambulatory-outpatient/sutton-ma) and [Oxford](/services/ambulatory-outpatient/oxford-ma) are on nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who should place the fluorescent marks?",
+   "a": "Someone outside the night crew, such as your infection preventionist or our supervisor, so the cleaners do not know which surfaces were marked."
+  },
+  {
+   "q": "Does a failed ATP reading mean the room was unsafe?",
+   "a": "It means that surface carried more residue than your threshold. It is re-cleaned and re-tested, and the miss stays in the trend so patterns become visible."
+  },
+  {
+   "q": "Who is the local contact, and how do we arrange a visit?",
+   "a": "The Millbury Board of Health handles local environmental health. Our founder, Jeneva Thomas, offers a free assessment; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); public listings (market context, not clients); Millbury Board of Health page."
+}

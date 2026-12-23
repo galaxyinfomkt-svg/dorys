@@ -1,0 +1,49 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Ayer, MA: how the night crew knows a procedure room is released, and a record showing when each clean ended.",
+ "answer": "Since Nashoba Valley Medical Center closed on 31 August 2024, Ayer has had no hospital, and the clinical work left in town runs through the Groton Road medical office building and a few practices. For outpatient suites in Ayer (ZIP 01432), Dory's Cleaning Services plans the terminal clean around one fragile moment: the handoff when the last case ends and the room passes from clinical staff to the cleaning crew.",
+ "sections": [
+  {
+   "heading": "Ayer after the hospital",
+   "paragraphs": [
+    "Ayer is a town of 8,479 people on 8.9 square miles of land, 15.3 miles north of our Marlborough base. No emergency department replaced the one that closed; the satellite emergency facility UMass Memorial is building will stand in Groton, and it is not expected before 2027. What remains locally is outpatient care, with a nephrology clinic, a dental office and senior care nearby. Those names describe the market only; none of them is an account of ours.",
+    "For a facilities director that usually means a lean suite where the nurse who closes the last case may also lock the building. A cleaning plan has to fit that reality instead of assuming a hospital housekeeping department down the hall."
+   ]
+  },
+  {
+   "heading": "The handoff nobody writes down",
+   "paragraphs": [
+    "Plenty of terminal-clean problems begin before anyone picks up a cloth. A crew walks into a room that looks finished and cannot tell whether a late add-on is still coming, or whether the turnover team has already wiped the table. CMS Exhibit 351, the surveyor worksheet for surgery centers, asks separately about disinfection after each invasive procedure and about a daily terminal clean, so each event needs an owner and a time.",
+    "In a small building the release can stay simple:",
+    [
+     "The last clinician out marks each procedure room as released, with the time, on a sheet or board by the door.",
+     "A room still holding instruments, trays or sterile packs stays unreleased; our crew does not move them to reach a surface.",
+     "Recovery bays are released on their own line, since a patient may still be resting there after the rooms are free.",
+     "When a list runs late, the center calls the crew lead and the release time on the sheet moves with it."
+    ],
+    "The crew then signs a completion record for every room, so the file shows two times side by side: when the room was handed over and when its terminal clean finished."
+   ]
+  },
+  {
+   "heading": "Once the room is ours",
+   "paragraphs": [
+    "Work runs high to low and clean to dirty. Procedure lights and booms come first, then anesthesia cart and machine exteriors, monitors, cables and IV poles, the table with its positioning gear, kick buckets and step stools, and finally the whole floor, including the strip under fixed equipment. Pre-op and recovery bays get their rails and call devices wiped. General trash leaves with us; regulated waste stays for the hauler your center already contracts.",
+    "Our full protocol and the survey findings behind it are on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Other settings we cover in town are listed on [our Ayer page](/locations/ayer-ma), and outpatient suites in [Groton](/services/ambulatory-outpatient/groton-ma) and [Westford](/services/ambulatory-outpatient/westford-ma) share nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our case end times change every day. How does the crew know when to come in?",
+   "a": "Terminal cleaning starts after the last case, and a center with variable end times needs a crew that starts on call. The call procedure, who makes the call and the latest start it covers are agreed in writing at the assessment."
+  },
+  {
+   "q": "Who handles local environmental health questions in Ayer?",
+   "a": "The Ayer Board of Health is the municipal contact. Clinic licensure and surveys sit with the Massachusetts Department of Public Health under 105 CMR 140."
+  },
+  {
+   "q": "What happens at the first visit?",
+   "a": "Jeneva Thomas, our founder, walks the suite with your facilities director, looks at how rooms are released today and follows up with a written scope. The assessment is free; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); town facility research and closure records (market context, not clients); CMS Exhibit 351; Ayer Board of Health page."
+}

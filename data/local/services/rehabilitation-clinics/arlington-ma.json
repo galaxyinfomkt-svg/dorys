@@ -1,0 +1,53 @@
+{
+ "meta": "Rehabilitation clinic cleaning in Arlington, MA, for compact therapy gyms: moving equipment, reaching under it and resetting the floor every night.",
+ "answer": "In a town as dense as Arlington, a therapy gym is often compact, with plinths, a cardio row and a mat area fitted into a storefront or office floor. Dory's Cleaning Services plans the nightly clean of an Arlington rehab clinic around that tight footprint: what gets moved, in what order, and how the floor beneath the equipment is reached rather than skipped.",
+ "sections": [
+  {
+   "heading": "Outpatient therapy in a dense town",
+   "paragraphs": [
+    "Arlington packs 46,308 residents into 5.1 square miles of land, roughly 9,080 people per square mile, in ZIP codes 02474 and 02476, about 20.5 miles east of our Marlborough base. The town has no hospital. Outpatient care runs through hospital-affiliated medical offices and private clinics, and our town file lists two outpatient physical therapy clinics along with a skilled nursing and rehabilitation center. The nursing center's rehab unit is a different setting with a different regulator; this page is about the outpatient gym. Facility names in our file are market context, not accounts of ours.",
+    "In a town this dense, clinic space is rarely generous, and that changes the cleaning more than most directors expect."
+   ]
+  },
+  {
+   "heading": "When there is no room to work around",
+   "paragraphs": [
+    "In a spacious gym, a crew can clean around a treadmill and still reach most of the floor. In a compact one, the treadmill, the plinths and the mat stack cover a large share of it, and the floor under them collects skin debris, tape backing, lost hair ties and dust that a mop pushed along the edges never touches.",
+    "The order of a compact-gym visit matters for that reason:",
+    [
+     "Clear loose items first: balls, rollers, step boxes and bands go to the designated clean or soiled area, never piled on a plinth.",
+     "Clean and disinfect the equipment surfaces in place, from grips and handrails down to bases, so nothing drips onto a finished floor.",
+     "Lift and move what can be moved safely: mats stood up, wheeled plinths rolled aside, light stools stacked.",
+     "Damp-mop the exposed floor with a product suited to the flooring, letting it stay wet for the label time.",
+     "Return every item to its marked place, so the first therapist in the morning finds the gym as they left it."
+    ],
+    "Heavy cardio machines and fixed parallel bars stay put. Under them, the crew uses a flat mop or an extension tool on a schedule written into the scope, and reports any spill or debris it cannot reach."
+   ]
+  },
+  {
+   "heading": "The sidewalk comes in with every patient",
+   "paragraphs": [
+    "Storefront clinics on busy streets take in grit from the sidewalk. A walk-off mat at the door, cleaned or swapped on a set interval, keeps that grit off the mat area where patients lie down. It is a small item that protects the most important floor in the gym.",
+    "The full approach, including the CDC findings rehab clinics see most often, is on our [rehabilitation clinic cleaning page](/services/rehabilitation-clinics). Other settings in town are on [our Arlington page](/locations/arlington-ma), and gyms in [Belmont](/services/rehabilitation-clinics/belmont-ma) and [Lexington](/services/rehabilitation-clinics/lexington-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is it safe for a cleaning crew to move our plinths?",
+   "a": "Only wheeled or light plinths, with locks released and set again afterward. Electric high-low tables and anything bolted down stay in place, and the scope says which is which."
+  },
+  {
+   "q": "How often should the floor under the cardio machines be cleaned?",
+   "a": "On a fixed interval set at the walkthrough according to how heavily the gym is used, and right away if a spill runs underneath. The log records each pass."
+  },
+  {
+   "q": "Where do Arlington clinics take local health questions?",
+   "a": "To the Arlington Health Department. State-level clinic oversight belongs to the Massachusetts Department of Public Health. To have Jeneva Thomas walk your gym at no charge, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Arlington fact file (facilities, no hospital); CDC outpatient guidance; facility names are market context, not clients.",
+ "derived": {
+  "9080": "46,308 residents / 5.1 sq mi = 9,080 per sq mi"
+ }
+}

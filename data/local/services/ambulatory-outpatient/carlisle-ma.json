@@ -1,0 +1,55 @@
+{
+ "meta": "Ambulatory and outpatient cleaning near Carlisle, MA: the infection control training file surveyors ask for on cleaning staff, and what it should hold.",
+ "answer": "Carlisle has no surgery center, endoscopy room or clinic building; the only healthcare practice on record in town is a dental office. For outpatient suites in the towns around it, Dory's Cleaning Services answers a survey question that catches many centers off guard: can you prove that the people who clean your procedure rooms were trained in infection control?",
+ "sections": [
+  {
+   "heading": "A quiet town, plainly described",
+   "paragraphs": [
+    "Carlisle spreads 5,237 residents over 15.3 square miles, 16.4 miles northeast of our Marlborough base. There is no procedure suite to point to here, and we would rather say so than invent one. The outpatient work this page describes takes place in nearby towns such as Chelmsford and Acton, and the subject travels well: it is a record, not a room."
+   ]
+  },
+  {
+   "heading": "The worksheet names cleaners as a group",
+   "paragraphs": [
+    "CMS Exhibit 351, the infection control worksheet surveyors carry into surgery centers, lists cleaning staff as their own training category in questions 19, 19b, 19d and 19e, and asks for documentation, not a verbal assurance. Those questions tie back to 42 CFR 416.51(b). A contractor's crew falls inside that category the moment it works in your procedure rooms, so a training gap on the vendor side becomes your finding."
+   ]
+  },
+  {
+   "heading": "What the file should contain",
+   "paragraphs": [
+    "A training record that holds up is specific to the person and to your building. For each crew member assigned to the center, ask for:",
+    [
+     "The date and topic of every session, with the trainer's name.",
+     "Personal protective equipment: what to wear, when, and how to remove it without contaminating hands.",
+     "Product handling, including each disinfectant's label contact time and dilution if it has one.",
+     "Blood spill response, matched to the written procedure the center keeps.",
+     "Site rules such as how rooms are released, where the sterile processing boundary sits and which items are never touched.",
+     "A competency sign-off by a supervisor who watched the work, and the date the refresher is due each year."
+    ],
+    "Records like these belong on site, filed where your infection preventionist can hand them over during survey without phoning anyone."
+   ]
+  },
+  {
+   "heading": "When the crew changes",
+   "paragraphs": [
+    "Turnover is where training files break. A substitute who covers one sick night is still cleaning your procedure rooms, so that person needs a record in the folder before the first shift, not after. Ask any vendor, us included, how a replacement gets trained and documented, and how quickly the file is updated.",
+    "Our protocol detail is on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For other settings in town see [our Carlisle page](/locations/carlisle-ma), and for nearby suites see [Chelmsford](/services/ambulatory-outpatient/chelmsford-ma) and [Acton](/services/ambulatory-outpatient/acton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does our own staff training cover the cleaning contractor?",
+   "a": "Only if your records show the contractor's people attended. Splitting the work often reads cleaner in a file: the vendor trains and documents the basics, and your infection preventionist adds a session on rules specific to your center."
+  },
+  {
+   "q": "How often should cleaning staff be retrained?",
+   "a": "At least once a year, plus whenever a product, procedure or room layout changes. Each refresher gets its own dated entry."
+  },
+  {
+   "q": "Who is Carlisle's health contact, and how do we book an assessment?",
+   "a": "The Carlisle Board of Health handles local environmental health. Our founder, Jeneva Thomas, offers a free on-site assessment; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); CMS Exhibit 351 questions 19-19e; 42 CFR 416.51(b); Carlisle Board of Health page."
+}

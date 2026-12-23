@@ -1,0 +1,55 @@
+{
+ "meta": "Medical office cleaning in Stow, MA, starting with the supply closet: labeled products, current safety data sheets, correct dilution and storage.",
+ "answer": "The janitor's closet is the least visited room in most Stow medical offices and one of the first an inspector opens. Dory's Cleaning Services sets up that closet for a Stow practice so that every product on the shelf has its label, its safety data sheet and a known contact time, and nothing in it is expired, mislabeled or mixed by guesswork.",
+ "sections": [
+  {
+   "heading": "Six miles from our base",
+   "paragraphs": [
+    "Stow sits about 6.1 miles north of our Marlborough base, in ZIP 01775, with 7,174 residents. Its healthcare is small and residential: a rest home and two dental offices appear in our town file, and no hospital system has a location here. A physician office in Stow is therefore likely to be a single practice, without a facilities department to keep the supply room in order."
+   ]
+  },
+  {
+   "heading": "What an inspector looks for on the shelf",
+   "paragraphs": [
+    "The CDC checklist for outpatient settings reaches into the supply closet, even though no patient ever sees it: it expects products used within shelf life and stored as labeled, and it expects the people who clean to have the protective equipment their chemicals require. Walk in and ask these questions:",
+    [
+     "Does every container carry its original label, or a secondary label that matches it, including spray bottles filled from a concentrate?",
+     "Is there a current safety data sheet on site for each product, in a binder or folder your staff can find without calling anyone?",
+     "Is each disinfectant within its shelf life, and for diluted products, is the mix date written on the bottle?",
+     "Are products stored the way the label asks, away from heat and off the floor, with incompatible chemicals kept apart?",
+     "Is the protective equipment each label requires, gloves at minimum, actually stocked next to the product?"
+    ],
+    "A no to any of these is a common finding, and each one takes little more than an afternoon to put right."
+   ]
+  },
+  {
+   "heading": "Dilution is where contact time quietly fails",
+   "paragraphs": [
+    "A concentrate mixed too weak may not kill what the label promises, however long the surface stays wet. Mixed too strong, it leaves residue, damages exam-table vinyl and irritates the people using it. The label states the ratio. The fix is a measured dispenser or premeasured packets and a written mix date, rather than a free pour into a bucket.",
+    "Ready-to-use products avoid the problem, and for a small Stow office they are often the simpler choice. Either way, our product list for your file names each item, its EPA registration number and its label contact time, so the shelf and the paperwork agree."
+   ]
+  },
+  {
+   "heading": "Keep the closet out of the clean zone",
+   "paragraphs": [
+    "Mop heads, buckets and restroom cloths belong in a space apart from clean supplies and patient items. A cleaning visit starts in the cleanest rooms and ends at the restroom and the soiled utility area, and the closet should be where that path ends, not a shelf in the room where exam gowns are kept.",
+    "The full method is on our [medical office cleaning page](/services/medical-office-cleaning). Other settings in town are on [our Stow page](/locations/stow-ma), and offices in [Maynard](/services/medical-office-cleaning/maynard-ma) and [Hudson](/services/medical-office-cleaning/hudson-ma) are a few miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do the safety data sheets have to be paper?",
+   "a": "Staff need ready access, and paper in a labeled binder is the most dependable form in a small office. An electronic copy works too if everyone knows how to reach it during a power or network outage."
+  },
+  {
+   "q": "Can our staff use your products for between-patient wipes?",
+   "a": "That is your clinical decision. If they do, the same label, contact time and storage rules apply, and the product belongs on the list in your file."
+  },
+  {
+   "q": "Who covers local health matters in Stow?",
+   "a": "The Stow Board of Health, with health agent services from the Nashoba Associated Boards of Health at (978) 772-3335. For a free walkthrough with us, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); Stow fact file (facilities, Board of Health); CDC Infection Prevention Checklist for Outpatient Settings; EPA product registration; facility types are market context, not clients."
+}

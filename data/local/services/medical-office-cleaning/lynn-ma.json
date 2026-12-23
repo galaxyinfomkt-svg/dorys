@@ -1,0 +1,55 @@
+{
+ "meta": "Medical office cleaning in Lynn, MA: what happens when blood or broken glass is found after hours, step by step, and how it is recorded.",
+ "answer": "Most nights in a Lynn medical office are routine. The ones that are not tend to start with a discovery: a dried blood spot under an exam table, a cracked vial at the bottom of a can. Dory's Cleaning Services, based 31.4 miles to the west in Marlborough, works to a written sequence for those moments in Lynn's outpatient offices.",
+ "sections": [
+  {
+   "heading": "An outpatient city",
+   "paragraphs": [
+    "Lynn is a city of 101,253 with outpatient medical offices and behavioral health care but no general acute care hospital; the Mass General Brigham Healthcare Center in Lynn is an outpatient site. Much of the city's everyday medicine therefore happens in physician offices, where blood draws and minor wound care take place in ordinary exam rooms. Names here are market context only.",
+    "Lynn sits about two miles from the coast, and its building stock is old: 46 percent of homes date from before 1940. Offices in older buildings tend to have more seams, gaps and worn floors where a spill can settle, which is part of why the sequence below starts with looking."
+   ]
+  },
+  {
+   "heading": "Blood found during the visit",
+   "paragraphs": [
+    "OSHA expects a spill to be decontaminated immediately, not held for the next scheduled clean. When the crew finds blood or other potentially infectious material, the order is:",
+    [
+     "stop and keep others away from the area",
+     "put on gloves and the eye protection the product label calls for",
+     "absorb and lift the visible material with disposable towels",
+     "clean the surface, then apply an EPA-registered disinfectant with a bloodborne pathogen claim and keep it wet for the label time",
+     "bag the waste and leave it for your staff to route under your waste rules",
+     "log the location, time, product and action, and tell your designated contact"
+    ],
+    "Spills that happen during clinic hours belong to your staff on the spot; this sequence covers what is discovered after close."
+   ]
+  },
+  {
+   "heading": "Glass is never picked up by hand",
+   "paragraphs": [
+    "Broken glassware that may be contaminated comes up with a brush and dustpan, tongs or forceps. Fragments go into the puncture-resistant container your staff designate, and the surface around them is cleaned and then disinfected. Nobody reaches into a can to fish out glass. If there is any doubt about remaining sharps, the spot is marked off and flagged for staff in the morning rather than handled with a guess."
+   ]
+  },
+  {
+   "heading": "Related reading",
+   "paragraphs": [
+    "The full protocol is on our [medical office cleaning page](/services/medical-office-cleaning). Other services in the city are on [our Lynn page](/locations/lynn-ma), and offices in [Peabody](/services/medical-office-cleaning/peabody-ma) and [Wakefield](/services/medical-office-cleaning/wakefield-ma) are on nearby routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should the spill sequence appear in our exposure control plan?",
+   "a": "The cleaning vendor's part of it should, so your plan and the crew's practice match. Ask for the sequence to be attached to the written schedule."
+  },
+  {
+   "q": "Who is Lynn's local health authority?",
+   "a": "Lynn Public Health covers city-level matters. Clinic licensure and surveys run through the Massachusetts Department of Public Health."
+  },
+  {
+   "q": "Can we walk our office's risk spots together?",
+   "a": "Yes, during a free on-site assessment. Call (978) 307-8107, Monday through Saturday."
+  }
+ ],
+ "sources": "OSHA 29 CFR 1910.1030(d)(4)(ii)(A) and (D); Lynn fact sheet (population, facilities, no acute care hospital); Lynn Public Health; facility names are market context, not clients."
+}

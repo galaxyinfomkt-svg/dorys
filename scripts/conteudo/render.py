@@ -80,7 +80,10 @@ def render(kind, key, d):
         return r
     city = d["city"]
     hero = [c for c in cs if 'class="hero' in c][0]
-    hero = re.sub(r'<p class="hero__subtitle">.*?</p>', "", hero, count=1, flags=re.S)
+    # selos ficam (Rhai 23/12 15h58): subtitulo com "insured"/"licensed" continua no mesmo lugar e texto
+    sub = re.search(r'<p class="hero__subtitle">(.*?)</p>', hero, re.S)
+    if sub and not re.search(r"(?i)insured|licensed", sub.group(1)):
+        hero = hero.replace(sub.group(0), "", 1)
     crumb = [c for c in cs if c.startswith('<nav class="breadcrumb')]
     main = [hero] + crumb + [body(loc, city)]
     if kind == "services":

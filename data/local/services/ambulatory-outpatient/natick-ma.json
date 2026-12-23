@@ -1,0 +1,52 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Natick, MA: keeping the sterile processing room one-directional when housekeeping works the space at night.",
+ "answer": "Natick's hospital campus has changed character: the Leonard Morse emergency department closed in October 2020, and in February 2025 MetroWest filed to discontinue its operating rooms and remaining acute units as the campus turns to behavioral health. For outpatient procedure suites in Natick (ZIP 01760), Dory's Cleaning Services pays particular attention to the room where instruments are reprocessed, since cleaning is an easy way to break its workflow.",
+ "sections": [
+  {
+   "heading": "What changed on the Leonard Morse campus",
+   "paragraphs": [
+    "Leonard Morse, run by Tenet Healthcare under the MetroWest Medical Center name, is now a behavioral health specialty hospital and should not be described as a general hospital. Natick, with 37,006 residents and 11.2 miles east of our Marlborough base, keeps a range of dental and physical therapy offices. These names give context for the market; none is offered as a customer."
+   ]
+  },
+  {
+   "heading": "One direction, contaminated to clean",
+   "paragraphs": [
+    "The CDC Infection Prevention Checklist for Outpatient Settings, Section II item C, calls for a one-directional workflow in the reprocessing area, moving from contaminated toward clean and sterile, with soiled and clean workspaces clearly apart. Clinicians design that flow; housekeeping can undo it in a single pass with one cart, one bucket and one set of cloths carried from the dirty sink to the sterile storage shelf.",
+    "Our crews reverse the instinct to start where the mess is:",
+    [
+     "Separate cloths, mop heads and buckets are assigned to the decontamination side and never cross into the clean side.",
+     "The clean and sterile side is cleaned first, while the crew's equipment is still fresh.",
+     "Decontamination is cleaned last, and the crew leaves from that side instead of walking back through the clean area."
+    ]
+   ]
+  },
+  {
+   "heading": "Lines the crew does not cross",
+   "paragraphs": [
+    "Instrument cleaning, high-level disinfection and sterilization belong to your sterile processing staff, following each device maker's instructions. Our people do not move instruments, trays or sterile packs to reach a counter; they clean around them or ask a technician to move the item. Counters are cleaned once technicians release them, and sterilizer exteriors only where the manufacturer's instructions allow it and your team has said yes.",
+    "Spelling this out protects the center. A surveyor who finds housekeeping handling devices has found a far bigger problem than a dusty shelf."
+   ]
+  },
+  {
+   "heading": "More detail and nearby suites",
+   "paragraphs": [
+    "Our procedure room sequence is on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For every setting we serve in town, see [our Natick page](/locations/natick-ma); suites in [Sherborn](/services/ambulatory-outpatient/sherborn-ma) and [Wayland](/services/ambulatory-outpatient/wayland-ma) are close by."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Why clean the clean side first when decontamination is messier?",
+   "a": "So nothing from the soiled sinks rides into sterile storage on a cloth, a mop or a shoe. Finishing on the dirty side means the crew carries contamination out, not in."
+  },
+  {
+   "q": "Can one person clean both sides on the same night?",
+   "a": "Yes, if they finish the clean side, switch to the decontamination equipment and leave from there."
+  },
+  {
+   "q": "Who handles local health questions, and how do we start?",
+   "a": "The Natick Health Department is the municipal contact. A free walkthrough with our founder, Jeneva Thomas, starts with a call to (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); MetroWest Medical Center filings and public reports (campus status; market context, not clients); CDC Infection Prevention Checklist for Outpatient Settings; Natick Health Department page."
+}

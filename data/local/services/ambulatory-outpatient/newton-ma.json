@@ -1,0 +1,55 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Newton, MA: pre-op and recovery bays cleaned surface by surface, because surveyors treat them as patient care space.",
+ "answer": "Newton holds the main Newton-Wellesley Hospital campus and the Newton-Wellesley Ambulatory Care Center at 159 Wells Avenue, both in the Mass General Brigham system. In outpatient settings like these, Dory's Cleaning Services gives pre-op and recovery bays the same attention as the procedure room, since a surveyor counts every bay as patient care space.",
+ "sections": [
+  {
+   "heading": "Getting Newton's geography right",
+   "paragraphs": [
+    "The name causes confusion. The main Newton-Wellesley campus is in Newton, while its Outpatient Surgery Center and a second ambulatory care center are in Wellesley. Wells Avenue is an office park, not a recognized medical district. With 88,923 residents, Newton sits 17.6 miles east of our Marlborough base. Facilities are named here to describe the market; none is presented as an account."
+   ]
+  },
+  {
+   "heading": "Why the bays slip",
+   "paragraphs": [
+    "Attention flows to the procedure room. The bays are turned by nurses between patients, which is the right split, but the daily full clean of each bay then risks being treated as an afterthought. CMS Exhibit 351, Section IV item C, asks whether patient care surfaces are cleaned and disinfected regularly, when spills occur and when visibly contaminated. A recovery bay is exactly such a surface set, and it carries body fluids, dressings and frequent hand contact through the day."
+   ]
+  },
+  {
+   "heading": "A bay, surface by surface",
+   "paragraphs": [
+    "The daily clean of each pre-op and recovery bay should name what is touched rather than say bay done:",
+    [
+     "Stretcher rails, side controls and the underside edge people grab to steady themselves.",
+     "The call device and the length of its cord.",
+     "The monitor housing, its cables and the IV pole, top to base.",
+     "The bedside table, visitor chair and sanitizer dispenser.",
+     "Curtain tracks and hems, with curtains changed on the schedule your policy sets.",
+     "The floor under the stretcher, reached by moving it rather than mopping around it."
+    ],
+    "A bay your nurses have released can be cleaned while the last case is still running, which leaves the procedure rooms for the end of the night."
+   ]
+  },
+  {
+   "heading": "Curtains are their own record",
+   "paragraphs": [
+    "Privacy curtains are easy to forget because they look clean long after they stop being clean. Your infection prevention policy decides how often they change and what triggers an early change; each swap then belongs on the completion record with its date and bay, so the file can answer when a given curtain last came down.",
+    "Our full ambulatory method is on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). For all settings we cover in the city see [our Newton page](/locations/newton-ma); suites in [Brookline](/services/ambulatory-outpatient/brookline-ma) and [Needham](/services/ambulatory-outpatient/needham-ma) are close."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who cleans a bay between two patients?",
+   "a": "Your clinical staff, under your policy. Our crew handles the full daily clean of every bay and the surrounding space, and can take over between-patient turns only if the scope assigns them."
+  },
+  {
+   "q": "Can call devices be wiped with the same product as the rails?",
+   "a": "Only if the device maker's instructions allow it. We check compatibility for each item and record it on the product sheet."
+  },
+  {
+   "q": "Who is the local health contact, and how do we start?",
+   "a": "Newton Health and Human Services is the municipal contact. Call (978) 307-8107 to book a free walkthrough with our founder, Jeneva Thomas."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); Mass General Brigham and Newton-Wellesley public listings (market context, not clients); CMS Exhibit 351 Section IV item C; Newton Health and Human Services page."
+}

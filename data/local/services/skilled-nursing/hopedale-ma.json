@@ -1,0 +1,52 @@
+{
+ "meta": "Skilled nursing cleaning around Hopedale, MA: how an administrator can check that resident rooms were truly cleaned, not just signed off.",
+ "answer": "A signed log proves someone was in the room; it does not prove the bed rail was disinfected. For long-term care operators around Hopedale, Dory's Cleaning Services builds an inspection step into the scope, so the administrator and the infection preventionist can check the work with their own eyes and their own tools.",
+ "sections": [
+  {
+   "heading": "Hopedale's care map",
+   "paragraphs": [
+    "Hopedale is a town of 6,017 on 5.2 square miles, 15.4 miles south of our Marlborough base. Its residential care on our record is senior living: Atria Draper Place, with assisted living, memory care and independent living, and Hopedale Commons West, an assisted living residence. No skilled nursing facility is listed in town, so this page is written for administrators in the surrounding Blackstone Valley and MetroWest buildings."
+   ]
+  },
+  {
+   "heading": "Why checking matters as much as cleaning",
+   "paragraphs": [
+    "Surveyors cite what they observe. Under F880, the most-cited tag nationally, they look at whether shared equipment and surfaces are actually cleaned between residents. A building that never checks its own housekeeping learns about gaps from the survey team. A building that checks every week learns about them on a Tuesday and fixes them by Thursday."
+   ]
+  },
+  {
+   "heading": "Three ways to look at the work",
+   "paragraphs": [
+    [
+     "Visual walk-through: the supervisor or administrator picks rooms at random after they are logged as done and looks at the high-touch set, from bed rails and call button to toilet seat and door handle.",
+     "Fluorescent marking: an infection preventionist places small invisible marks on chosen surfaces before cleaning, then checks with a UV light afterward to see which marks were removed.",
+     "ATP swabs: a handheld reader measures organic residue on a surface. It does not identify germs, but a high reading on a surface logged as clean is a clear signal."
+    ],
+    "None of these tools needs to be used on every room. A small, unannounced sample each week, rotated across units and shifts, is enough to show patterns."
+   ]
+  },
+  {
+   "heading": "What to do with the results",
+   "paragraphs": [
+    "The value lies in what happens next. Results should be written down by surface and unit, shared with housekeeping within the week, and compared over time. If the over-bed table keeps failing, the fix may be technique, a cloth that runs out of clean faces, or a product that dries before its contact time. Each has a different remedy.",
+    "Ask any bidder how they respond to a failed check and who attends the follow-up. Results also belong in your QAPI discussions, where infection control trends are reviewed alongside clinical ones.",
+    "The underlying cleaning method is on our [skilled nursing cleaning page](/services/skilled-nursing), and our services in town are on the [Hopedale page](/locations/hopedale-ma). Nearby long-term care pages: [Mendon](/services/skilled-nursing/mendon-ma) and [Upton](/services/skilled-nursing/upton-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should housekeeping staff know when an inspection will happen?",
+   "a": "Not the specific room or day. Unannounced sampling shows the routine as it really runs. Staff should know that checks happen and see the results, so the process feels like coaching rather than a trap."
+  },
+  {
+   "q": "Where do local health questions go in Hopedale?",
+   "a": "To the Hopedale Board of Health. Long-term care surveys are a state job, carried out by DPH against the CMS participation rules."
+  },
+  {
+   "q": "How does a first visit work?",
+   "a": "Our founder, Jeneva Thomas, walks the building with you at no cost and drafts a written scope that includes an inspection plan. Call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; CMS Health Deficiencies file, June 2026 refresh (F880); Hopedale Board of Health; facility names are market context, not clients."
+}

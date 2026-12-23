@@ -1,0 +1,56 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in Quincy, MA: one set of cleaning records that answers AAAHC, the Joint Commission and state clinic licensure alike.",
+ "answer": "Quincy is the largest Massachusetts city without an acute care hospital or emergency department, and its 101,636 residents are served by outpatient sites such as the Beth Israel Lahey Health Care Center in Quincy, Beth Israel Deaconess HealthCare in the Crown Colony area and Manet Community Health Center. Dory's Cleaning Services, 28.4 miles west in Marlborough, keeps outpatient cleaning records that read the same whichever survey team walks in next.",
+ "sections": [
+  {
+   "heading": "Outpatient care carries the load",
+   "paragraphs": [
+    "Inpatient care in Quincy ended in 2014 and the satellite emergency department closed in 2020. Beth Israel Lahey Health and South Shore Health are the systems active in the city, alongside dental and physical therapy practices across its ZIP codes, 02169 among them. Crown Colony is a general office park, not a medical district. These facilities are named for context and are not accounts."
+   ]
+  },
+  {
+   "heading": "Different surveyors, largely the same questions",
+   "paragraphs": [
+    "An outpatient center may answer to AAAHC, the Joint Commission and the Massachusetts Department of Public Health, which licenses clinics under 105 CMR 140. Each body has its own format and emphasis, but on environmental services they ask for much the same evidence. Running three parallel logs to satisfy three audiences wastes hours and invites contradictions between them."
+   ]
+  },
+  {
+   "heading": "The evidence set",
+   "paragraphs": [
+    "One file, kept on site, can answer all of them:",
+    [
+     "A product list with EPA registration numbers and label contact times.",
+     "Room-level cleaning and terminal-clean logs with time and initials.",
+     "Safety Data Sheets for every product in use.",
+     "Training and competency records for each cleaner assigned to the center.",
+     "Spill response logs.",
+     "A written protocol mapped to a named national guideline.",
+     "Fluorescent-marker or ATP results, where the center has chosen to verify."
+    ],
+    "What changes from survey to survey is presentation. We align the log format to whichever body is due next, rather than rebuilding the file each time."
+   ]
+  },
+  {
+   "heading": "Small mismatches that cause trouble",
+   "paragraphs": [
+    "Most documentation problems are not missing records; they are records that disagree. A product on the cart that is not on the product list. A log signed by a name that has no training record. A protocol that calls for a step the checklist never mentions. A quarterly review that catches these before a surveyor does is worth more than a thicker binder.",
+    "The full method is on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Settings we cover across the city are on [our Quincy page](/locations/quincy-ma), and suites in [Weymouth](/services/ambulatory-outpatient/weymouth-ma) and [Randolph](/services/ambulatory-outpatient/randolph-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can you work with our existing log format?",
+   "a": "Yes. If your center already uses a format your surveyors know, we fill it in rather than introduce a new one, and add only what is missing."
+  },
+  {
+   "q": "We are a community health center, not a surgery center. Is this still relevant?",
+   "a": "Yes. Clinic licensure under 105 CMR 140 still looks at the environment, and the same product, training and cleaning records answer those questions."
+  },
+  {
+   "q": "Who is Quincy's health contact, and how do we start?",
+   "a": "The Quincy Health Department is the municipal contact. Our founder, Jeneva Thomas, offers a free walkthrough; call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population); USPS (ZIP); public reports on Quincy hospital closures; health-system listings (market context, not clients); 105 CMR 140; Quincy Health Department page."
+}

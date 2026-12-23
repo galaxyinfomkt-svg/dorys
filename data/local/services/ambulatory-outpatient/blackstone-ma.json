@@ -1,0 +1,55 @@
+{
+ "meta": "Outpatient and procedure suite cleaning for Blackstone, MA: a written gross blood spill procedure, step by step, and the log a surveyor will ask to see.",
+ "answer": "Blackstone (ZIP 01504) has no surgery center, endoscopy suite or medical office building; its healthcare is assisted living, a dental practice and physical therapy. Dory's Cleaning Services covers outpatient procedure space on this side of the Blackstone Valley from Marlborough, 21.2 miles north, and this page takes on one item surveyors ask about by name: a written procedure for gross spills of blood.",
+ "sections": [
+  {
+   "heading": "Being straight about Blackstone",
+   "paragraphs": [
+    "With 9,208 residents on 11.1 square miles, Blackstone is a mill and village town; its National Register listings include the Blackstone Canal and Blackstone Manufacturing Company districts. No procedure room operates inside the town line, so an outpatient suite we would serve for Blackstone households sits in a neighboring town. Rather than dress this page up with landmarks, we use it to explain a piece of practice that applies wherever that suite happens to be."
+   ]
+  },
+  {
+   "heading": "Why a habit does not count",
+   "paragraphs": [
+    "CMS Exhibit 351, Section IV item D, asks whether a procedure is in place to decontaminate gross spills of blood. In place means written down, trained, stocked and easy to find at the moment a cart tips or a drain leaks. An experienced cleaner who simply knows what to do is a habit, and a surveyor cannot read a habit."
+   ]
+  },
+  {
+   "heading": "The steps, in the order they happen",
+   "paragraphs": [
+    [
+     "Stop traffic first: close the door or block the corridor so nobody walks the spill into other rooms.",
+     "Put on gloves, a gown and eye protection before getting close.",
+     "Absorb the bulk with a solidifier or absorbent pads. Sharps are never picked up by hand; use a tool and your sharps container.",
+     "Bag the absorbed material as regulated waste under the center's own policy, for the center's own hauler.",
+     "Clean the surface of visible soil before disinfecting it, since residue gets in the way of the product.",
+     "Apply an EPA-registered disinfectant whose label carries a bloodborne pathogen claim, and keep the surface wet for the full label contact time.",
+     "Record the time, the location, the product used and who did the work."
+    ],
+    "Post a short version of those steps inside the spill kit lid, with the product's contact time written next to it, so the person responding never has to look anything up."
+   ]
+  },
+  {
+   "heading": "Deciding who answers a spill",
+   "paragraphs": [
+    "Settle ownership before the first night. A spill inside the sterile field during a case belongs to your clinical team. A spill in a corridor, restroom or recovery bay can fall to our crew when the scope includes daytime presence, and to your staff when it does not. Either way the written steps and the log are the same, which keeps the file consistent no matter whose hands did the work.",
+    "Our terminal protocol and the rest of the survey list are on the [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Settings we serve in town are on [our Blackstone page](/locations/blackstone-ma), and suites in [Mendon](/services/ambulatory-outpatient/mendon-ma) and [Hopedale](/services/ambulatory-outpatient/hopedale-ma) are a short drive away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What disinfectant belongs in a blood spill kit?",
+   "a": "One registered with the EPA and labeled with a bloodborne pathogen claim. Its EPA registration number and contact time go on the product sheet we leave on file, alongside its Safety Data Sheet."
+  },
+  {
+   "q": "Is a spill log really worth keeping?",
+   "a": "Yes. It answers the second half of item D: whether the procedure is used in practice, not only filed in a binder. Dates, places and products make that visible in seconds."
+  },
+  {
+   "q": "Who is the local health contact, and how do we start?",
+   "a": "The Blackstone Board of Health is the municipal contact. For a free walkthrough with our founder, Jeneva Thomas, who has 22 years of clinical experience, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); MACRIS via MassGIS (National Register districts); CMS Exhibit 351; Blackstone Board of Health page; facility types are market context, not clients."
+}

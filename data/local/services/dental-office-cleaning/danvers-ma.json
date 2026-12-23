@@ -1,0 +1,54 @@
+{
+ "meta": "Dental office cleaning in Danvers, MA sorted by zone: public, support and clinical rooms, each with its own product, cloth set and order of work.",
+ "answer": "A Danvers dental suite holds three kinds of space under one roof, and each one asks for different work at night. Dory's Cleaning Services covers practices in ZIP 01923, 34.5 miles northeast of Marlborough, and sorts every room into public, support or clinical before the first visit, so products, cloths and sequence follow the zone rather than the floor plan.",
+ "sections": [
+  {
+   "heading": "A town of big outpatient campuses and private dentists",
+   "paragraphs": [
+    "Danvers has 28,087 residents on 13.3 square miles and no hospital of its own, yet it is one of the denser outpatient towns on the North Shore. Mass General Brigham and Beth Israel Lahey Health both run multispecialty centers here, with medical tenants along Endicott Street. Dentistry stays independent, at practices such as Hathorne Family Dental and Danvers Dentistry, named only as market context.",
+    "Patients who visit those campuses get used to hospital-system standards in the hallway and the restroom. A private practice down the road is measured against them, fairly or not."
+   ]
+  },
+  {
+   "heading": "Sorting the rooms",
+   "paragraphs": [
+    "Every room in the suite goes on one of three lists, written into the scope with a short reason:",
+    [
+     "Public: waiting room, reception counter, the corridor patients walk, the patient restroom. Touched by everyone, rarely by gloved hands.",
+     "Support: staff room, offices, storage, the lab bench if there is one, and the hallway behind the operatories. Staff traffic only, mixed glove use.",
+     "Clinical: each operatory and the sterilization area, where aerosol settles and where the clean and dirty sides must stay apart."
+    ],
+    "Some rooms sit on a boundary. An imaging alcove next to the front desk, for instance, may belong on the clinical list because of the sensor holder and tube head, even though patients see it from the waiting room. Deciding those cases on paper prevents a crew from deciding them differently each night."
+   ]
+  },
+  {
+   "heading": "What changes from zone to zone",
+   "paragraphs": [
+    "Public rooms get the most attention to hand contact points: chair arms, the payment terminal, door push plates and restroom fixtures. Support rooms get general cleaning with the same disinfectant on shared touch points such as the refrigerator handle and the copier panel. Clinical rooms get the full end-of-day pass on housekeeping surfaces, with the operatory floor damp-mopped from the back wall toward the door.",
+    "Cloths are coded by zone, so nothing from the public restroom reaches a clinical counter. The order of a visit runs clinical first, support second, public third and restrooms last, because the cleanest zone should never receive what the dirtiest one shed."
+   ]
+  },
+  {
+   "heading": "Keeping the zone map alive",
+   "paragraphs": [
+    "Practices renovate, add a chair or convert an office into a consult room. When that happens, the map should be redrawn and the log should follow the new layout from that night forward.",
+    "The complete dental method is on our [dental office cleaning page](/services/dental-office-cleaning). Other Danvers settings are on the [Danvers location page](/locations/danvers-ma), and neighboring practices appear on our [Peabody](/services/dental-office-cleaning/peabody-ma) and [Beverly](/services/dental-office-cleaning/beverly-ma) pages."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the lab bench a clinical zone?",
+   "a": "It depends on what happens there. If impressions or appliances are handled on it before disinfection, treat it as clinical; if it only holds finished work, the support list is enough. Your infection control lead makes that call."
+  },
+  {
+   "q": "Who in Danvers answers local health questions?",
+   "a": "Danvers Public Health handles local matters. Infection control inside the practice is set by the Massachusetts Board of Registration in Dentistry."
+  },
+  {
+   "q": "How is the zone map created?",
+   "a": "During a free on-site assessment of your suite. Call (978) 307-8107 to schedule it."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Summary of Infection Prevention Practices in Dental Settings (2016); facility names are market context, not clients."
+}

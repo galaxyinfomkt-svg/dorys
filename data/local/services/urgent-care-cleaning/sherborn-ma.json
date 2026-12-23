@@ -1,0 +1,53 @@
+{
+ "meta": "Urgent care cleaning for Sherborn, MA: there is no walk-in clinic in town yet, so this page covers how cleaning chemicals are controlled in a small new suite.",
+ "answer": "Sherborn has no urgent care center and, by our research, no significant healthcare infrastructure beyond a dental office and a physical therapy practice. If a walk-in or occupational health suite opens in ZIP 01770, Dory's Cleaning Services, 12.1 miles northwest in Marlborough, would start with a question small clinics often skip: where the cleaning chemicals live and who can reach them.",
+ "sections": [
+  {
+   "heading": "A rural town, honestly described",
+   "paragraphs": [
+    "Sherborn has 4,401 residents spread across 15.8 square miles. The two practices in our file are Sherborn Family Dental and Back to You Physical Therapy and Sports Medicine, named here only as market context. Directories sometimes place Mill Pond Rest Home at a Sherborn address; it is actually in Ashland, and the Sherborn address belongs to a home-care agency.",
+    "So this page is for planners. A new clinic in a low-density town tends to be small, and small clinics run out of closet space before anything else."
+   ]
+  },
+  {
+   "heading": "Why chemicals show up on survey reports",
+   "paragraphs": [
+    "Joint Commission EC.02.02.01 EP 5, which becomes PE.02.01.01 EP 4 in January 2026, asks a facility to minimize hazardous chemical risk across selection, handling, storage and disposal. It was a top five Environment of Care opportunity in survey data from May 2024 to May 2025. On the floor it rarely looks dramatic. It looks like a cart parked by the waiting room while the attendant is in a restroom, a spray bottle with no label, or a closet door propped open."
+   ]
+  },
+  {
+   "heading": "The rules that go into the scope",
+   "paragraphs": [
+    [
+     "The cart is never left alone in a patient area; it travels with the attendant or goes back to the closet.",
+     "Every secondary container carries the product name and its hazard information.",
+     "Concentrates are diluted only at the closet station, never at the point of use.",
+     "The closet stays locked, and our materials are kept off the floor and away from clinical supplies.",
+     "A Safety Data Sheet is on site for every product we bring in."
+    ],
+    "Staff are trained on each label and can tell a surveyor the contact time of the product in their hand. In a small suite, the planning question is space: a lockable closet with a sink and a shelf is worth drawing on the floor plan now, before the rooms are assigned."
+   ]
+  },
+  {
+   "heading": "Sherborn winters, and where to read more",
+   "paragraphs": [
+    "NOAA averages put Sherborn at about 134 freezing nights and 48 inches of precipitation, so a matting plan joins the chemical plan in the first winter. The full urgent care protocol is on our [urgent care cleaning page](/services/urgent-care-cleaning), other settings are on [Sherborn services](/locations/sherborn-ma), and existing walk-in sites in [Natick](/services/urgent-care-cleaning/natick-ma) and [Framingham](/services/urgent-care-cleaning/framingham-ma) are a short drive away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can we use our own disinfectant instead of yours?",
+   "a": "Often, yes. We review it against your room-turn pace and surfaces, add it to the product list with its EPA registration number, and train on its label."
+  },
+  {
+   "q": "Where should ice melt be stored in a small clinic?",
+   "a": "Away from the clinical supply area and off the floor, like any other product. It goes on the chemical list too, because it is one."
+  },
+  {
+   "q": "Which offices oversee a new clinic here?",
+   "a": "Locally, the Sherborn Board of Health. For licensing and inspection of the clinic itself, the state's public health department, DPH, is the authority to plan around."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS 1991-2020 normals; Joint Commission Environment of Care data May 2024 to May 2025; Sherborn Board of Health; facility names are market context only."
+}

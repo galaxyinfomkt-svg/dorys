@@ -1,0 +1,55 @@
+{
+ "meta": "Urgent care cleaning for walk-in clinics serving Hopedale, MA: the patient's route from front door to exam room, cleaned in sequence and logged.",
+ "answer": "Our town file shows no urgent care center inside Hopedale (ZIP 01747); the listed healthcare here is senior living and two dental offices. For a walk-in clinic that opens in town or draws Hopedale patients, Dory's Cleaning Services, 15.4 miles north in Marlborough, builds the cleaning plan around the route one patient walks during a single visit.",
+ "sections": [
+  {
+   "heading": "What sits inside Hopedale's 5.2 square miles",
+   "paragraphs": [
+    "Hopedale is a Blackstone Valley town of 6,017 people. The healthcare names in our research are Atria Draper Place and Hopedale Commons West on the senior living side, plus Hopedale Dental Center and Park Place Dental Associates. We cite them only to describe the market; none is presented as a customer. Nothing else is confirmed, so a resident with a sprained wrist on a Saturday is, for now, driving to a walk-in door in another town.",
+    "That gap is the reason this page exists. A site manager planning a clinic here starts with a blank floor plan, which is the easiest moment to decide how it will be cleaned."
+   ]
+  },
+  {
+   "heading": "One visit, traced surface by surface",
+   "paragraphs": [
+    "Instead of a room list, we map the stops a patient makes and the things a hand touches at each one. The order below is also the order of risk, because every surface early in the route is shared by people nobody has assessed yet:",
+    [
+     "Entry: door handle, push plate and the sanitizer dispenser just inside.",
+     "Check-in: registration counter, kiosk screen and the pen cup.",
+     "Waiting: chair arms and the end tables between them.",
+     "Triage: the chair itself and the counter beside the vital-signs equipment.",
+     "Exam room: table, rolling stool, light switch and door hardware.",
+     "Restroom: faucet, flush handle, grab bar and the specimen pass-through."
+    ],
+    "Clinicians keep pulse oximeters, blood pressure cuffs and anything else used on the patient under their own policy. Our part is the environment around those devices. After close we reverse the route's logic and work clean to dirty, finishing in the restrooms with tools that never travel back into an exam room."
+   ]
+  },
+  {
+   "heading": "Freezing nights at 288 feet",
+   "paragraphs": [
+    "NOAA averages for the town center show about 137 nights a year at or below freezing and roughly 50 inches of precipitation. Salt and grit ride in on boots and stop at the first hard floor, which in most clinic layouts is the check-in area. Entrance matting, salt-residue removal on vinyl and a damp-mop pass along the route above belong in the winter scope from the start, written as their own line."
+   ]
+  },
+  {
+   "heading": "Before a Hopedale lease is signed",
+   "paragraphs": [
+    "Ask any bidder to walk your floor plan with you and mark the route stops on it. Ask which disinfectant they will use for a routine room turn, how long its label says the surface must stay wet, and how that compares with the minutes your providers expect between patients. The full protocol is on our [urgent care cleaning page](/services/urgent-care-cleaning), the other services we offer locally are on the [Hopedale locations page](/locations/hopedale-ma), and clinics in [Mendon](/services/urgent-care-cleaning/mendon-ma) and [Milford](/services/urgent-care-cleaning/milford-ma) are close by on our routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who decides that an exam room is ready for the next patient?",
+   "a": "Your clinical staff release the room. Once it is handed to us we clean it and signal back, so readiness stays a clinical call and the cleaning record shows when the handoff happened."
+  },
+  {
+   "q": "Will your crew take our sharps containers out with the trash?",
+   "a": "No. Sharps and regulated medical waste stay with the regulated-waste hauler you contract. We empty ordinary trash, and the scope names which bins are which so nobody guesses."
+  },
+  {
+   "q": "What happens on the free on-site assessment?",
+   "a": "We walk the patient route with you, note the products already on your shelves and their label wet times, and follow up with a written scope. Call (978) 307-8107 to set a time."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS 1991-2020 normals; USGS (elevation); Hopedale Board of Health; facility names are market context only."
+}

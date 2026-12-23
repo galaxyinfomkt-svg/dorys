@@ -1,0 +1,55 @@
+{
+ "meta": "Urgent care cleaning in Newton, MA, with a paper trail: room logs, product file and Safety Data Sheets a walk-in clinic can hand to a surveyor.",
+ "answer": "Ask a walk-in clinic how an exam room was cleaned last Thursday at 4 p.m. and the honest answer is either a log entry or a guess. Dory's Cleaning Services, 17.6 miles west in Marlborough, cleans urgent care sites in Newton and leaves the kind of record that answers that question without a phone call.",
+ "sections": [
+  {
+   "heading": "A hospital city with outpatient care around it",
+   "paragraphs": [
+    "Newton has 88,923 residents on 17.8 square miles, and despite the hyphenated name, the main Newton-Wellesley Hospital campus stands in Newton, a community teaching hospital in the Mass General Brigham system. An affiliated ambulatory care center sits at 159 Wells Avenue. These names set the scene; we do not claim either as a customer.",
+    "A walk-in clinic in a city like this answers to patients who know what a hospital-run room looks like, and to surveyors who expect the same paperwork a hospital department would keep."
+   ]
+  },
+  {
+   "heading": "What the file on your shelf should hold",
+   "paragraphs": [
+    "The documentation we leave at an urgent care site has five parts, each with a purpose:",
+    [
+     "Room-turn and end-of-day checklists, so each shift knows what done means.",
+     "A product list with each disinfectant's EPA registration number and label contact time.",
+     "Safety Data Sheets for every chemical we bring into the building.",
+     "Signed service logs showing room, product and time.",
+     "A dated condition report for surfaces that can no longer be effectively cleaned."
+    ],
+    "None of this is decoration. Incorrect low- and intermediate-level disinfection, including contact time not observed, ranked third among the Joint Commission's top five infection control observations for ambulatory care in 2023. The log is how a clinic shows that the label time was respected."
+   ]
+  },
+  {
+   "heading": "Writing a log someone can actually use",
+   "paragraphs": [
+    "A log fails when it reads cleaned, all rooms, initials. It works when a reader can tell which product went on the exam table in room three, roughly when, and whether that room was a routine turn or a terminal clean after an isolation patient. That level of detail is what lets the morning lead skip a room or redo one with confidence.",
+    "We also note anything unusual: a spill handled during open hours, a room your staff kept closed, a supply stored where it should not be. The note does not move your supplies or overrule your staff. It makes the observation part of the record."
+   ]
+  },
+  {
+   "heading": "Winter and further reading",
+   "paragraphs": [
+    "Newton averages around 127 nights at or below freezing and 26 days that stay below it, so entry matting and salt removal appear on the winter checklist too. The full protocol is on our [urgent care cleaning page](/services/urgent-care-cleaning), and other settings we serve here are on [Newton services](/locations/newton-ma). Walk-in clinics in [Waltham](/services/urgent-care-cleaning/waltham-ma) and [Needham](/services/urgent-care-cleaning/needham-ma) are a few miles away."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where should the cleaning file be kept?",
+   "a": "Somewhere your site manager can reach without calling us, often with the infection control binder. Safety Data Sheets must be available on site for the chemicals in use."
+  },
+  {
+   "q": "Who signs the service logs?",
+   "a": "The person who did the work signs for each entry. A log signed in bulk at the end of a week tells a surveyor very little."
+  },
+  {
+   "q": "Can the log be kept electronically?",
+   "a": "That is your call. What matters is that each entry is made when the work is done, shows who did it, and can be pulled up on site the day an inspector asks."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS 1991-2020 normals; Joint Commission ambulatory infection control observations 2023; Newton Health and Human Services; facility names are market context only."
+}

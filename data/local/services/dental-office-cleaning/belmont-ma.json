@@ -1,0 +1,56 @@
+{
+ "meta": "Dental office cleaning in Belmont, MA with a product file an inspector can read: each bottle matched to its EPA number, label time and Safety Data Sheet.",
+ "answer": "Every bottle a cleaning crew carries into a Belmont dental office should be traceable on paper. Dory's Cleaning Services works in Belmont, ZIP 02478, 19.3 miles east of our Marlborough base, and leaves each practice a product file that matches what sits on the cart to its EPA registration number, its label contact time and its Safety Data Sheet.",
+ "sections": [
+  {
+   "heading": "A small town with a famous hospital and independent dentists",
+   "paragraphs": [
+    "Belmont fits 27,295 residents into 4.6 square miles. Its most familiar healthcare address is McLean Hospital, a freestanding psychiatric campus of Mass General Brigham; there is no general acute hospital in town. Dentistry is private and local, at practices such as Belmont Family Dentistry and Belmont Dental Group, named only to describe the market.",
+    "A tight town means short commutes for staff and patients, and it also means the office manager often doubles as the person who answers the inspector. That person needs the chemical paperwork to be where it should be, without hunting."
+   ]
+  },
+  {
+   "heading": "What belongs in the product file",
+   "paragraphs": [
+    [
+     "Product name exactly as printed on the label, not a nickname such as the blue spray.",
+     "EPA registration number, which is how a reviewer confirms the product is registered for the claim you rely on.",
+     "Label contact time for each surface type, written beside the product rather than in a separate memo.",
+     "Dilution, if the product is a concentrate, and whether the label requires it to be mixed fresh each day.",
+     "The Safety Data Sheet, current version, filed in the same order as the list.",
+     "Which room or surface the product is used on, so nobody has to guess."
+    ],
+    "A file built this way answers two questions at once: whether the practice uses an appropriate disinfectant, and whether the people using it can be shown the hazard information OSHA expects employers to provide."
+   ]
+  },
+  {
+   "heading": "Where product files usually break",
+   "paragraphs": [
+    "The CDC dental summary lists the failures plainly: wrong dilution, the wrong contact time, solutions past their date or stored badly. In practice the paperwork drifts first. A supplier swaps a product for a similar one with a different registration number, the old sheet stays in the binder, and nobody notices until someone asks.",
+    "Two habits prevent that drift. First, no new product goes on the cart until its sheet and label time are added to the file. Second, the file is checked against the cart during the walk-through, item by item, and anything without paperwork leaves the building."
+   ]
+  },
+  {
+   "heading": "Matching our chemistry to yours",
+   "paragraphs": [
+    "Your assistants already use a hospital disinfectant chairside. Where the housekeeping surfaces allow it, using the same product in the evening keeps one contact time in everyone's head and one sheet in the binder. Where a separate product is needed, such as an intermediate-level disinfectant for visible blood, it gets its own line and its own sheet.",
+    "Read how the rest of the evening runs on our [dental office cleaning page](/services/dental-office-cleaning), see other Belmont settings on the [Belmont location page](/locations/belmont-ma), or visit the pages for nearby practices in [Watertown](/services/dental-office-cleaning/watertown-ma) and [Lexington](/services/dental-office-cleaning/lexington-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do we need a Safety Data Sheet for products the cleaning crew brings in?",
+   "a": "Yes. Your employees may be exposed to them, so the sheets for every product used on site belong in the practice file, not only in the vendor's van."
+  },
+  {
+   "q": "Who in Belmont handles local environmental health questions?",
+   "a": "The Belmont Health Department covers local matters. Infection control inside the practice falls under the Massachusetts Board of Registration in Dentistry, at 234 CMR 5.05."
+  },
+  {
+   "q": "Can we see the product file before signing?",
+   "a": "Yes. The product list is part of the written scope that follows the free on-site assessment. Call (978) 307-8107 to book it."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); CDC Summary of Infection Prevention Practices in Dental Settings (2016); 234 CMR 5.05; facility names are market context, not clients."
+}

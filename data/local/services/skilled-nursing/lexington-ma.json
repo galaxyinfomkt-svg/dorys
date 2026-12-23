@@ -1,0 +1,55 @@
+{
+ "meta": "Skilled nursing cleaning in Lexington, MA that keeps every soap, sanitizer and paper towel point full, clean and working on each round.",
+ "answer": "Hand hygiene between residents is a nursing task, but nobody can clean their hands at an empty dispenser. In Lexington nursing buildings, Dory's Cleaning Services treats every sink, soap dispenser, sanitizer station and towel holder as a checkpoint on each housekeeping round, so the supplies that make hand hygiene possible are never the reason it was missed.",
+ "sections": [
+  {
+   "heading": "Lexington's long-term care",
+   "paragraphs": [
+    "Lexington has 34,454 residents across ZIP codes 02420 and 02421, 17.8 miles northeast of our Marlborough base. It has no hospital, but outpatient centers from two health systems sit on Hartwell Avenue and Hayden Avenue. Residential care on our record includes two skilled nursing and rehabilitation centers, CareOne at Lexington and Pine Knoll Nursing Center, plus Waterstone of Lexington for assisted living. We cite these as market context only."
+   ]
+  },
+  {
+   "heading": "Where F880 and housekeeping overlap",
+   "paragraphs": [
+    "F880, the infection control tag, was cited at 152 of 296 Massachusetts facilities on their latest standard survey, and the first item in that finding is hand hygiene missed between residents. Clinical staff own that behavior. Housekeeping owns something smaller and very concrete: whether the soap, sanitizer and towels are there, and whether the dispenser actually works when an aide reaches for it at the door."
+   ]
+  },
+  {
+   "heading": "A dispenser map",
+   "paragraphs": [
+    "The simplest tool is a floor plan with every hand hygiene point marked and numbered by unit. The housekeeping round then checks each one in order:",
+    [
+     "sanitizer at the resident room door: level, nozzle clean and not crusted, mounting secure",
+     "soap at each sink: cartridge changed, not topped up",
+     "paper towels loaded and the lever or sensor working",
+     "a lined waste bin near the sink so used towels do not end up on the counter",
+     "gloves stocked where the facility places them in housekeeping's scope"
+    ],
+    "Topping up a refillable soap container is a known problem: bacteria grow in the old soap left at the bottom, and new soap poured on top keeps feeding them. Sealed cartridges or bags that are replaced whole avoid it."
+   ]
+  },
+  {
+   "heading": "Reporting, not just refilling",
+   "paragraphs": [
+    "A broken dispenser that gets refilled every day is still broken. The log should record each failed unit by its number and send it to maintenance. Over a few weeks the same records show which stations empty fastest, often those by the dining room and nursing station, so stock levels and refill timing can be adjusted.",
+    "Supplies themselves are usually purchased by the facility. The scope should say who orders, where stock is kept, and what housekeeping does when a unit runs out on a weekend.",
+    "Resident rooms, outbreaks and discharge cleans are covered on our [skilled nursing cleaning page](/services/skilled-nursing), and our other services in town are on the [Lexington page](/locations/lexington-ma). Long-term care pages next door: [Arlington](/services/skilled-nursing/arlington-ma) and [Bedford](/services/skilled-nursing/bedford-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Should housekeeping clean sanitizer dispensers or only refill them?",
+   "a": "Both. The push bar and nozzle are touched constantly and collect residue, so they belong on the high-touch list alongside door handles."
+  },
+  {
+   "q": "Who is the local health authority in Lexington?",
+   "a": "The Lexington Board of Health. Nursing facilities are surveyed by the Massachusetts Department of Public Health and against the CMS requirements."
+  },
+  {
+   "q": "How do we get a scope written?",
+   "a": "Book a free on-site assessment at (978) 307-8107. Jeneva Thomas, our founder, walks the units with your team, and the dispenser map becomes part of the written scope."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); CMS Health Deficiencies file, June 2026 refresh (F880); Lexington Board of Health; facility names are market context, not clients."
+}

@@ -1,0 +1,48 @@
+{
+ "meta": "Specialty clinic cleaning in Wakefield, MA, built for dermatology: consult rooms first, procedure rooms last on their own kit, specimens left alone.",
+ "answer": "Dermatology changes a cleaning plan more than most specialties, because one suite holds quiet consult rooms beside procedure rooms where skin is broken on purpose. For specialty clinics in Wakefield, ZIP 01880, Dory's Cleaning Services runs those two kinds of room in a different order and with different equipment every night.",
+ "sections": [
+  {
+   "heading": "Where specialty care sits in Wakefield",
+   "paragraphs": [
+    "Wakefield has 27,090 residents on 7.4 square miles, 27.2 miles northeast of our Marlborough base. The town's specialty care includes the Tufts Medical Center Community Care group practice, whose services run from primary care and OB/GYN to general surgery and dermatology, alongside dental practices such as Wakefield Family Dental Center and Great Pond Dental. We name them as market context; they are not accounts.",
+    "One naming trap is worth knowing: MelroseWakefield Hospital is physically in Melrose. Wakefield itself has no hospital, so procedure work in town happens in office suites."
+   ]
+  },
+  {
+   "heading": "Procedure rooms last, on their own kit",
+   "paragraphs": [
+    "Biopsies, excisions and injections put blood on work surfaces. The OSHA bloodborne pathogens standard expects contaminated work surfaces to be decontaminated after procedures, after spills and at the end of the shift, under 29 CFR 1910.1030(d)(4)(ii)(A). Your staff own the between-patient part. The night order we follow:",
+    [
+     "Consult rooms and offices first: desks, chairs, door hardware, light switches.",
+     "Exam rooms next: exam chairs, counters, sinks and dispensers, the floor.",
+     "Procedure rooms last, with cloths and a mop head that serve no other room.",
+     "In procedure rooms, clean visible soil first, then let the disinfectant sit wet for its full label time on the counter, the cart top, the chair base and the lamp handle."
+    ]
+   ]
+  },
+  {
+   "heading": "Things that stay where they are",
+   "paragraphs": [
+    "A dermatology suite produces waste a general office never sees: formalin and fixative containers from specimens, expired topicals and injection sharps. Proper handling of hazardous and infectious waste is the clinic's duty under 105 CMR 140.211(F), so those items stay put. If a specimen container sits on a counter we need to clean, we clean around it and put it on the log for your staff.",
+    "Our crew removes general trash and recycling and cleans the waste storage floor. Everything regulated goes out with your waste vendor.",
+    "Survey history and the full room sequence live on our [specialty clinic cleaning service](/services/specialty-clinics) page. For other settings we serve in town, see [Wakefield healthcare cleaning](/locations/wakefield-ma), and for practices next door, [Melrose](/services/specialty-clinics/melrose-ma) and [Stoneham](/services/specialty-clinics/stoneham-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is MelroseWakefield Hospital in Wakefield?",
+   "a": "No. Despite the name, the hospital is physically in Melrose. Specialty practices in Wakefield work from office suites, which is why their cleaning plans are written suite by suite."
+  },
+  {
+   "q": "What happens to a specimen container left on a counter at night?",
+   "a": "It stays exactly where it is. We clean the rest of the counter, note the container's location on the log, and your staff decide where it belongs in the morning."
+  },
+  {
+   "q": "Who handles local health questions, and how is the first visit booked?",
+   "a": "The Wakefield Board of Health covers local environmental-health matters. The free on-site assessment is booked at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Town of Wakefield Board of Health page; OSHA 29 CFR 1910.1030; 105 CMR 140.211; facility names are market context, not clients."
+}

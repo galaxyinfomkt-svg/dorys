@@ -1,0 +1,56 @@
+{
+ "meta": "Urgent care cleaning in Malden, MA: the after-close sequence that resets every exam room, restroom and floor, plus a slush plan for a low, wet city.",
+ "answer": "Malden has no acute-care general hospital, so its walk-in clinics absorb illness that a city of 66,263 would otherwise send to an emergency room. Dory's Cleaning Services, based 25.8 miles west in Marlborough, cleans urgent care sites in ZIP 02148 with a fixed after-close order that resets the building for the morning crowd.",
+ "sections": [
+  {
+   "heading": "Five square miles, no general hospital",
+   "paragraphs": [
+    "The former Malden Hospital site now holds the Tufts Medicine Behavioral Health Hospital, a behavioral health facility that opened in February 2026. Outpatient care in the city includes the Cambridge Health Alliance Malden Care Center and Spaulding Outpatient Center Malden. We mention these to show the market, not to suggest any of them uses our crews.",
+    "For a walk-in site manager, the practical picture is dense: 66,263 people on 5 square miles, many of whom will come to your door rather than travel."
+   ]
+  },
+  {
+   "heading": "The closing hour, in the order it happens",
+   "paragraphs": [
+    "Daytime cleaning in a busy clinic is triage. The night clean is where the building is actually reset, and its order matters more than its speed. Our closing crew follows the same sequence every night so a missed step shows up as a gap in the log:",
+    [
+     "Confirm with the shift lead which rooms, if any, were flagged for isolation handling.",
+     "Pull ordinary trash and leave regulated waste in your holding area for your hauler.",
+     "Start in the cleanest rooms and finish in the most soiled ones, with a fresh cloth for each room.",
+     "Clean high surfaces first, then exam tables, stools, rails, switches and door hardware.",
+     "Do the waiting room as its own zone: every chair arm, the counter, the kiosk and the sanitizer housings.",
+     "Restrooms come last, with tools that are bagged and kept apart from exam-room equipment.",
+     "Damp-mop under stretchers and tables, never just around them, working toward the exit.",
+     "Record each room, the product used and the time, then lock the chemical closet."
+    ]
+   ]
+  },
+  {
+   "heading": "Eleven feet above sea level",
+   "paragraphs": [
+    "Malden sits low and close to the water, about 8 miles from the coast, and that shapes its winter. NOAA normals show roughly 103 freezing nights, fewer than many inland towns, but about 49 inches of precipitation. Mild nights mean freeze and thaw, and freeze and thaw means slush rather than dry snow. Wet salt soaks entry mats faster, so mat changes and salt-film removal on vinyl are scheduled by the week in winter, not by the month."
+   ]
+  },
+  {
+   "heading": "Going further",
+   "paragraphs": [
+    "The disinfectant choices behind each step, and the survey findings they answer, are on our [urgent care cleaning page](/services/urgent-care-cleaning). Other settings we serve in the city are listed on [Malden services](/locations/malden-ma), and nearby walk-in sites in [Medford](/services/urgent-care-cleaning/medford-ma) and [Melrose](/services/urgent-care-cleaning/melrose-ma) run on the same routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What if a room was used for a suspected norovirus patient late in the day?",
+   "a": "Your staff flag it at handoff and name the product your policy calls for. That room gets a terminal clean with that product at its full label wet time, and the log records it separately from the routine rooms."
+  },
+  {
+   "q": "Can we read the night log before the first patient arrives?",
+   "a": "Yes. The signed log stays on site, room by room, so the opening shift can see what was cleaned, with which product and when."
+  },
+  {
+   "q": "Do you need us on site during the closing clean?",
+   "a": "No, but a short handoff at close helps. A word with the shift lead about flagged rooms and spills spares the night crew any guesswork."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); NOAA RCC-ACIS 1991-2020 normals; USGS (elevation); Malden Board of Health; facility names are market context only."
+}

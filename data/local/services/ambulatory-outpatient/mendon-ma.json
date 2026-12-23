@@ -1,0 +1,48 @@
+{
+ "meta": "Ambulatory and outpatient cleaning in and near Mendon, MA: a cleaning protocol traced to a named national guideline, the link 42 CFR 416.51(b) asks for.",
+ "answer": "Mendon is a town of 6,228 whose clinical space is a primary care building on Uxbridge Road, home to Mendon Internal Medicine with Milford Regional Endocrinology under the same roof. For outpatient procedure suites in and around Mendon, Dory's Cleaning Services writes the cleaning protocol so every task traces back to a named national guideline, because that trail is what federal surgery center rules expect a center to show.",
+ "sections": [
+  {
+   "heading": "Why the paperwork can draw the heavier citation",
+   "paragraphs": [
+    "Under 42 CFR 416.51(b), a surgery center's infection control program is a Condition for Coverage. A center that cannot document that it considered, selected and put into practice nationally recognized guidelines covering environmental services can be cited at the condition level rather than the standard level. In other words, a protocol that reads well but cites nothing is a weaker position than a plain one that shows its sources."
+   ]
+  },
+  {
+   "heading": "A protocol that shows where each task comes from",
+   "paragraphs": [
+    "The format we use puts four things on every line: the task, the guideline or survey item behind it, the product or method, and the record that proves it happened. A few examples:",
+    [
+     "Procedure room terminal clean after the last case of each day of use, tied to the daily terminal-clean item on CMS Exhibit 351, recorded on a signed room checklist.",
+     "Blood spill response, tied to Exhibit 351 Section IV item D, recorded in a spill log with time, place and product.",
+     "Sterile processing room cleaned from the clean side toward decontamination, tied to the CDC outpatient checklist, Section II item C, recorded on the room checklist.",
+     "Disinfection with EPA-registered products at their label contact times, tied to the CDC environmental infection control guidelines, documented on the product sheet.",
+     "Ceilings, vents and storage on a set calendar, tied to the environmental-surfaces section of the guideline your center adopts, recorded with dates and initials."
+    ],
+    "Laid out this way, a surveyor can start from any question and walk straight to the evidence."
+   ]
+  },
+  {
+   "heading": "Mendon, briefly",
+   "paragraphs": [
+    "The town covers 17.8 square miles, 17.4 miles south of our Marlborough base, and it has no assisted living and no surgery center of its own. Milford Regional, now part of UMass Memorial Health, is the system present here. We mention the Uxbridge Road practices to describe local care; they are not presented as accounts.",
+    "The full terminal-clean method sits on our [ambulatory and outpatient cleaning page](/services/ambulatory-outpatient). Other settings in town are on [our Mendon page](/locations/mendon-ma), and suites in [Hopedale](/services/ambulatory-outpatient/hopedale-ma) and [Blackstone](/services/ambulatory-outpatient/blackstone-ma) are nearby."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Which guideline should our protocol name?",
+   "a": "That choice belongs to your infection preventionist. The CDC Guidelines for Environmental Infection Control in Health-Care Facilities are a common anchor for environmental services, and we map our tasks to whichever document your center adopts."
+  },
+  {
+   "q": "Can you add our accreditor's items to the same map?",
+   "a": "Yes. A column for AAAHC or Joint Commission references can sit beside the federal ones, so one protocol answers every body that surveys you."
+  },
+  {
+   "q": "Who is Mendon's health contact, and how do we begin?",
+   "a": "The Mendon Board of Health is the municipal contact. Call (978) 307-8107 to book a free assessment with our founder, Jeneva Thomas."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); 42 CFR 416.51(b); CMS Exhibit 351; CDC Infection Prevention Checklist for Outpatient Settings; CDC environmental infection control guidelines; Mendon Board of Health page."
+}
