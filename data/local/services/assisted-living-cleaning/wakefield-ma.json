@@ -1,0 +1,57 @@
+{
+ "meta": "Assisted living cleaning in Wakefield, MA, planned by the year: carpets, windows and high dusting on a periodic calendar that daily rounds never reach.",
+ "answer": "Daily housekeeping keeps a Wakefield assisted living residence presentable; the periodic calendar keeps it from slowly wearing down. Dory's Cleaning Services sets carpet care, window washing and high dusting on dated cycles for each residence, so the work that is easy to postpone is never postponed for a whole year.",
+ "sections": [
+  {
+   "heading": "The work that hides between visits",
+   "paragraphs": [
+    "Handrails, elevator buttons and shared restrooms are cleaned several times a day, and dining rooms daily. Those frequencies are easy to keep because a missed pass is obvious by lunch. Periodic work is the opposite. Dust on a sprinkler pipe, a corridor carpet gone gray at the edges, or a film on a lounge window builds for months before anyone names it, and by then it is usually a reviewer or a visiting family who names it first."
+   ]
+  },
+  {
+   "heading": "A sample periodic calendar",
+   "paragraphs": [
+    "The frequencies below are a starting point. The final calendar is agreed with your Executive Director and adjusted for how hard each space is used.",
+    [
+     "Corridor and lounge carpets: hot-water extraction on a fixed cycle, plus spot treatment as spills happen, scheduled in sections so residents always have a dry route.",
+     "Interior windows and glass doors: on a seasonal cycle, with the entry doors and dining room glass more often because hands land there.",
+     "High dusting: vents, light fixtures, tops of door frames, picture rails and the ledges above resident eye level.",
+     "Upholstered common seating: vacuumed on the regular schedule, with stains written up when cleaning cannot remove them.",
+     "Resident apartments: periodic tasks only where the service plan includes them, at times the resident has agreed."
+    ],
+    "Each periodic task gets a due date and a sign-off on the log, so the calendar can be shown during a compliance review rather than described from memory."
+   ]
+  },
+  {
+   "heading": "Wakefield's building stock",
+   "paragraphs": [
+    "Wakefield is a town of 27,090 people on 7.4 square miles, 27.2 miles northeast of our Marlborough base. About a third of its homes, 32%, were built before 1940, and the state historic inventory records 39 buildings dated before 1800. Older interiors often mean picture rails, deep window sills, radiator covers and plaster detail that collect dust faster than flat modern walls, which is exactly where a periodic calendar earns its place.",
+    "A naming note for families searching locally: MelroseWakefield Hospital is in Melrose, and Wakefield itself has no hospital. We also could not confirm an assisted living residence by name inside the town, so this page describes the method; the calendar is built for your building at the walkthrough."
+   ]
+  },
+  {
+   "heading": "What a periodic task should leave behind",
+   "paragraphs": [
+    "A dated entry, the area covered, and a note of anything cleaning could not fix, such as worn carpet seams or stained upholstery, passed to you in writing for repair. Our wider protocol is on the [assisted living cleaning page](/services/assisted-living-cleaning), the settings we cover in town are on [our Wakefield page](/locations/wakefield-ma), and nearby residences in [Stoneham](/services/assisted-living-cleaning/stoneham-ma) and [Reading](/services/assisted-living-cleaning/reading-ma) share our routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can carpet extraction happen while residents are home?",
+   "a": "Yes, in sections. We work one stretch of corridor at a time with signs out, keep a dry route open, and avoid mealtimes and the hours your staff mark as busiest."
+  },
+  {
+   "q": "Who decides the periodic frequencies in a Wakefield residence?",
+   "a": "Your Executive Director, at the walkthrough. We propose cycles by space, you approve them, and the dates go on the calendar we log against."
+  },
+  {
+   "q": "Who is the local health contact in Wakefield?",
+   "a": "The Wakefield Board of Health handles local public health. The Executive Office of Elder Affairs certifies residences. For a free walkthrough with Jeneva Thomas, call (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 (population, land area); ACS 2020-2024 5-year (year built); MACRIS via MassGIS (historic inventory); Wakefield Board of Health page; facility context from public listings.",
+ "derived": {
+  "1800": "year threshold of the MACRIS field datedBefore1800 (39 buildings) in the Wakefield fact sheet"
+ }
+}

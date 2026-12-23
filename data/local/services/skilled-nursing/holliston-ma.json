@@ -1,0 +1,53 @@
+{
+ "meta": "Skilled nursing cleaning near Holliston, MA: the contract clauses long-term care housekeeping leaves unwritten, from outbreak surge to discharge timing.",
+ "answer": "No skilled nursing facility appears in our record of Holliston healthcare, and the town has no hospital, surgery center or dialysis center. This page is for long-term care administrators just over the line in Medway, Milford, Ashland or Hopkinton, and for anyone planning beds in Holliston, and it focuses on the parts of a housekeeping contract that usually go unwritten until a survey or an outbreak exposes them.",
+ "sections": [
+  {
+   "heading": "Holliston's healthcare, as recorded",
+   "paragraphs": [
+    "Holliston is a town of 14,996 on 18.6 square miles, 11.5 miles southeast of our Marlborough base. Its recorded healthcare is outpatient: a Charles River Medical Associates group practice office, Holliston Pediatrics, two dental offices and a physical therapy clinic. With no nursing beds on our Holliston record, the facilities this page speaks to are in the towns around it."
+   ]
+  },
+  {
+   "heading": "Clauses worth writing down",
+   "paragraphs": [
+    "Many disputes between a nursing facility and its cleaning vendor trace back to something both sides assumed. Before signing, ask that each of these be stated in the scope:",
+    [
+     "Outbreak surge: who can trigger it, how many extra high-touch passes per day, and how fast added staff arrive.",
+     "Product switches: the infection preventionist chooses when to move to an EPA List K sporicidal or a norovirus-labeled product, and the vendor stocks it.",
+     "Discharge cleaning: which rooms, how long each takes, and how the timing links to the admissions calendar.",
+     "The F880 split: glucometers, cuffs and direct-care devices stay with nursing; lifts, shower chairs and wheelchairs are listed by name if housekeeping takes them.",
+     "Kitchen and dining: which surfaces dietary staff own, and which floors, walls and gaskets housekeeping owns.",
+     "Records: logs, product list with EPA numbers and contact times, Safety Data Sheets, training sheets and an outbreak escalation plan."
+    ]
+   ]
+  },
+  {
+   "heading": "Surge is a staffing promise",
+   "paragraphs": [
+    "A vendor that says it will help during an outbreak has promised nothing until the contract names hours and people. A useful surge clause states the added passes on the affected unit, single-use cloths and mop heads for isolation rooms, a separate log for each pass, and the point at which your infection preventionist ends the surge. F880, the infection prevention tag, was cited at 51.4 percent of Massachusetts facilities on their latest standard survey, and outbreak response is where that tag is most visible."
+   ]
+  },
+  {
+   "heading": "Cold months at the entrance",
+   "paragraphs": [
+    "The center of Holliston averages about 139 nights a year at or below freezing, with around 23 days that stay below it. For a nursing building nearby that means months of salt and slush at the visitor entrance, so mat changes and entry floor care belong in the contract as a seasonal line. The full protocol is on our [skilled nursing cleaning page](/services/skilled-nursing). For other services see [Holliston](/locations/holliston-ma), and for neighboring long-term care see [Milford](/services/skilled-nursing/milford-ma) and [Ashland](/services/skilled-nursing/ashland-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our infection preventionist may change products in the middle of an outbreak. Is that a problem for you?",
+   "a": "No. The facility's infection preventionist directs product changes during outbreaks, and the scope should say so. We stock the new product, retrain the crew on its label contact time and note the switch in the log."
+  },
+  {
+   "q": "Can a contract fix weekend housekeeping coverage?",
+   "a": "It should. Skilled nursing needs housekeeping seven days a week, so the scope ought to list weekend hours, the units covered and how weekend discharge cleans are handled."
+  },
+  {
+   "q": "Who handles local health matters in Holliston?",
+   "a": "Holliston Health is the town office for environmental health. Nursing facilities are surveyed by the Massachusetts Department of Public Health."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; NOAA RCC-ACIS climate normals 1991-2020; CMS Health Deficiencies file (F880, June 2026 refresh); facility names are market context, not clients."
+}

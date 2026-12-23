@@ -1,0 +1,47 @@
+{
+ "meta": "Skilled nursing cleaning in Belmont, MA: equipment kept in working order under F908, a written plan for municipal power outages, and a steady daily circuit.",
+ "answer": "Belmont packs 27,295 residents into 4.6 square miles, has one skilled nursing and rehabilitation center on our record, Belmont Manor, and buys its electricity from its own town utility. Dory's Cleaning Services writes two often-skipped questions into long-term care housekeeping here: what condition the cleaning equipment is kept in, and what the crew does when the lights go out.",
+ "sections": [
+  {
+   "heading": "A town with its own light department",
+   "paragraphs": [
+    "Belmont runs a municipal light plant: electricity comes from the Belmont Municipal Light Department rather than a regional utility, so outage reports and restoration updates come from the town. For a nursing building, the facility's emergency plan governs everything during an outage: generator loads, which corridors stay lit and where residents gather. Housekeeping has to fit inside that plan rather than improvise.",
+    "Our outage routine is short and agreed in advance. The crew switches to hand equipment that needs no outlet: flat mops, buckets, trigger bottles filled from the dilution station before the power dropped. Wet mopping stops in corridors that are down to emergency lighting, because a resident cannot see a damp floor in half-dark. Spills are spot-cleaned and dried by hand, and the priority list shrinks to restrooms, isolation rooms and the dining area."
+   ]
+  },
+  {
+   "heading": "F908 covers machines as well as rooms",
+   "paragraphs": [
+    "CMS tag F908, 42 CFR 483.90(d)(2), is cited when essential equipment is found broken, soiled or not kept to the manufacturer's instructions, including dietary, laundry and resident-care equipment. It was cited at 9 of 296 Massachusetts facilities, 3.0 percent, on their most recent standard survey. Rare, but a surveyor who opens a housekeeping closet and finds a crusted floor machine has an easy note to write.",
+    [
+     "our own carts, vacuums and floor machines cleaned at the end of each shift and logged",
+     "mop heads and cloths laundered or discarded, never left damp in a bucket overnight",
+     "dilution equipment checked so the product leaving it matches the label",
+     "anything broken we notice, such as a cracked shower chair seat or a loose grab bar, photographed and reported to your maintenance lead the same shift"
+    ]
+   ]
+  },
+  {
+   "heading": "The daily circuit",
+   "paragraphs": [
+    "Resident rooms are cleaned every day in a fixed order: call button and bed controls, over-bed table, bedside drawer pulls, chair and wheelchair armrests, light switch and door hardware, then the bathroom from sink to grab bars to toilet seat, and the floor last. Corridor handrails and elevator buttons are touched by everyone and get several passes a day. Dining tables are wiped after each meal in coordination with dietary staff, who keep the food-contact surfaces.",
+    "During an outbreak, your infection preventionist sets the product and the frequency, and the circuit changes to match. The full protocol and the documents we leave on file are on our [skilled nursing cleaning page](/services/skilled-nursing). For other healthcare services in town see [Belmont](/locations/belmont-ma); long-term care in [Arlington](/services/skilled-nursing/arlington-ma) and [Watertown](/services/skilled-nursing/watertown-ma) is on the same routes."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you repair our dietary or laundry machines?",
+   "a": "No. Repairs belong to your maintenance staff or the equipment vendor. We clean machine exteriors on a schedule, keep our own equipment in working order and report any fault we see."
+  },
+  {
+   "q": "What changes if a power outage happens during a norovirus outbreak?",
+   "a": "The outbreak product and the high-touch passes in the affected unit continue by hand, using pre-filled bottles. Wet mopping pauses in dim corridors, and anything we could not finish is logged for the first hour after power returns."
+  },
+  {
+   "q": "Who should we call to arrange a walkthrough?",
+   "a": "Call (978) 307-8107. Our founder, Jeneva Thomas, who brings 22 years of clinical experience, walks the building with your administrator or Director of Nursing, and the on-site assessment is free."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; MassGIS utility provider layers; CMS Health Deficiencies file (F908, June 2026 refresh); Belmont Manor and other facility names are market context, not clients."
+}

@@ -1,0 +1,53 @@
+{
+ "meta": "Skilled nursing housekeeping for Salem, MA and nearby towns: the conditions behind F925 pest citations, food in resident rooms, a written sighting log.",
+ "answer": "No skilled nursing facility appears in our record of Salem healthcare, which is anchored by Salem Hospital and the physician offices along Highland Avenue. For long-term care operators in Salem and in Peabody, Danvers, Beverly and Lynn, Dory's Cleaning Services takes on the housekeeping side of pest prevention: what gets left out, for how long, and who writes down what was seen.",
+ "sections": [
+  {
+   "heading": "Salem's care map",
+   "paragraphs": [
+    "Salem has 44,480 residents on 8.3 square miles of land and 10 square miles of water. Its center of gravity in healthcare is Salem Hospital, the former North Shore Medical Center and a Level III trauma center, with a cluster of Mass General Brigham practices on Highland Avenue. Our Salem record lists no nursing home, so this page is written for long-term care buildings in the towns around the city and for any operator planning beds inside it."
+   ]
+  },
+  {
+   "heading": "What F925 actually turns on",
+   "paragraphs": [
+    "CMS tag F925, 42 CFR 483.90(i)(4), is cited when a facility has no effective pest control program: flies, ants, roaches or rodents found, or a program that is not maintained or documented. It reached 6 of 296 Massachusetts facilities on their latest standard survey and is often cited at wide scope, meaning the surveyor saw it across the building.",
+    "We do not apply pesticides; that work belongs to your pest control contractor. What housekeeping controls are the conditions pests need:",
+    [
+     "trash pulled from resident rooms, pantries and dining on a fixed schedule, never left overnight",
+     "the dumpster pad and loading area swept and kept free of spilled bags",
+     "food debris cleared from under beds, behind chairs and inside nightstand drawers with the resident's permission",
+     "floor drains in kitchens, tub rooms and soiled utility rooms flushed and kept clear",
+     "gaps, cracks or damaged screens we notice reported to maintenance"
+    ]
+   ]
+  },
+  {
+   "heading": "Food kept in resident rooms",
+   "paragraphs": [
+    "Residents keep snacks, gifts from family and leftovers from meals, and a homelike room should allow that. The problem is food that is open, forgotten or spilled where nobody looks. We agree a simple routine with nursing: residents and families are offered sealed, dated containers; housekeepers check the usual hiding places during the daily clean; anything spoiled is shown to a nurse rather than thrown out without asking."
+   ]
+  },
+  {
+   "heading": "A log your pest contractor can use",
+   "paragraphs": [
+    "Housekeepers see more corners of a building in a day than anyone else. A sighting log on each unit, with date, room, what was seen and who reported it, turns those observations into something your contractor can act on and a surveyor can read. The full protocol is on our [skilled nursing cleaning page](/services/skilled-nursing). For other services see [Salem](/locations/salem-ma); nearby long-term care is covered in [Lynn](/services/skilled-nursing/lynn-ma) and [Peabody](/services/skilled-nursing/peabody-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Will your crew spray for ants or set traps?",
+   "a": "No. Pesticide application stays with your pest control contractor. We remove the food, water and clutter that draw pests and log every sighting so the contractor knows where to treat."
+  },
+  {
+   "q": "Salem is a long drive from Marlborough. How do you staff it?",
+   "a": "The city is 35 miles east of our base, so the written scope should name a fixed crew and a fixed weekly schedule for each building rather than leaving staffing open. Weekend coverage and outbreak surge are spelled out in the same document."
+  },
+  {
+   "q": "Who is the local health office for a facility in Salem?",
+   "a": "Salem Health handles local environmental health in the city. Nursing facilities are surveyed by the Massachusetts Department of Public Health under state rules and the CMS requirements."
+  }
+ ],
+ "sources": "CMS Health Deficiencies file (F925, June 2026 refresh); U.S. Census Bureau 2020; facility names are market context, not clients."
+}

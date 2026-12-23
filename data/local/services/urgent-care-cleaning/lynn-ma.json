@@ -1,0 +1,57 @@
+{
+ "meta": "Urgent care cleaning in Lynn, MA: waiting-room passes in respiratory season, seating that can still be disinfected, and odor sources found before a surveyor.",
+ "answer": "In a city of more than 100,000 people with no general acute care hospital inside its limits, a walk-in clinic's waiting room carries a heavy load. Dory's Cleaning Services plans urgent care cleaning in Lynn around that room first: the chairs, counters and kiosks every undiagnosed patient touches, and the worn surfaces no product can disinfect anymore.",
+ "sections": [
+  {
+   "heading": "Six ZIP codes, no emergency department of its own",
+   "paragraphs": [
+    "Lynn counts 101,253 residents on 10.7 square miles, about 9,460 people per square mile, served by six ZIP codes from 01901 to 01910. General acute care for the city is at Salem Hospital, which stands in Salem. Inside Lynn, care runs through outpatient settings: a Mass General Brigham Healthcare Center, a Spaulding outpatient rehabilitation center, a psychiatric hospital, dental and physical therapy offices. When the nearest emergency department is in another city, outpatient and walk-in rooms can end up seeing many of the minor injuries and fevers."
+   ]
+  },
+  {
+   "heading": "The busiest room is the one with no exam table",
+   "paragraphs": [
+    "Nobody in the waiting room has been seen yet, which makes it the room with the most unknown infections in the building. In respiratory season our attendant works it on a timed loop while you are open:",
+    [
+     "chair arms and the front edge of each seat,",
+     "the registration counter, pens, clipboards and the card terminal,",
+     "kiosk screens, using a product the screen maker allows,",
+     "water fountain buttons, door push plates and the restroom handle."
+    ],
+    "The loop is written down with its frequency, so your site manager can tighten it in January and relax it in July without renegotiating the contract."
+   ]
+  },
+  {
+   "heading": "Surfaces that cannot be cleaned anymore",
+   "paragraphs": [
+    "Worn, damaged or porous surfaces, flooring and casework that can no longer be cleaned effectively were a top five environment of care opportunity in Joint Commission surveys from May 2024 to May 2025. In a waiting room that means split vinyl seats, fabric chairs, chipped laminate on the counter edge and gaps where the floor meets the wall. Disinfectant cannot reach inside a torn seam. Our nightly log lists each one by location so you can replace it on your own schedule instead of a surveyor's.",
+    "Odor is a finding of its own under the same standard. The usual sources in a busy clinic are a restroom floor drain gone dry, a soiled trash liner left overnight, and a mop left standing in a bucket of used water. Each has a cleaning fix, and each goes on the checklist."
+   ]
+  },
+  {
+   "heading": "Before you sign",
+   "paragraphs": [
+    "Lynn sits 31.4 miles east of Marlborough. Our full room-turn method and the log we leave each night are on the [urgent care cleaning page](/services/urgent-care-cleaning); for other healthcare settings in the city, see [Lynn](/locations/lynn-ma). Clinics nearby can compare [Saugus](/services/urgent-care-cleaning/saugus-ma) and [Salem](/services/urgent-care-cleaning/salem-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Our waiting room chairs are fabric. Can you disinfect them?",
+   "a": "Not to the standard a clinic needs. Fabric can be vacuumed and spot cleaned, but disinfectant cannot reach the label wet time on a porous surface. We note them on the log so you can plan wipeable replacements."
+  },
+  {
+   "q": "Can the waiting-room loop change by season?",
+   "a": "Yes. The frequency is a line in the scope, so your site manager can raise it for respiratory season and lower it in summer with a short written note."
+  },
+  {
+   "q": "How do we begin?",
+   "a": "Call (978) 307-8107 for a free on-site assessment. Jeneva Thomas, our founder, watches the waiting room at a busy hour before she writes the loop."
+  }
+ ],
+ "derived": {
+  "9460": "101253 / 10.7 = 9,463, rounded down to 9,460",
+  "100000": "population 101,253 is more than 100,000"
+ },
+ "sources": "U.S. Census Bureau 2020 (population, land area); USPS (ZIP); Joint Commission EC data May 2024 to May 2025 (EC.02.06.01 EP 1 and EP 20); facility names are market context, not clients."
+}

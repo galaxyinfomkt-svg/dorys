@@ -1,0 +1,59 @@
+{
+ "meta": "Urgent care cleaning in Walpole, MA: terminal cleans for isolation rooms, a second product kept for spores, and an order that stops cross-contamination.",
+ "answer": "Walpole lost its closest hospital when Norwood Hospital shut in 2020, which can put more weight on the primary care offices and walk-in clinics that remain. Dory's Cleaning Services helps those Walpole clinics with the room that carries the most risk: the one just used by a patient with a suspected contagious infection, which needs a terminal clean, not a quick turn.",
+ "sections": [
+  {
+   "heading": "Walpole's care map after Norwood Hospital",
+   "paragraphs": [
+    "Walpole is a town of 26,383 in Norfolk County, 20.5 miles southeast of Marlborough. Its healthcare, by our records, is primary care and independent private practice: a Mass General Brigham family medicine office and dental practices. Norwood Hospital, the closest hospital, shut in 2020 and has not reopened. We list no stand-alone urgent care center in town, so this page speaks to practices offering walk-in sick visits in Walpole and to clinics in Norwood, Medfield and Sharon."
+   ]
+  },
+  {
+   "heading": "One room, two products",
+   "paragraphs": [
+    "Incorrect low- and intermediate-level disinfection, meaning the wrong product for the surface or a label contact time not observed, ranked third among the Joint Commission's top infection control observations in ambulatory care in 2023. The isolation room is where that error costs most. A routine quaternary or alcohol-based wipe may have no claim against C. difficile spores, and a product that works on spores often needs a longer wet time and is harsher on finishes.",
+    "The answer is two products, named in the scope: a routine disinfectant whose label time fits your normal room turn, and a sporicidal product kept apart, used only when your staff flag a room for suspected C. difficile or norovirus."
+   ]
+  },
+  {
+   "heading": "Terminal clean, in order",
+   "paragraphs": [
+    [
+     "Wait for your staff to release the room and confirm which precautions applied.",
+     "Change gloves and gown at the door; bring a fresh set of cloths and a dedicated mop head.",
+     "Remove trash and linen first so nothing contaminated is carried across a clean surface later.",
+     "Work high to low and clean to dirty: lights and switches, counters, exam table, stool, then the sink, and the floor last.",
+     "Wet each surface with the sporicidal product and keep it wet for its full label time, re-wetting where it dries.",
+     "Bag the cloths and mop head for laundering, remove gloves, and log the room, product and time."
+    ],
+    "Rushing that list to win back ten minutes is how a spore survives on a stool and reaches the next patient."
+   ]
+  },
+  {
+   "heading": "Questions a Walpole manager should ask",
+   "paragraphs": [
+    [
+     "Which product will you use on a flagged room, and what is its label time?",
+     "How will our staff tell your attendant that a room needs a terminal clean?",
+     "Will the log show which rooms got the sporicidal product, by date?"
+    ],
+    "Our [urgent care cleaning program](/services/urgent-care-cleaning) covers routine turns, waiting rooms and nightly floor care. For other healthcare settings in town, see [Walpole](/locations/walpole-ma), and nearby clinics can compare [Norwood](/services/urgent-care-cleaning/norwood-ma) and [Medfield](/services/urgent-care-cleaning/medfield-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does the sporicidal product damage exam table vinyl?",
+   "a": "Some do over time, which is why it is kept for flagged rooms only and why we check the table maker's instructions before choosing one. Routine turns use a gentler product."
+  },
+  {
+   "q": "Who decides that a room needs a terminal clean?",
+   "a": "Your clinical staff, under your infection control policy. Our role is to respond to the flag with the agreed sequence and record that it was done."
+  },
+  {
+   "q": "Can we see the process before signing?",
+   "a": "Yes. During the free on-site assessment, Jeneva Thomas walks one exam room with your manager and explains each step. Call (978) 307-8107 to arrange it."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; Joint Commission ambulatory infection control observations 2023 (IC.02.02.01 EP 1); facility names are market context, not clients."
+}

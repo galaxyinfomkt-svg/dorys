@@ -1,0 +1,53 @@
+{
+ "meta": "Nursing home housekeeping in Framingham, MA built around OSHA's bloodborne pathogens rule: linen handled once, sharps never touched by hand, PPE on file.",
+ "answer": "The rule cited most often in skilled nursing by federal OSHA is the bloodborne pathogens standard: 43 citations across 10 inspections of nursing facilities between October 2024 and September 2025. Dory's Cleaning Services sets up Framingham long-term care housekeeping so the cleaning side of that standard holds: soiled linen, a needle found where it should not be, and protective equipment and training that can be shown on request.",
+ "sections": [
+  {
+   "heading": "A city with a hospital and two nursing centers",
+   "paragraphs": [
+    "Framingham holds 72,362 residents over 25 square miles and five ZIP codes. Its acute care hospital is Framingham Union, part of MetroWest Medical Center, and our record lists two skilled nursing and rehabilitation centers in the city, Casa de Ramana and St. Patrick's Manor. Where a hospital and nursing beds share a city, residents can move between them, and each return brings fresh linen, dressings and supplies into the room. That is the setting this page is written for."
+   ]
+  },
+  {
+   "heading": "Linen that is handled as little as possible",
+   "paragraphs": [
+    "OSHA's standard, 29 CFR 1910.1030, is blunt about contaminated laundry: handle it as little as possible, bag it at the place where it was used, and do not sort or rinse it there. In practice our housekeepers follow four habits on every unit:",
+    [
+     "a bag goes to the bedside, the linen does not go to the hallway",
+     "wet or heavily soiled linen goes into a bag that will not leak, closed before it leaves the room",
+     "nothing is shaken out, carried against the body or set on a clean surface on the way",
+     "bagged linen rides on the soiled side of the cart and goes straight to the soiled utility room"
+    ],
+    "The bag colors and labels follow your facility's own exposure control plan, so a nurse and a housekeeper read the same signal."
+   ]
+  },
+  {
+   "heading": "The needle in the sheets",
+   "paragraphs": [
+    "Sometimes a lancet or a needle turns up in bedding, under a mattress edge or on a bathroom floor. The rule for our crew is never to pick it up by hand. They stop, keep others away, and use tongs or a brush and dustpan to move it into a sharps container, then tell the charge nurse. Replacing or sealing sharps containers stays with nursing and your regulated waste hauler.",
+    "One contract point deserves a sentence of its own: whose exposure control plan covers the housekeeper if a stick happens. The answer belongs in writing before the first shift, along with where the post-exposure steps are posted."
+   ]
+  },
+  {
+   "heading": "Seven days, on the day shift",
+   "paragraphs": [
+    "Skilled nursing needs housekeeping every day of the week, mostly on day shift when rooms are accessible, and Framingham is a short drive from our Marlborough base. The full protocol, including C. difficile and norovirus rooms, is on our [skilled nursing cleaning page](/services/skilled-nursing). For other services in the city see [Framingham](/locations/framingham-ma); nearby long-term care is covered in [Natick](/services/skilled-nursing/natick-ma) and [Ashland](/services/skilled-nursing/ashland-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What training will your housekeepers have on bloodborne pathogens?",
+   "a": "Training on the hazards of blood and body fluids, PPE selection, contaminated laundry and sharps handling, given before anyone works a unit, with signed records you can keep in your own file and show to a surveyor."
+  },
+  {
+   "q": "Do you take away our red-bag waste?",
+   "a": "No. Regulated medical waste is sealed, stored and removed by your staff and your waste vendor. We keep the area around waste containers clean and report any container that is overfilled or damaged."
+  },
+  {
+   "q": "Who is the local public health office in Framingham?",
+   "a": "Framingham Public Health handles local environmental health. Nursing facilities are surveyed by the Massachusetts Department of Public Health, which applies both state rules and the CMS requirements."
+  }
+ ],
+ "sources": "OSHA cited-standard data for NAICS 623110, October 2024 to September 2025; OSHA 29 CFR 1910.1030; U.S. Census Bureau 2020; facility names are market context, not clients."
+}

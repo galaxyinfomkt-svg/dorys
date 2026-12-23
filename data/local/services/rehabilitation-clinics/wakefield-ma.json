@@ -1,0 +1,54 @@
+{
+ "meta": "Rehab clinic cleaning in Wakefield, MA: separate clean and used equipment, flag foam and fabric that cannot be disinfected, keep winter grit off mats.",
+ "answer": "No outpatient physical therapy clinic appears by name in our record of Wakefield healthcare, which lists a Tufts Medicine community group practice and two dental offices. This page is for PT, OT and sports-medicine operators who work in Wakefield, plan to open here, or treat its residents from the next town over, and it covers two things a busy gym tends to blur: where used equipment goes, and which items can truly be disinfected.",
+ "sections": [
+  {
+   "heading": "Wakefield, without the guesswork",
+   "paragraphs": [
+    "Wakefield holds 27,090 residents on 7.4 square miles in ZIP 01880, about 27.2 miles northeast of our Marlborough base. The town has no hospital. One naming trap is worth knowing: MelroseWakefield Hospital stands in Melrose, not here. A rehab clinic here works without a hospital campus next door, so its cleaning plan has to stand on its own rather than borrow a system's environmental services."
+   ]
+  },
+  {
+   "heading": "A shelf for clean, a bin for used",
+   "paragraphs": [
+    "CDC's core infection prevention practices expect clean and soiled equipment to be physically separated, so that a disinfected dumbbell cannot be picked up again by mistake or touched by one that came straight off a patient. In a crowded gym, the workable version is simple and visible:",
+    [
+     "a labeled drop bin at each treatment area for anything a patient has handled",
+     "a clean shelf or rack that only receives items after disinfection and full label wet time",
+     "a rule that nothing moves from bin to shelf without passing through someone's hands and a log line",
+     "end-of-day processing of whatever is left in the bins, by the crew if the scope says so"
+    ],
+    "Our crew sets that loop up with your clinic director on the first visit and follows it on every visit after, so your therapists are not left guessing which band on the rack is ready."
+   ]
+  },
+  {
+   "heading": "Foam, fabric and items that should not be shared",
+   "paragraphs": [
+    "Foam rollers, cloth straps, fabric-covered bolsters and some therabands have no manufacturer cleaning and disinfection instructions. CDC's position is direct: an item without those instructions is not suitable for multi-patient use. That turns a cleaning question into a purchasing one.",
+    "We build an equipment inventory that marks each item as cleanable, cleanable with a specific product, or porous with no instructions. The clinic decides what to do with the third group, whether to issue it to one patient, cover it or replace it with a wipeable version. We report, you decide, and the inventory goes in your survey file."
+   ]
+  },
+  {
+   "heading": "Slush on a rubber floor",
+   "paragraphs": [
+    "NOAA normals put Wakefield at about 117 nights a year at or below freezing, with roughly 27 days that never climb above it and 49 inches of yearly precipitation. Salt and grit come in on every patient's shoes, and in a rehab gym they do not stay at the door: they end up on the floor mats where patients kneel, lie and roll.",
+    "In winter we clean the entry and the walking lanes before the mat area, lift portable mats to clean beneath them, and use a neutral floor cleaner so salt residue does not build into a film on rubber flooring. The full protocol, including table upholstery care, is on our [rehabilitation clinic cleaning page](/services/rehabilitation-clinics). For other services in town see [Wakefield](/locations/wakefield-ma); clinics nearby are covered in [Stoneham](/services/rehabilitation-clinics/stoneham-ma) and [Woburn](/services/rehabilitation-clinics/woburn-ma)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you take our towels and pillowcases off site to launder them?",
+   "a": "Not unless the contract says so. By default your reusable linens follow your clinic's own laundry process, and the crew bags used linen and leaves it where your process expects it."
+  },
+  {
+   "q": "What records will we have for a CARF survey or a state review?",
+   "a": "A written cleaning and disinfection policy with each line assigned to your staff or ours, the equipment inventory, the product list with EPA registration numbers and label contact times, Safety Data Sheets and signed nightly logs by zone."
+  },
+  {
+   "q": "How do we start?",
+   "a": "Book a free on-site assessment at (978) 307-8107. Our founder, Jeneva Thomas, walks the gym, the treatment rooms and the storage area with you and sends a written scope."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020; USPS (ZIP); NOAA RCC-ACIS climate normals 1991-2020; CDC Core Infection Prevention and Control Practices 5f; CDC Infection Prevention Checklist for Outpatient Settings; facility names are market context, not clients."
+}
