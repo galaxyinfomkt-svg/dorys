@@ -1,0 +1,59 @@
+{
+ "meta": "Worcester, MA healthcare cleaning for outpatient, rehab, urgent care, specialty and dental practices. Scopes by Dory's Cleaning Services, free walkthrough.",
+ "answer": "Worcester is a medical city: an academic medical center spread across three campuses, a teaching hospital, an inpatient rehabilitation hospital and a medical school, in a city of 206,518 people and 16 ZIP codes. Dory's Cleaning Services, 14.1 miles east in Marlborough, writes cleaning scopes for the outpatient rooms around them, from procedure suites and therapy gyms to dental operatories.",
+ "sections": [
+  {
+   "heading": "Worcester's medical map",
+   "paragraphs": [
+    "UMass Memorial Medical Center operates the University, Memorial and Hahnemann campuses. Saint Vincent Hospital is an acute care teaching hospital, Fairlawn Rehabilitation Hospital provides inpatient rehabilitation, and UMass Chan Medical School has its campus here. UMass Memorial Health, Tenet Healthcare and Encompass Health are the health systems with a presence in the city. Dental offices such as University Dental Group and Dr. Joseph Costa Family Dentistry round out the picture.",
+    "Two clarifications save confusion. The UMass Memorial campus in Marlborough, our home town, is a separate site and not part of Worcester. And the Plantation Street biotech cluster is research space, not clinical care; this page is about rooms where patients are treated."
+   ]
+  },
+  {
+   "heading": "Find the page for the room you manage",
+   "paragraphs": [
+    "In a city with this much medicine, the cleaning answer depends on the room. Start with the setting closest to yours:",
+    [
+     "An outpatient procedure or endoscopy suite, where each case ends in a turnover clean and the day ends in a terminal clean: [outpatient and ambulatory cleaning in Worcester](/services/ambulatory-outpatient/worcester-ma).",
+     "A therapy clinic with tables, mats and shared equipment touched by bare skin: [Worcester rehab clinic cleaning](/services/rehabilitation-clinics/worcester-ma).",
+     "A walk-in or occupational health clinic, where rooms turn faster than many disinfectant labels allow: [urgent care cleaning for Worcester](/services/urgent-care-cleaning/worcester-ma).",
+     "A dermatology, ENT, ophthalmology, orthopedic or allergy practice with discipline-specific equipment: [specialty clinic scopes in Worcester](/services/specialty-clinics/worcester-ma).",
+     "A general or specialty dental office: [dental office cleaning in Worcester](/services/dental-office-cleaning/worcester-ma)."
+    ],
+    "Each of those pages lists the critical surfaces, the order of work and what the log will show. If your space mixes two of them, for example a specialty office with a procedure room, the scope can combine both, with the stricter rule applied wherever the two overlap."
+   ]
+  },
+  {
+   "heading": "Old buildings, high ground, long winters",
+   "paragraphs": [
+    "Worcester's housing is old and mostly rented: Census survey figures show 41 percent of homes built before 1940 and only 43 percent owner-occupied. Practices that work out of converted older buildings or mixed-use blocks can face small restrooms, mixed flooring and shared entrances, all of which belong in the walkthrough notes.",
+    "The city also sits at about 484 feet, and NOAA normals record about 138 frost nights a year and 33 days when the temperature never rises above freezing. Salted sidewalks and hills put grit and meltwater on entry floors for months. Matting, a dry entry and floor care that removes salt film before it dulls vinyl should be scheduled tasks in the winter scope."
+   ]
+  },
+  {
+   "heading": "From Marlborough to Worcester",
+   "paragraphs": [
+    "Worcester lies 14.1 miles west of our base. Shrewsbury is 4.9 miles away and Auburn 5.3, so offices near the city line are close to practices in [Shrewsbury](/locations/shrewsbury-ma) and [Auburn](/locations/auburn-ma).",
+    "The Worcester Division of Public Health is the city's office for environmental-health matters. To get started, call (978) 307-8107 and ask for the free on-site assessment. We review your rooms, the products on your shelf, patient hours and who cleans what during the day, then send a written scope."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Is the UMass Memorial campus in Marlborough part of Worcester?",
+   "a": "No. It is a separate campus in Marlborough. The UMass Memorial Medical Center campuses in Worcester are University, Memorial and Hahnemann."
+  },
+  {
+   "q": "Our practice has several Worcester locations. Can one scope cover them all?",
+   "a": "One standard can, written once and applied to every site, with a short addendum for each building's layout, flooring and access. That keeps the same steps in place whichever crew member is working."
+  },
+  {
+   "q": "Who handles public health questions in the city?",
+   "a": "The Worcester Division of Public Health handles local environmental-health matters. Questions about your cleaning scope or log come to us at (978) 307-8107."
+  }
+ ],
+ "sources": "U.S. Census Bureau 2020 and ACS 2020-2024; NOAA RCC-ACIS climate normals 1991-2020; USGS (elevation); City of Worcester Division of Public Health.",
+ "derived": {
+  "16": "count of ZIP codes listed for Worcester in the city facts (zipCodes)"
+ }
+}
