@@ -2,6 +2,7 @@
 // specialty-clinics, ambulatory-outpatient, rehab-nursing,
 // healthcare-admin-offices). Source: data/services/{slug}/index.json.
 
+import { withHeroForm } from "@/lib/hero-top"
 import type { Metadata } from "next"
 import { ldJson } from "@/lib/ld-json"
 import { notFound } from "next/navigation"
@@ -95,7 +96,7 @@ export default async function ServiceHubPage(
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: d.mainHtml }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(d.mainHtml, { service: d.categoryLabel }) }} />
       <Footer />
     </>
   )

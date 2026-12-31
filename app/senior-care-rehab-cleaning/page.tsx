@@ -2,6 +2,7 @@
 // Source: data/pages/senior-care-rehab-cleaning.json, built by
 // scripts/build-senior-rehab-page.mjs (npm run build:service-pages).
 
+import { withHeroForm } from "@/lib/hero-top"
 import type { Metadata } from "next"
 import { ldJson } from "@/lib/ld-json"
 import fs from "node:fs/promises"
@@ -95,7 +96,7 @@ export default async function Page() {
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: d.mainHtml }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(d.mainHtml) }} />
       <Footer />
     </>
   )

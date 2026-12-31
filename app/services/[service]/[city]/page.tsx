@@ -8,6 +8,7 @@
 //         from data/services-cities.json so all 1,480 pages are
 //         statically generated at build time, no SSR fan-out.
 
+import { withHeroForm } from "@/lib/hero-top"
 import type { Metadata } from "next"
 import { ldJson } from "@/lib/ld-json"
 import { notFound } from "next/navigation"
@@ -122,7 +123,7 @@ export default async function ServiceCityPage(
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: r?.mainHtml ?? d.mainHtml }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(r?.mainHtml ?? d.mainHtml, { service: d.categoryLabel, city: d.city }) }} />
       {r?.asideHtml ? (
         <aside className="page-aside" dangerouslySetInnerHTML={{ __html: r.asideHtml }} />
       ) : null}

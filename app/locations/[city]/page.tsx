@@ -7,6 +7,7 @@
 // Metadata, JSON-LD schemas and the main content are all preserved
 // byte-for-byte from the prior production site, so SEO does not regress.
 
+import { withHeroForm } from "@/lib/hero-top"
 import type { Metadata } from "next"
 import { ldJson } from "@/lib/ld-json"
 import { notFound } from "next/navigation"
@@ -130,7 +131,7 @@ export default async function CityPage(
           without any visual regression. */}
       <main
         id="main-content"
-        dangerouslySetInnerHTML={{ __html: r?.mainHtml ?? data.mainHtml }}
+        dangerouslySetInnerHTML={{ __html: withHeroForm(r?.mainHtml ?? data.mainHtml) }}
       />
       {r?.asideHtml ? (
         <aside className="page-aside" dangerouslySetInnerHTML={{ __html: r.asideHtml }} />
