@@ -44,6 +44,7 @@ export default function Footer() {
               <li><Link href="/services/specialty-clinics">Specialty Clinics</Link></li>
               <li><Link href="/services/ambulatory-outpatient">Ambulatory & Outpatient</Link></li>
               <li><Link href="/services/healthcare-admin-offices">Healthcare Admin Offices</Link></li>
+              <li><Link href="/services/commercial-deep-cleaning">Commercial Deep Cleaning</Link></li>
               <li><Link href="/atp-assessment">Free ATP Test</Link></li>
               <li><Link href="/emergency-cleaning">24/7 Emergency</Link></li>
             </ul>

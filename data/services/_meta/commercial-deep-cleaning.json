@@ -1,0 +1,4 @@
+{
+  "slug": "commercial-deep-cleaning",
+  "note": "One page per town only when data/local/services/commercial-deep-cleaning/<town>.json exists. Build: python scripts/conteudo/cidades_deep_cleaning.py"
+}

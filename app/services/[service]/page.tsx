@@ -3,6 +3,7 @@
 // healthcare-admin-offices). Source: data/services/{slug}/index.json.
 
 import { withHeroForm } from "@/lib/hero-top"
+import { withDeepCleaningTowns } from "@/lib/deep-cleaning"
 import type { Metadata } from "next"
 import { ldJson } from "@/lib/ld-json"
 import { notFound } from "next/navigation"
@@ -45,7 +46,9 @@ async function load(slug: string): Promise<Data | null> {
 }
 
 export async function generateStaticParams() {
-  return (categories as string[]).map((s) => ({ service: s }))
+  // Its town pages exist only where a text was written, so it stays out of services-categories.json, because the
+  // content scripts build one page per city for every slug in that file.
+  return [...(categories as string[]), "commercial-deep-cleaning"].map((s) => ({ service: s }))
 }
 
 export async function generateMetadata(
@@ -96,7 +99,7 @@ export default async function ServiceHubPage(
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(d.mainHtml, { service: d.categoryLabel }) }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(withDeepCleaningTowns(d.mainHtml), { service: d.categoryLabel }) }} />
       <Footer />
     </>
   )

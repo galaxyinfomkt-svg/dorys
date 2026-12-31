@@ -46,8 +46,8 @@ def main():
         for f in fs:
             rel = os.path.relpath(os.path.join(dp, f), rd).replace("\\", "/")[:-5]
             u = SITE + "/" + rel
-            if u in texts:
-                r = json.load(open(os.path.join(dp, f), encoding="utf-8"))
+            r = json.load(open(os.path.join(dp, f), encoding="utf-8"))
+            if u in texts or r.get("description"):  # pagina nova ainda nao esta no rastreio
                 texts[u] = visible(r["mainHtml"])
                 if r.get("description"):
                     local.add(u)

@@ -27,6 +27,7 @@ const SERVICES = [
   ["dental-office-cleaning", "Dental Offices"],
   ["urgent-care-cleaning", "Urgent Care Centers"],
   ["healthcare-admin-offices", "Healthcare Admin Offices"],
+  ["commercial-deep-cleaning", "Commercial Deep Cleaning"],
 ] as const
 
 export default function Header() {
