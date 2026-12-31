@@ -123,7 +123,7 @@ export default async function ServiceCityPage(
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(r?.mainHtml ?? d.mainHtml, { service: d.categoryLabel, city: d.city }) }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(r?.mainHtml ?? d.mainHtml, { service: d.categoryLabel, city: d.city }, r?.description ?? d.description) }} />
       {r?.asideHtml ? (
         <aside className="page-aside" dangerouslySetInnerHTML={{ __html: r.asideHtml }} />
       ) : null}

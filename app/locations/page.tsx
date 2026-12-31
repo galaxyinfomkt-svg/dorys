@@ -2,6 +2,7 @@
 // reads data/locations/index.json so the existing hero, schemas and
 // the directory of 109 cities all render unchanged.
 
+import { withHeroForm } from "@/lib/hero-top"
 import type { Metadata } from "next"
 import { ldJson } from "@/lib/ld-json"
 import fs from "node:fs/promises"
@@ -92,7 +93,7 @@ export default async function LocationsHubPage() {
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: data.mainHtml }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(data.mainHtml, {}, data.description) }} />
       <Footer />
     </>
   )

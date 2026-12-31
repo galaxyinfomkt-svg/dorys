@@ -1,6 +1,7 @@
 // /services — the overall services hub. Same JSON pipeline as locations:
 // data/services/index.json drives this page.
 
+import { withHeroForm } from "@/lib/hero-top"
 import type { Metadata } from "next"
 import { ldJson } from "@/lib/ld-json"
 import fs from "node:fs/promises"
@@ -88,7 +89,7 @@ export default async function ServicesHubPage() {
           dangerouslySetInnerHTML={{ __html: ldJson(schema) }}
         />
       ))}
-      <main id="main-content" dangerouslySetInnerHTML={{ __html: d.mainHtml }} />
+      <main id="main-content" dangerouslySetInnerHTML={{ __html: withHeroForm(d.mainHtml, {}, d.description) }} />
       <Footer />
     </>
   )

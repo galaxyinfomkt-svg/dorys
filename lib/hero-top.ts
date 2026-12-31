@@ -8,7 +8,7 @@ const PHONE_ICON =
   '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>'
 const CHECKS = ["$2M Insured", "Founded 2003", "Free assessment"]
 
-export function withHeroForm(html: string, params: Record<string, string> = {}): string {
+export function withHeroForm(html: string, params: Record<string, string> = {}, fallbackText = ""): string {
   const start = html.indexOf('<section class="hero')
   if (start < 0) return html
   const end = html.indexOf("</section>", start) + "</section>".length
@@ -17,7 +17,11 @@ export function withHeroForm(html: string, params: Record<string, string> = {}):
   if (!h1) return html
 
   const img = hero.match(/<img[^>]*>/)?.[0] ?? ""
-  const subtitle = hero.match(/<p class="hero__subtitle"[^>]*>[\s\S]*?<\/p>/)?.[0] ?? ""
+  // As paginas reescritas na fase 2 nao tem subtitulo no JSON: usa a descricao propria da pagina.
+  const text = fallbackText.replace(/&(?!\w+;|#\d+;)/g, "&amp;").replace(/</g, "&lt;")
+  const subtitle =
+    hero.match(/<p class="hero__subtitle"[^>]*>[\s\S]*?<\/p>/)?.[0] ??
+    (text && `<p class="hero__subtitle">${text}</p>`)
   const at = h1[1].indexOf(" in ")
   const title =
     at > 2 ? `<b class="hero-top__key">${h1[1].slice(0, at)}</b>${h1[1].slice(at)}` : h1[1]

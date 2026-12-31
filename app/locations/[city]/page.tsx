@@ -131,7 +131,7 @@ export default async function CityPage(
           without any visual regression. */}
       <main
         id="main-content"
-        dangerouslySetInnerHTML={{ __html: withHeroForm(r?.mainHtml ?? data.mainHtml) }}
+        dangerouslySetInnerHTML={{ __html: withHeroForm(r?.mainHtml ?? data.mainHtml, {}, r?.description ?? data.description) }}
       />
       {r?.asideHtml ? (
         <aside className="page-aside" dangerouslySetInnerHTML={{ __html: r.asideHtml }} />
