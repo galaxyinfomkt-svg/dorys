@@ -887,5 +887,31 @@
     "worcester-ma",
     "wrentham-ma"
   ],
-  "commercial-deep-cleaning": []
+  "commercial-deep-cleaning": [
+    "ashland-ma",
+    "boxborough-ma",
+    "cambridge-ma",
+    "concord-ma",
+    "dedham-ma",
+    "framingham-ma",
+    "groton-ma",
+    "holden-ma",
+    "holliston-ma",
+    "hudson-ma",
+    "maynard-ma",
+    "medfield-ma",
+    "natick-ma",
+    "newton-ma",
+    "salem-ma",
+    "sherborn-ma",
+    "shirley-ma",
+    "shrewsbury-ma",
+    "southborough-ma",
+    "sudbury-ma",
+    "wellesley-ma",
+    "westborough-ma",
+    "westford-ma",
+    "worcester-ma",
+    "wrentham-ma"
+  ]
 }
